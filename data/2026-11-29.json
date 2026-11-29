@@ -1,0 +1,156 @@
+{
+  "date": "2026-11-29",
+  "generated": "2026-11-29T06:04:12+00:00",
+  "source": "horseracing.net",
+  "card_source": "horseracing.net",
+  "rule": {
+    "sr_min": 33.0,
+    "wins_min": 2,
+    "days": 14,
+    "min_runners": 8
+  },
+  "hot_trainers": [
+    {
+      "trainer": "Dan Horsford",
+      "wins": 2,
+      "runs": 2,
+      "sr": 100.0
+    },
+    {
+      "trainer": "Jane Williams",
+      "wins": 4,
+      "runs": 8,
+      "sr": 50.0
+    },
+    {
+      "trainer": "S R B Crawford",
+      "wins": 2,
+      "runs": 6,
+      "sr": 33.0
+    },
+    {
+      "trainer": "E Doyle",
+      "wins": 2,
+      "runs": 3,
+      "sr": 66.7
+    },
+    {
+      "trainer": "R T Phillips",
+      "wins": 2,
+      "runs": 4,
+      "sr": 50.0
+    },
+    {
+      "trainer": "R Varian",
+      "wins": 5,
+      "runs": 11,
+      "sr": 45.5
+    },
+    {
+      "trainer": "C Appleby",
+      "wins": 6,
+      "runs": 14,
+      "sr": 42.9
+    },
+    {
+      "trainer": "Eve Johnson Houghton",
+      "wins": 2,
+      "runs": 5,
+      "sr": 40.0
+    },
+    {
+      "trainer": "Kerry Lee",
+      "wins": 2,
+      "runs": 5,
+      "sr": 40.0
+    },
+    {
+      "trainer": "S G Carey",
+      "wins": 2,
+      "runs": 5,
+      "sr": 40.0
+    },
+    {
+      "trainer": "S Crisford",
+      "wins": 5,
+      "runs": 13,
+      "sr": 38.5
+    },
+    {
+      "trainer": "K Bailey M Nicholls",
+      "wins": 6,
+      "runs": 17,
+      "sr": 35.3
+    }
+  ],
+  "counts": {
+    "races": 3,
+    "picks": 3,
+    "trainers": 2,
+    "staked": 0.24,
+    "pending": 3
+  },
+  "races": [
+    {
+      "time": "12:20",
+      "meeting": "Ffos Las",
+      "n": 14,
+      "picks": [
+        {
+          "horse": "Matiwo",
+          "odds": "6/1",
+          "trainer": "Jane Williams",
+          "wins": 4,
+          "runs": 8,
+          "sr": 50.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.08
+        }
+      ]
+    },
+    {
+      "time": "12:50",
+      "meeting": "Ffos Las",
+      "n": 16,
+      "picks": [
+        {
+          "horse": "Crimson Ocean",
+          "odds": "16/1",
+          "trainer": "Dan Horsford",
+          "wins": 2,
+          "runs": 2,
+          "sr": 100.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.08
+        }
+      ]
+    },
+    {
+      "time": "15:30",
+      "meeting": "Ffos Las",
+      "n": 13,
+      "picks": [
+        {
+          "horse": "No Boundaries",
+          "odds": "7/1",
+          "trainer": "Jane Williams",
+          "wins": 4,
+          "runs": 8,
+          "sr": 50.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.08
+        }
+      ]
+    }
+  ],
+  "bank": {
+    "open": 8.39,
+    "now": 8.39,
+    "pl": 0.0,
+    "start": "2026-11-17",
+    "start_amt": 10.0
+  }
+}
