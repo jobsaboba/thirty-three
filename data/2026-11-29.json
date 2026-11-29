@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "generated": "2026-11-29T06:04:12+00:00",
+  "generated": "2026-11-29T13:01:04+00:00",
   "source": "horseracing.net",
   "card_source": "horseracing.net",
   "rule": {
@@ -88,7 +88,7 @@
     "picks": 3,
     "trainers": 2,
     "staked": 0.24,
-    "pending": 3
+    "pending": 1
   },
   "races": [
     {
@@ -103,8 +103,8 @@
           "wins": 4,
           "runs": 8,
           "sr": 50.0,
-          "res": "",
-          "pos": 0,
+          "res": "PLACE",
+          "pos": 3,
           "stake": 0.08
         }
       ]
@@ -112,7 +112,7 @@
     {
       "time": "12:50",
       "meeting": "Ffos Las",
-      "n": 16,
+      "n": 15,
       "picks": [
         {
           "horse": "Crimson Ocean",
@@ -121,8 +121,8 @@
           "wins": 2,
           "runs": 2,
           "sr": 100.0,
-          "res": "",
-          "pos": 0,
+          "res": "PLACE",
+          "pos": 3,
           "stake": 0.08
         }
       ]
@@ -148,8 +148,8 @@
   ],
   "bank": {
     "open": 8.39,
-    "now": 8.39,
-    "pl": 0.0,
+    "now": 8.23,
+    "pl": -0.16,
     "start": "2026-11-17",
     "start_amt": 10.0
   }
