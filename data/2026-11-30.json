@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "generated": "2026-11-30T14:31:18+00:00",
+  "generated": "2026-11-30T16:01:16+00:00",
   "source": "horseracing.net",
   "card_source": "horseracing.net",
   "rule": {
@@ -78,11 +78,11 @@
     }
   ],
   "counts": {
-    "races": 9,
-    "picks": 10,
+    "races": 8,
+    "picks": 9,
     "trainers": 7,
-    "staked": 0.8,
-    "pending": 6
+    "staked": 0.72,
+    "pending": 5
   },
   "races": [
     {
@@ -146,24 +146,6 @@
           "sr": 33.3,
           "res": "LOSE",
           "pos": 8,
-          "stake": 0.08
-        }
-      ]
-    },
-    {
-      "time": "15:42",
-      "meeting": "Kempton",
-      "n": 8,
-      "picks": [
-        {
-          "horse": "Final Impact",
-          "odds": "6/1",
-          "trainer": "Eve Johnson Houghton",
-          "wins": 2,
-          "runs": 5,
-          "sr": 40.0,
-          "res": "",
-          "pos": 0,
           "stake": 0.08
         }
       ]
