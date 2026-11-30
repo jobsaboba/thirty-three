@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "generated": "2026-11-30T06:07:13+00:00",
+  "generated": "2026-11-30T13:01:19+00:00",
   "source": "horseracing.net",
   "card_source": "horseracing.net",
   "rule": {
@@ -106,7 +106,7 @@
     {
       "time": "13:45",
       "meeting": "Plumpton",
-      "n": 11,
+      "n": 10,
       "picks": [
         {
           "horse": "Horethorne",
@@ -135,7 +135,7 @@
     {
       "time": "14:12",
       "meeting": "Kempton",
-      "n": 14,
+      "n": 13,
       "picks": [
         {
           "horse": "Amazing Anita",
@@ -153,7 +153,7 @@
     {
       "time": "15:42",
       "meeting": "Kempton",
-      "n": 9,
+      "n": 8,
       "picks": [
         {
           "horse": "Final Impact",
@@ -243,7 +243,7 @@
     {
       "time": "20:30",
       "meeting": "Wolverhampton",
-      "n": 13,
+      "n": 12,
       "picks": [
         {
           "horse": "Six Blue",
