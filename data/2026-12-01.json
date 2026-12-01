@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "generated": "2026-12-01T06:07:14+00:00",
+  "generated": "2026-12-01T13:01:27+00:00",
   "source": "horseracing.net",
   "card_source": "horseracing.net",
   "rule": {
@@ -66,11 +66,11 @@
     }
   ],
   "counts": {
-    "races": 6,
-    "picks": 6,
-    "trainers": 5,
-    "staked": 0.48,
-    "pending": 6
+    "races": 4,
+    "picks": 4,
+    "trainers": 3,
+    "staked": 0.32,
+    "pending": 3
   },
   "races": [
     {
@@ -85,26 +85,8 @@
           "wins": 6,
           "runs": 18,
           "sr": 33.0,
-          "res": "",
-          "pos": 0,
-          "stake": 0.08
-        }
-      ]
-    },
-    {
-      "time": "12:40",
-      "meeting": "Southwell",
-      "n": 9,
-      "picks": [
-        {
-          "horse": "Livy's Lad",
-          "odds": "13/2",
-          "trainer": "Nick Gifford",
-          "wins": 2,
-          "runs": 6,
-          "sr": 33.0,
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 5,
           "stake": 0.08
         }
       ]
@@ -112,7 +94,7 @@
     {
       "time": "13:50",
       "meeting": "Clonmel",
-      "n": 17,
+      "n": 15,
       "picks": [
         {
           "horse": "Lord De Choisel",
@@ -130,7 +112,7 @@
     {
       "time": "14:50",
       "meeting": "Southwell",
-      "n": 10,
+      "n": 8,
       "picks": [
         {
           "horse": "I Spy A Diva",
@@ -162,30 +144,12 @@
           "stake": 0.08
         }
       ]
-    },
-    {
-      "time": "19:45",
-      "meeting": "Wolverhampton",
-      "n": 8,
-      "picks": [
-        {
-          "horse": "Silent City",
-          "odds": "20/1",
-          "trainer": "Roger Varian",
-          "wins": 6,
-          "runs": 12,
-          "sr": 50.0,
-          "res": "",
-          "pos": 0,
-          "stake": 0.08
-        }
-      ]
     }
   ],
   "bank": {
     "open": 7.73,
-    "now": 7.73,
-    "pl": 0.0,
+    "now": 7.65,
+    "pl": -0.08,
     "start": "2026-11-17",
     "start_amt": 10.0
   }
