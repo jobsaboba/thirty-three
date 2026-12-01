@@ -1,0 +1,192 @@
+{
+  "date": "2026-12-01",
+  "generated": "2026-12-01T06:07:14+00:00",
+  "source": "horseracing.net",
+  "card_source": "horseracing.net",
+  "rule": {
+    "sr_min": 33.0,
+    "wins_min": 2,
+    "days": 14,
+    "min_runners": 8
+  },
+  "hot_trainers": [
+    {
+      "trainer": "Eoin Doyle",
+      "wins": 2,
+      "runs": 3,
+      "sr": 67.0
+    },
+    {
+      "trainer": "Roger Varian",
+      "wins": 6,
+      "runs": 12,
+      "sr": 50.0
+    },
+    {
+      "trainer": "Charlie Appleby",
+      "wins": 6,
+      "runs": 13,
+      "sr": 46.0
+    },
+    {
+      "trainer": "Richard Phillips",
+      "wins": 2,
+      "runs": 5,
+      "sr": 40.0
+    },
+    {
+      "trainer": "Simon Crisford",
+      "wins": 5,
+      "runs": 13,
+      "sr": 38.0
+    },
+    {
+      "trainer": "Eve Johnson Houghton",
+      "wins": 2,
+      "runs": 6,
+      "sr": 33.0
+    },
+    {
+      "trainer": "Kim Bailey & Mat Nicholls",
+      "wins": 6,
+      "runs": 18,
+      "sr": 33.0
+    },
+    {
+      "trainer": "Nick Gifford",
+      "wins": 2,
+      "runs": 6,
+      "sr": 33.0
+    },
+    {
+      "trainer": "J Tizzard",
+      "wins": 8,
+      "runs": 21,
+      "sr": 38.1
+    }
+  ],
+  "counts": {
+    "races": 6,
+    "picks": 6,
+    "trainers": 5,
+    "staked": 0.48,
+    "pending": 6
+  },
+  "races": [
+    {
+      "time": "12:10",
+      "meeting": "Southwell",
+      "n": 8,
+      "picks": [
+        {
+          "horse": "Guchen",
+          "odds": "15/2",
+          "trainer": "Kim Bailey & Mat Nicholls",
+          "wins": 6,
+          "runs": 18,
+          "sr": 33.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.08
+        }
+      ]
+    },
+    {
+      "time": "12:40",
+      "meeting": "Southwell",
+      "n": 9,
+      "picks": [
+        {
+          "horse": "Livy's Lad",
+          "odds": "13/2",
+          "trainer": "Nick Gifford",
+          "wins": 2,
+          "runs": 6,
+          "sr": 33.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.08
+        }
+      ]
+    },
+    {
+      "time": "13:50",
+      "meeting": "Clonmel",
+      "n": 17,
+      "picks": [
+        {
+          "horse": "Lord De Choisel",
+          "odds": "3/1",
+          "trainer": "Eoin Doyle",
+          "wins": 2,
+          "runs": 3,
+          "sr": 67.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.08
+        }
+      ]
+    },
+    {
+      "time": "14:50",
+      "meeting": "Southwell",
+      "n": 10,
+      "picks": [
+        {
+          "horse": "I Spy A Diva",
+          "odds": "8/1",
+          "trainer": "Kim Bailey & Mat Nicholls",
+          "wins": 6,
+          "runs": 18,
+          "sr": 33.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.08
+        }
+      ]
+    },
+    {
+      "time": "15:19",
+      "meeting": "Kempton",
+      "n": 8,
+      "picks": [
+        {
+          "horse": "Prince Billy",
+          "odds": "14/1",
+          "trainer": "Eve Johnson Houghton",
+          "wins": 2,
+          "runs": 6,
+          "sr": 33.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.08
+        }
+      ]
+    },
+    {
+      "time": "19:45",
+      "meeting": "Wolverhampton",
+      "n": 8,
+      "picks": [
+        {
+          "horse": "Silent City",
+          "odds": "20/1",
+          "trainer": "Roger Varian",
+          "wins": 6,
+          "runs": 12,
+          "sr": 50.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.08
+        }
+      ]
+    }
+  ],
+  "bank": {
+    "open": 7.73,
+    "now": 7.73,
+    "pl": 0.0,
+    "start": "2026-11-17",
+    "start_amt": 10.0
+  }
+}
