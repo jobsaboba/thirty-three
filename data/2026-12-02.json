@@ -1,0 +1,208 @@
+{
+  "date": "2026-12-02",
+  "generated": "2026-12-02T06:07:16+00:00",
+  "source": "horseracing.net",
+  "card_source": "horseracing.net",
+  "rule": {
+    "sr_min": 33.0,
+    "wins_min": 2,
+    "days": 14,
+    "min_runners": 8
+  },
+  "hot_trainers": [
+    {
+      "trainer": "Michael Herrington",
+      "wins": 2,
+      "runs": 2,
+      "sr": 100.0
+    },
+    {
+      "trainer": "Simon Crisford",
+      "wins": 6,
+      "runs": 14,
+      "sr": 43.0
+    },
+    {
+      "trainer": "Jennie Candlish",
+      "wins": 8,
+      "runs": 23,
+      "sr": 35.0
+    },
+    {
+      "trainer": "Joe Tizzard",
+      "wins": 10,
+      "runs": 30,
+      "sr": 33.0
+    },
+    {
+      "trainer": "C Appleby",
+      "wins": 5,
+      "runs": 12,
+      "sr": 41.7
+    },
+    {
+      "trainer": "R Varian",
+      "wins": 4,
+      "runs": 10,
+      "sr": 40.0
+    },
+    {
+      "trainer": "R T Phillips",
+      "wins": 2,
+      "runs": 5,
+      "sr": 40.0
+    },
+    {
+      "trainer": "K Bailey M Nicholls",
+      "wins": 6,
+      "runs": 17,
+      "sr": 35.3
+    }
+  ],
+  "counts": {
+    "races": 6,
+    "picks": 8,
+    "trainers": 3,
+    "staked": 0.56,
+    "pending": 8
+  },
+  "races": [
+    {
+      "time": "12:50",
+      "meeting": "Catterick",
+      "n": 8,
+      "picks": [
+        {
+          "horse": "Rose Warrior",
+          "odds": "5/4",
+          "trainer": "Jennie Candlish",
+          "wins": 8,
+          "runs": 23,
+          "sr": 35.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        },
+        {
+          "horse": "Nymphaea",
+          "odds": "33/1",
+          "trainer": "Jennie Candlish",
+          "wins": 8,
+          "runs": 23,
+          "sr": 35.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "15:00",
+      "meeting": "Southwell",
+      "n": 11,
+      "picks": [
+        {
+          "horse": "Toastmaster",
+          "odds": "11/4",
+          "trainer": "Michael Herrington",
+          "wins": 2,
+          "runs": 2,
+          "sr": 100.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "15:18",
+      "meeting": "Newcastle",
+      "n": 9,
+      "picks": [
+        {
+          "horse": "Danseuse",
+          "odds": "2/1",
+          "trainer": "Simon Crisford",
+          "wins": 6,
+          "runs": 14,
+          "sr": 43.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "16:50",
+      "meeting": "Newcastle",
+      "n": 13,
+      "picks": [
+        {
+          "horse": "New Vega",
+          "odds": "12/1",
+          "trainer": "Simon Crisford",
+          "wins": 6,
+          "runs": 14,
+          "sr": 43.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        },
+        {
+          "horse": "Frankies Dream",
+          "odds": "11/2",
+          "trainer": "Jennie Candlish",
+          "wins": 8,
+          "runs": 23,
+          "sr": 35.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "17:30",
+      "meeting": "Southwell",
+      "n": 9,
+      "picks": [
+        {
+          "horse": "Badri",
+          "odds": "10/1",
+          "trainer": "Michael Herrington",
+          "wins": 2,
+          "runs": 2,
+          "sr": 100.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "17:50",
+      "meeting": "Newcastle",
+      "n": 10,
+      "picks": [
+        {
+          "horse": "Moonstone Boy",
+          "odds": "3/1",
+          "trainer": "Jennie Candlish",
+          "wins": 8,
+          "runs": 23,
+          "sr": 35.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    }
+  ],
+  "bank": {
+    "open": 7.41,
+    "now": 7.41,
+    "pl": 0.0,
+    "start": "2026-11-17",
+    "start_amt": 10.0
+  }
+}
