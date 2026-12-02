@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "generated": "2026-12-02T06:07:16+00:00",
+  "generated": "2026-12-02T13:01:41+00:00",
   "source": "horseracing.net",
   "card_source": "horseracing.net",
   "rule": {
@@ -64,7 +64,7 @@
     "picks": 8,
     "trainers": 3,
     "staked": 0.56,
-    "pending": 8
+    "pending": 6
   },
   "races": [
     {
@@ -79,8 +79,8 @@
           "wins": 8,
           "runs": 23,
           "sr": 35.0,
-          "res": "",
-          "pos": 0,
+          "res": "WIN",
+          "pos": 1,
           "stake": 0.07
         },
         {
@@ -90,8 +90,8 @@
           "wins": 8,
           "runs": 23,
           "sr": 35.0,
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 8,
           "stake": 0.07
         }
       ]
@@ -99,7 +99,7 @@
     {
       "time": "15:00",
       "meeting": "Southwell",
-      "n": 11,
+      "n": 10,
       "picks": [
         {
           "horse": "Toastmaster",
@@ -117,7 +117,7 @@
     {
       "time": "15:18",
       "meeting": "Newcastle",
-      "n": 9,
+      "n": 8,
       "picks": [
         {
           "horse": "Danseuse",
@@ -200,8 +200,8 @@
   ],
   "bank": {
     "open": 7.41,
-    "now": 7.41,
-    "pl": 0.0,
+    "now": 7.43,
+    "pl": 0.02,
     "start": "2026-11-17",
     "start_amt": 10.0
   }
