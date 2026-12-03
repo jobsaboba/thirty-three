@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generated": "2026-12-03T17:31:41+00:00",
+  "generated": "2026-12-03T18:01:43+00:00",
   "source": "horseracing.net",
   "card_source": "horseracing.net",
   "rule": {
@@ -93,7 +93,7 @@
     "races": 6,
     "picks": 8,
     "trainers": 7,
-    "staked": 0.56,
+    "staked": 0.48,
     "pending": 8
   },
   "races": [
@@ -122,14 +122,14 @@
       "picks": [
         {
           "horse": "Solar Mission",
-          "odds": "6/1",
+          "odds": "",
           "trainer": "Georgina Nicholls",
           "wins": 2,
           "runs": 6,
           "sr": 33.0,
           "res": "",
           "pos": null,
-          "stake": 0.08
+          "stake": null
         }
       ]
     },
