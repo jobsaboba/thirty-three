@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generated": "2026-12-03T18:01:43+00:00",
+  "generated": "2026-12-03T18:31:49+00:00",
   "source": "horseracing.net",
   "card_source": "horseracing.net",
   "rule": {
@@ -93,8 +93,8 @@
     "races": 6,
     "picks": 8,
     "trainers": 7,
-    "staked": 0.48,
-    "pending": 8
+    "staked": 0.32,
+    "pending": 6
   },
   "races": [
     {
@@ -145,8 +145,8 @@
           "wins": 6,
           "runs": 12,
           "sr": 50.0,
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 6,
           "stake": 0.08
         },
         {
@@ -156,8 +156,8 @@
           "wins": 10,
           "runs": 27,
           "sr": 37.0,
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 11,
           "stake": 0.08
         }
       ]
@@ -169,25 +169,25 @@
       "picks": [
         {
           "horse": "Sea Of Harmony",
-          "odds": "40/1",
+          "odds": "",
           "trainer": "Ismail Mohammed & Jose Santos",
           "wins": 2,
           "runs": 5,
           "sr": 40.0,
           "res": "",
           "pos": null,
-          "stake": 0.08
+          "stake": null
         },
         {
           "horse": "Lydia Touchett",
-          "odds": "14/1",
+          "odds": "",
           "trainer": "Simon Crisford",
           "wins": 6,
           "runs": 16,
           "sr": 38.0,
           "res": "",
           "pos": null,
-          "stake": 0.08
+          "stake": null
         }
       ]
     },
@@ -230,8 +230,8 @@
   ],
   "bank": {
     "open": 7.73,
-    "now": 7.73,
-    "pl": 0.0,
+    "now": 7.57,
+    "pl": -0.16,
     "start": "2026-11-17",
     "start_amt": 10.0
   }
