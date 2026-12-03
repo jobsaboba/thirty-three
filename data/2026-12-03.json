@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generated": "2026-12-03T13:01:43+00:00",
+  "generated": "2026-12-03T13:31:41+00:00",
   "source": "horseracing.net",
   "card_source": "horseracing.net",
   "rule": {
@@ -104,7 +104,7 @@
       "picks": [
         {
           "horse": "Celestial Fire",
-          "odds": "5/2",
+          "odds": "9/4",
           "trainer": "Archie Watson",
           "wins": 2,
           "runs": 6,
@@ -122,7 +122,7 @@
       "picks": [
         {
           "horse": "Solar Mission",
-          "odds": "11/2",
+          "odds": "6/1",
           "trainer": "Georgina Nicholls",
           "wins": 2,
           "runs": 6,
