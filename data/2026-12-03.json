@@ -1,0 +1,238 @@
+{
+  "date": "2026-12-03",
+  "generated": "2026-12-03T06:07:31+00:00",
+  "source": "horseracing.net",
+  "card_source": "horseracing.net",
+  "rule": {
+    "sr_min": 33.0,
+    "wins_min": 2,
+    "days": 14,
+    "min_runners": 8
+  },
+  "hot_trainers": [
+    {
+      "trainer": "Michael Herrington",
+      "wins": 3,
+      "runs": 4,
+      "sr": 75.0
+    },
+    {
+      "trainer": "Michael Bell",
+      "wins": 2,
+      "runs": 4,
+      "sr": 50.0
+    },
+    {
+      "trainer": "Charlie Appleby",
+      "wins": 6,
+      "runs": 12,
+      "sr": 50.0
+    },
+    {
+      "trainer": "Ismail Mohammed & Jose Santos",
+      "wins": 2,
+      "runs": 5,
+      "sr": 40.0
+    },
+    {
+      "trainer": "Dan Horsford",
+      "wins": 2,
+      "runs": 5,
+      "sr": 40.0
+    },
+    {
+      "trainer": "Roger Varian",
+      "wins": 4,
+      "runs": 10,
+      "sr": 40.0
+    },
+    {
+      "trainer": "Simon Crisford",
+      "wins": 6,
+      "runs": 16,
+      "sr": 38.0
+    },
+    {
+      "trainer": "Jane Williams",
+      "wins": 3,
+      "runs": 8,
+      "sr": 38.0
+    },
+    {
+      "trainer": "Jennie Candlish",
+      "wins": 10,
+      "runs": 27,
+      "sr": 37.0
+    },
+    {
+      "trainer": "Joe Tizzard",
+      "wins": 11,
+      "runs": 31,
+      "sr": 35.0
+    },
+    {
+      "trainer": "Georgina Nicholls",
+      "wins": 2,
+      "runs": 6,
+      "sr": 33.0
+    },
+    {
+      "trainer": "Archie Watson",
+      "wins": 2,
+      "runs": 6,
+      "sr": 33.0
+    },
+    {
+      "trainer": "C E Longsdon",
+      "wins": 3,
+      "runs": 9,
+      "sr": 33.3
+    }
+  ],
+  "counts": {
+    "races": 6,
+    "picks": 8,
+    "trainers": 7,
+    "staked": 0.64,
+    "pending": 8
+  },
+  "races": [
+    {
+      "time": "17:15",
+      "meeting": "Chelmsford",
+      "n": 9,
+      "picks": [
+        {
+          "horse": "Celestial Fire",
+          "odds": "9/4",
+          "trainer": "Archie Watson",
+          "wins": 2,
+          "runs": 6,
+          "sr": 33.0,
+          "res": "",
+          "pos": null,
+          "stake": 0.08
+        }
+      ]
+    },
+    {
+      "time": "17:45",
+      "meeting": "Chelmsford",
+      "n": 11,
+      "picks": [
+        {
+          "horse": "Solar Mission",
+          "odds": "7/2",
+          "trainer": "Georgina Nicholls",
+          "wins": 2,
+          "runs": 6,
+          "sr": 33.0,
+          "res": "",
+          "pos": null,
+          "stake": 0.08
+        }
+      ]
+    },
+    {
+      "time": "18:00",
+      "meeting": "Southwell",
+      "n": 11,
+      "picks": [
+        {
+          "horse": "Balmain",
+          "odds": "7/4",
+          "trainer": "Charlie Appleby",
+          "wins": 6,
+          "runs": 12,
+          "sr": 50.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.08
+        },
+        {
+          "horse": "Port Eleonora",
+          "odds": "150/1",
+          "trainer": "Jennie Candlish",
+          "wins": 10,
+          "runs": 27,
+          "sr": 37.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.08
+        }
+      ]
+    },
+    {
+      "time": "18:15",
+      "meeting": "Chelmsford",
+      "n": 9,
+      "picks": [
+        {
+          "horse": "Sea Of Harmony",
+          "odds": "40/1",
+          "trainer": "Ismail Mohammed & Jose Santos",
+          "wins": 2,
+          "runs": 5,
+          "sr": 40.0,
+          "res": "",
+          "pos": null,
+          "stake": 0.08
+        },
+        {
+          "horse": "Lydia Touchett",
+          "odds": "10/1",
+          "trainer": "Simon Crisford",
+          "wins": 6,
+          "runs": 16,
+          "sr": 38.0,
+          "res": "",
+          "pos": null,
+          "stake": 0.08
+        }
+      ]
+    },
+    {
+      "time": "19:00",
+      "meeting": "Southwell",
+      "n": 10,
+      "picks": [
+        {
+          "horse": "Soames Forsyte",
+          "odds": "15/2",
+          "trainer": "Michael Herrington",
+          "wins": 3,
+          "runs": 4,
+          "sr": 75.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.08
+        }
+      ]
+    },
+    {
+      "time": "20:00",
+      "meeting": "Southwell",
+      "n": 14,
+      "picks": [
+        {
+          "horse": "Sprinting Speed",
+          "odds": "10/1",
+          "trainer": "Jennie Candlish",
+          "wins": 10,
+          "runs": 27,
+          "sr": 37.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.08
+        }
+      ]
+    }
+  ],
+  "bank": {
+    "open": 7.73,
+    "now": 7.73,
+    "pl": 0.0,
+    "start": "2026-11-17",
+    "start_amt": 10.0
+  }
+}
