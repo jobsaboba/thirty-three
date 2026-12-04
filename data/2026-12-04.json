@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generated": "2026-12-04T06:07:20+00:00",
+  "generated": "2026-12-04T13:01:38+00:00",
   "source": "horseracing.net",
   "card_source": "horseracing.net",
   "rule": {
@@ -76,13 +76,13 @@
     "picks": 6,
     "trainers": 3,
     "staked": 0.42,
-    "pending": 6
+    "pending": 4
   },
   "races": [
     {
       "time": "12:50",
       "meeting": "Exeter",
-      "n": 16,
+      "n": 14,
       "picks": [
         {
           "horse": "Valiant Soldier",
@@ -91,8 +91,8 @@
           "wins": 9,
           "runs": 21,
           "sr": 42.9,
-          "res": "",
-          "pos": 0,
+          "res": "PLACE",
+          "pos": 3,
           "stake": 0.07
         },
         {
@@ -102,7 +102,7 @@
           "wins": 9,
           "runs": 21,
           "sr": 42.9,
-          "res": "",
+          "res": "LOSE",
           "pos": 0,
           "stake": 0.07
         }
@@ -129,7 +129,7 @@
     {
       "time": "14:26",
       "meeting": "Exeter",
-      "n": 11,
+      "n": 10,
       "picks": [
         {
           "horse": "Action Replay",
@@ -147,7 +147,7 @@
     {
       "time": "15:25",
       "meeting": "Sandown",
-      "n": 11,
+      "n": 9,
       "picks": [
         {
           "horse": "Mistral St Georges",
@@ -183,8 +183,8 @@
   ],
   "bank": {
     "open": 7.41,
-    "now": 7.41,
-    "pl": 0.0,
+    "now": 7.27,
+    "pl": -0.14,
     "start": "2026-11-17",
     "start_amt": 10.0
   }
