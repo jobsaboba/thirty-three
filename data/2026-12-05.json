@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "generated": "2026-12-05T06:07:22+00:00",
+  "generated": "2026-12-05T13:01:47+00:00",
   "source": "horseracing.net",
   "card_source": "horseracing.net",
   "rule": {
@@ -88,13 +88,13 @@
     "picks": 5,
     "trainers": 2,
     "staked": 0.35,
-    "pending": 5
+    "pending": 1
   },
   "races": [
     {
       "time": "11:31",
       "meeting": "Chepstow",
-      "n": 9,
+      "n": 8,
       "picks": [
         {
           "horse": "Double Ten",
@@ -103,8 +103,8 @@
           "wins": 5,
           "runs": 15,
           "sr": 33.0,
-          "res": "",
-          "pos": 0,
+          "res": "PLACE",
+          "pos": 3,
           "stake": 0.07
         }
       ]
@@ -112,7 +112,7 @@
     {
       "time": "12:06",
       "meeting": "Chepstow",
-      "n": 9,
+      "n": 8,
       "picks": [
         {
           "horse": "Step Ahead",
@@ -121,8 +121,8 @@
           "wins": 5,
           "runs": 15,
           "sr": 33.0,
-          "res": "",
-          "pos": 0,
+          "res": "PLACE",
+          "pos": 2,
           "stake": 0.07
         }
       ]
@@ -139,8 +139,8 @@
           "wins": 5,
           "runs": 15,
           "sr": 33.0,
-          "res": "",
-          "pos": 0,
+          "res": "PLACE",
+          "pos": 3,
           "stake": 0.07
         }
       ]
@@ -157,7 +157,7 @@
           "wins": 2,
           "runs": 5,
           "sr": 40.0,
-          "res": "",
+          "res": "LOSE",
           "pos": 0,
           "stake": 0.07
         }
@@ -166,7 +166,7 @@
     {
       "time": "15:27",
       "meeting": "Chepstow",
-      "n": 10,
+      "n": 9,
       "picks": [
         {
           "horse": "Charlwood Street",
@@ -184,8 +184,8 @@
   ],
   "bank": {
     "open": 7.38,
-    "now": 7.38,
-    "pl": 0.0,
+    "now": 7.1,
+    "pl": -0.28,
     "start": "2026-11-17",
     "start_amt": 10.0
   }
