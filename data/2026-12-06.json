@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-06",
+  "generated": "2026-12-06T06:02:17+00:00",
+  "source": "horseracing.net",
+  "card_source": "horseracing.net",
+  "rule": {
+    "sr_min": 33.0,
+    "wins_min": 2,
+    "days": 14,
+    "min_runners": 8
+  },
+  "hot_trainers": [
+    {
+      "trainer": "Jane Williams",
+      "wins": 3,
+      "runs": 8,
+      "sr": 38.0
+    },
+    {
+      "trainer": "Adam Nicol",
+      "wins": 2,
+      "runs": 6,
+      "sr": 33.0
+    },
+    {
+      "trainer": "Mrs E Bishop",
+      "wins": 2,
+      "runs": 3,
+      "sr": 66.7
+    },
+    {
+      "trainer": "S Woods",
+      "wins": 2,
+      "runs": 3,
+      "sr": 66.7
+    },
+    {
+      "trainer": "M Herrington",
+      "wins": 2,
+      "runs": 4,
+      "sr": 50.0
+    },
+    {
+      "trainer": "C E Longsdon",
+      "wins": 4,
+      "runs": 9,
+      "sr": 44.4
+    },
+    {
+      "trainer": "C Appleby",
+      "wins": 5,
+      "runs": 12,
+      "sr": 41.7
+    },
+    {
+      "trainer": "J W Mullins",
+      "wins": 2,
+      "runs": 5,
+      "sr": 40.0
+    },
+    {
+      "trainer": "J P Murtagh",
+      "wins": 3,
+      "runs": 8,
+      "sr": 37.5
+    },
+    {
+      "trainer": "K Bailey M Nicholls",
+      "wins": 5,
+      "runs": 14,
+      "sr": 35.7
+    },
+    {
+      "trainer": "S Crisford",
+      "wins": 5,
+      "runs": 14,
+      "sr": 35.7
+    }
+  ],
+  "counts": {
+    "races": 2,
+    "picks": 2,
+    "trainers": 1,
+    "staked": 0.16,
+    "pending": 2
+  },
+  "races": [
+    {
+      "time": "13:10",
+      "meeting": "Kelso",
+      "n": 16,
+      "picks": [
+        {
+          "horse": "Evaluation",
+          "odds": "8/1",
+          "trainer": "Adam Nicol",
+          "wins": 2,
+          "runs": 6,
+          "sr": 33.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.08
+        }
+      ]
+    },
+    {
+      "time": "14:10",
+      "meeting": "Kelso",
+      "n": 11,
+      "picks": [
+        {
+          "horse": "Wise Eagle",
+          "odds": "14/1",
+          "trainer": "Adam Nicol",
+          "wins": 2,
+          "runs": 6,
+          "sr": 33.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.08
+        }
+      ]
+    }
+  ],
+  "bank": {
+    "open": 8.08,
+    "now": 8.08,
+    "pl": 0.0,
+    "start": "2026-11-17",
+    "start_amt": 10.0
+  }
+}
