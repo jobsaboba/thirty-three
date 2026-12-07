@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "generated": "2026-12-07T14:31:41+00:00",
+  "generated": "2026-12-07T15:01:41+00:00",
   "source": "horseracing.net",
   "card_source": "horseracing.net",
   "rule": {
@@ -82,7 +82,7 @@
     "picks": 11,
     "trainers": 6,
     "staked": 0.99,
-    "pending": 6
+    "pending": 5
   },
   "races": [
     {
@@ -180,8 +180,8 @@
           "wins": 3,
           "runs": 8,
           "sr": 38.0,
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 6,
           "stake": 0.09
         }
       ]
@@ -207,7 +207,7 @@
     {
       "time": "15:25",
       "meeting": "Ffos Las",
-      "n": 15,
+      "n": 14,
       "picks": [
         {
           "horse": "Barton Pass",
@@ -279,8 +279,8 @@
   ],
   "bank": {
     "open": 9.12,
-    "now": 8.84,
-    "pl": -0.28,
+    "now": 8.75,
+    "pl": -0.37,
     "start": "2026-11-17",
     "start_amt": 10.0
   }
