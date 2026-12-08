@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generated": "2026-12-08T06:07:21+00:00",
+  "generated": "2026-12-08T13:01:49+00:00",
   "source": "horseracing.net",
   "card_source": "horseracing.net",
   "rule": {
@@ -96,17 +96,17 @@
     }
   ],
   "counts": {
-    "races": 11,
-    "picks": 12,
+    "races": 9,
+    "picks": 10,
     "trainers": 5,
-    "staked": 0.96,
-    "pending": 12
+    "staked": 0.8,
+    "pending": 10
   },
   "races": [
     {
       "time": "13:00",
       "meeting": "Punchestown",
-      "n": 17,
+      "n": 15,
       "picks": [
         {
           "horse": "Lultimatom",
@@ -151,45 +151,9 @@
       ]
     },
     {
-      "time": "14:05",
-      "meeting": "Punchestown",
-      "n": 8,
-      "picks": [
-        {
-          "horse": "Dawn Cassidy",
-          "odds": "13/8",
-          "trainer": "W P Mullins",
-          "wins": 16,
-          "runs": 42,
-          "sr": 38.1,
-          "res": "",
-          "pos": 0,
-          "stake": 0.08
-        }
-      ]
-    },
-    {
-      "time": "14:17",
-      "meeting": "Fontwell",
-      "n": 10,
-      "picks": [
-        {
-          "horse": "Ami Bondhu",
-          "odds": "2/1",
-          "trainer": "Nick Gifford",
-          "wins": 2,
-          "runs": 4,
-          "sr": 50.0,
-          "res": "",
-          "pos": 0,
-          "stake": 0.08
-        }
-      ]
-    },
-    {
       "time": "15:27",
       "meeting": "Fontwell",
-      "n": 13,
+      "n": 12,
       "picks": [
         {
           "horse": "Flimsy Nosebag",
@@ -207,7 +171,7 @@
     {
       "time": "16:45",
       "meeting": "Southwell",
-      "n": 9,
+      "n": 8,
       "picks": [
         {
           "horse": "Listening In",
