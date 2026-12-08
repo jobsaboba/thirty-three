@@ -1,0 +1,323 @@
+{
+  "date": "2026-12-08",
+  "generated": "2026-12-08T06:07:21+00:00",
+  "source": "horseracing.net",
+  "card_source": "horseracing.net",
+  "rule": {
+    "sr_min": 33.0,
+    "wins_min": 2,
+    "days": 14,
+    "min_runners": 8
+  },
+  "hot_trainers": [
+    {
+      "trainer": "Nick Gifford",
+      "wins": 2,
+      "runs": 4,
+      "sr": 50.0
+    },
+    {
+      "trainer": "Charlie Longsdon",
+      "wins": 5,
+      "runs": 11,
+      "sr": 45.0
+    },
+    {
+      "trainer": "Ed Dunlop",
+      "wins": 3,
+      "runs": 8,
+      "sr": 38.0
+    },
+    {
+      "trainer": "Roger Varian",
+      "wins": 3,
+      "runs": 8,
+      "sr": 38.0
+    },
+    {
+      "trainer": "Jennie Candlish",
+      "wins": 9,
+      "runs": 25,
+      "sr": 36.0
+    },
+    {
+      "trainer": "R L Llewellyn",
+      "wins": 2,
+      "runs": 3,
+      "sr": 66.7
+    },
+    {
+      "trainer": "Mrs E Bishop",
+      "wins": 2,
+      "runs": 3,
+      "sr": 66.7
+    },
+    {
+      "trainer": "M Herrington",
+      "wins": 2,
+      "runs": 4,
+      "sr": 50.0
+    },
+    {
+      "trainer": "Martin Dunne",
+      "wins": 2,
+      "runs": 5,
+      "sr": 40.0
+    },
+    {
+      "trainer": "W P Mullins",
+      "wins": 16,
+      "runs": 42,
+      "sr": 38.1
+    },
+    {
+      "trainer": "J P Murtagh",
+      "wins": 3,
+      "runs": 8,
+      "sr": 37.5
+    },
+    {
+      "trainer": "C Appleby",
+      "wins": 4,
+      "runs": 11,
+      "sr": 36.4
+    },
+    {
+      "trainer": "S Crisford",
+      "wins": 5,
+      "runs": 14,
+      "sr": 35.7
+    },
+    {
+      "trainer": "T Lacey",
+      "wins": 3,
+      "runs": 9,
+      "sr": 33.3
+    }
+  ],
+  "counts": {
+    "races": 11,
+    "picks": 12,
+    "trainers": 5,
+    "staked": 0.96,
+    "pending": 12
+  },
+  "races": [
+    {
+      "time": "13:00",
+      "meeting": "Punchestown",
+      "n": 17,
+      "picks": [
+        {
+          "horse": "Lultimatom",
+          "odds": "13/8",
+          "trainer": "W P Mullins",
+          "wins": 16,
+          "runs": 42,
+          "sr": 38.1,
+          "res": "",
+          "pos": 0,
+          "stake": 0.08
+        },
+        {
+          "horse": "Porthill",
+          "odds": "5/2",
+          "trainer": "W P Mullins",
+          "wins": 16,
+          "runs": 42,
+          "sr": 38.1,
+          "res": "",
+          "pos": 0,
+          "stake": 0.08
+        }
+      ]
+    },
+    {
+      "time": "13:45",
+      "meeting": "Fontwell",
+      "n": 12,
+      "picks": [
+        {
+          "horse": "Safari",
+          "odds": "66/1",
+          "trainer": "Nick Gifford",
+          "wins": 2,
+          "runs": 4,
+          "sr": 50.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.08
+        }
+      ]
+    },
+    {
+      "time": "14:05",
+      "meeting": "Punchestown",
+      "n": 8,
+      "picks": [
+        {
+          "horse": "Dawn Cassidy",
+          "odds": "13/8",
+          "trainer": "W P Mullins",
+          "wins": 16,
+          "runs": 42,
+          "sr": 38.1,
+          "res": "",
+          "pos": 0,
+          "stake": 0.08
+        }
+      ]
+    },
+    {
+      "time": "14:17",
+      "meeting": "Fontwell",
+      "n": 10,
+      "picks": [
+        {
+          "horse": "Ami Bondhu",
+          "odds": "2/1",
+          "trainer": "Nick Gifford",
+          "wins": 2,
+          "runs": 4,
+          "sr": 50.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.08
+        }
+      ]
+    },
+    {
+      "time": "15:27",
+      "meeting": "Fontwell",
+      "n": 13,
+      "picks": [
+        {
+          "horse": "Flimsy Nosebag",
+          "odds": "14/1",
+          "trainer": "Nick Gifford",
+          "wins": 2,
+          "runs": 4,
+          "sr": 50.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.08
+        }
+      ]
+    },
+    {
+      "time": "16:45",
+      "meeting": "Southwell",
+      "n": 9,
+      "picks": [
+        {
+          "horse": "Listening In",
+          "odds": "11/4",
+          "trainer": "Roger Varian",
+          "wins": 3,
+          "runs": 8,
+          "sr": 38.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.08
+        }
+      ]
+    },
+    {
+      "time": "17:15",
+      "meeting": "Southwell",
+      "n": 8,
+      "picks": [
+        {
+          "horse": "Enamored",
+          "odds": "6/1",
+          "trainer": "Ed Dunlop",
+          "wins": 3,
+          "runs": 8,
+          "sr": 38.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.08
+        }
+      ]
+    },
+    {
+      "time": "17:30",
+      "meeting": "Wolverhampton",
+      "n": 8,
+      "picks": [
+        {
+          "horse": "Obsidian Bay",
+          "odds": "12/1",
+          "trainer": "Jennie Candlish",
+          "wins": 9,
+          "runs": 25,
+          "sr": 36.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.08
+        }
+      ]
+    },
+    {
+      "time": "18:30",
+      "meeting": "Wolverhampton",
+      "n": 12,
+      "picks": [
+        {
+          "horse": "Palms Oasis",
+          "odds": "4/1",
+          "trainer": "Roger Varian",
+          "wins": 3,
+          "runs": 8,
+          "sr": 38.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.08
+        }
+      ]
+    },
+    {
+      "time": "19:30",
+      "meeting": "Wolverhampton",
+      "n": 12,
+      "picks": [
+        {
+          "horse": "Napolian",
+          "odds": "33/1",
+          "trainer": "Jennie Candlish",
+          "wins": 9,
+          "runs": 25,
+          "sr": 36.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.08
+        }
+      ]
+    },
+    {
+      "time": "20:00",
+      "meeting": "Wolverhampton",
+      "n": 10,
+      "picks": [
+        {
+          "horse": "Rosenpur",
+          "odds": "10/1",
+          "trainer": "Jennie Candlish",
+          "wins": 9,
+          "runs": 25,
+          "sr": 36.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.08
+        }
+      ]
+    }
+  ],
+  "bank": {
+    "open": 8.3,
+    "now": 8.3,
+    "pl": 0.0,
+    "start": "2026-11-17",
+    "start_amt": 10.0
+  }
+}
