@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generated": "2026-12-09T06:07:20+00:00",
+  "generated": "2026-12-09T13:01:59+00:00",
   "source": "horseracing.net",
   "card_source": "horseracing.net",
   "rule": {
@@ -150,11 +150,11 @@
     }
   ],
   "counts": {
-    "races": 15,
-    "picks": 22,
-    "trainers": 11,
-    "staked": 1.54,
-    "pending": 22
+    "races": 13,
+    "picks": 19,
+    "trainers": 10,
+    "staked": 1.33,
+    "pending": 16
   },
   "races": [
     {
@@ -169,8 +169,8 @@
           "wins": 9,
           "runs": 21,
           "sr": 43.0,
-          "res": "",
-          "pos": 0,
+          "res": "PLACE",
+          "pos": 2,
           "stake": 0.07
         }
       ]
@@ -187,8 +187,8 @@
           "wins": 5,
           "runs": 11,
           "sr": 45.0,
-          "res": "",
-          "pos": 0,
+          "res": "PLACE",
+          "pos": 3,
           "stake": 0.07
         },
         {
@@ -198,8 +198,8 @@
           "wins": 5,
           "runs": 15,
           "sr": 33.3,
-          "res": "",
-          "pos": 0,
+          "res": "WIN",
+          "pos": 1,
           "stake": 0.07
         }
       ]
@@ -294,7 +294,7 @@
     {
       "time": "15:06",
       "meeting": "Hexham",
-      "n": 11,
+      "n": 10,
       "picks": [
         {
           "horse": "Masterminding",
@@ -303,35 +303,6 @@
           "wins": 2,
           "runs": 4,
           "sr": 50.0,
-          "res": "",
-          "pos": 0,
-          "stake": 0.07
-        },
-        {
-          "horse": "Alidam",
-          "odds": "3/1",
-          "trainer": "Jennie Candlish",
-          "wins": 9,
-          "runs": 21,
-          "sr": 43.0,
-          "res": "",
-          "pos": 0,
-          "stake": 0.07
-        }
-      ]
-    },
-    {
-      "time": "15:24",
-      "meeting": "Lingfield",
-      "n": 14,
-      "picks": [
-        {
-          "horse": "Cancan In The Rain",
-          "odds": "10/1",
-          "trainer": "Gihan Arnolda",
-          "wins": 2,
-          "runs": 5,
-          "sr": 40.0,
           "res": "",
           "pos": 0,
           "stake": 0.07
@@ -395,7 +366,7 @@
     {
       "time": "17:45",
       "meeting": "Dundalk",
-      "n": 14,
+      "n": 13,
       "picks": [
         {
           "horse": "Professor Finnegan",
@@ -458,27 +429,9 @@
       ]
     },
     {
-      "time": "19:30",
-      "meeting": "Kempton",
-      "n": 14,
-      "picks": [
-        {
-          "horse": "Zachary Hickes",
-          "odds": "5/1",
-          "trainer": "Roger Varian",
-          "wins": 3,
-          "runs": 9,
-          "sr": 33.0,
-          "res": "",
-          "pos": 0,
-          "stake": 0.07
-        }
-      ]
-    },
-    {
       "time": "20:30",
       "meeting": "Kempton",
-      "n": 14,
+      "n": 13,
       "picks": [
         {
           "horse": "My Boy Harry",
@@ -507,8 +460,8 @@
   ],
   "bank": {
     "open": 7.5,
-    "now": 7.5,
-    "pl": 0.0,
+    "now": 7.54,
+    "pl": 0.04,
     "start": "2026-11-17",
     "start_amt": 10.0
   }
