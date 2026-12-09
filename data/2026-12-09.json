@@ -1,0 +1,515 @@
+{
+  "date": "2026-12-09",
+  "generated": "2026-12-09T06:07:20+00:00",
+  "source": "horseracing.net",
+  "card_source": "horseracing.net",
+  "rule": {
+    "sr_min": 33.0,
+    "wins_min": 2,
+    "days": 14,
+    "min_runners": 8
+  },
+  "hot_trainers": [
+    {
+      "trainer": "Hayley Burton",
+      "wins": 2,
+      "runs": 2,
+      "sr": 100.0
+    },
+    {
+      "trainer": "James Moffatt",
+      "wins": 2,
+      "runs": 4,
+      "sr": 50.0
+    },
+    {
+      "trainer": "J P Murtagh",
+      "wins": 4,
+      "runs": 8,
+      "sr": 50.0
+    },
+    {
+      "trainer": "Charlie Appleby",
+      "wins": 5,
+      "runs": 10,
+      "sr": 50.0
+    },
+    {
+      "trainer": "Charlie Longsdon",
+      "wins": 5,
+      "runs": 11,
+      "sr": 45.0
+    },
+    {
+      "trainer": "Jennie Candlish",
+      "wins": 9,
+      "runs": 21,
+      "sr": 43.0
+    },
+    {
+      "trainer": "Gihan Arnolda",
+      "wins": 2,
+      "runs": 5,
+      "sr": 40.0
+    },
+    {
+      "trainer": "Martin Dunne",
+      "wins": 2,
+      "runs": 5,
+      "sr": 40.0
+    },
+    {
+      "trainer": "Ed Dunlop",
+      "wins": 3,
+      "runs": 8,
+      "sr": 38.0
+    },
+    {
+      "trainer": "Roger Varian",
+      "wins": 3,
+      "runs": 9,
+      "sr": 33.0
+    },
+    {
+      "trainer": "R Donohoe",
+      "wins": 2,
+      "runs": 3,
+      "sr": 66.7
+    },
+    {
+      "trainer": "R Spencer",
+      "wins": 2,
+      "runs": 3,
+      "sr": 66.7
+    },
+    {
+      "trainer": "R L Llewellyn",
+      "wins": 2,
+      "runs": 3,
+      "sr": 66.7
+    },
+    {
+      "trainer": "Mrs E Bishop",
+      "wins": 2,
+      "runs": 3,
+      "sr": 66.7
+    },
+    {
+      "trainer": "M Herrington",
+      "wins": 2,
+      "runs": 4,
+      "sr": 50.0
+    },
+    {
+      "trainer": "Jack Jones",
+      "wins": 2,
+      "runs": 5,
+      "sr": 40.0
+    },
+    {
+      "trainer": "M Botti",
+      "wins": 6,
+      "runs": 15,
+      "sr": 40.0
+    },
+    {
+      "trainer": "Mrs M Rowley",
+      "wins": 2,
+      "runs": 5,
+      "sr": 40.0
+    },
+    {
+      "trainer": "T Lacey",
+      "wins": 3,
+      "runs": 8,
+      "sr": 37.5
+    },
+    {
+      "trainer": "P A Fahy",
+      "wins": 2,
+      "runs": 6,
+      "sr": 33.3
+    },
+    {
+      "trainer": "D Loughnane",
+      "wins": 5,
+      "runs": 15,
+      "sr": 33.3
+    },
+    {
+      "trainer": "J W Mullins",
+      "wins": 2,
+      "runs": 6,
+      "sr": 33.3
+    },
+    {
+      "trainer": "S England",
+      "wins": 5,
+      "runs": 15,
+      "sr": 33.3
+    }
+  ],
+  "counts": {
+    "races": 15,
+    "picks": 22,
+    "trainers": 11,
+    "staked": 1.54,
+    "pending": 22
+  },
+  "races": [
+    {
+      "time": "12:01",
+      "meeting": "Hexham",
+      "n": 11,
+      "picks": [
+        {
+          "horse": "Popton Point",
+          "odds": "6/1",
+          "trainer": "Jennie Candlish",
+          "wins": 9,
+          "runs": 21,
+          "sr": 43.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "12:31",
+      "meeting": "Hexham",
+      "n": 12,
+      "picks": [
+        {
+          "horse": "Supreme Force",
+          "odds": "7/2",
+          "trainer": "Charlie Longsdon",
+          "wins": 5,
+          "runs": 11,
+          "sr": 45.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        },
+        {
+          "horse": "Lost Frequencies",
+          "odds": "5/2",
+          "trainer": "S England",
+          "wins": 5,
+          "runs": 15,
+          "sr": 33.3,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "13:54",
+      "meeting": "Lingfield",
+      "n": 12,
+      "picks": [
+        {
+          "horse": "Chapman's Peak",
+          "odds": "8/1",
+          "trainer": "Ed Dunlop",
+          "wins": 3,
+          "runs": 8,
+          "sr": 38.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "14:06",
+      "meeting": "Hexham",
+      "n": 10,
+      "picks": [
+        {
+          "horse": "Got Grey",
+          "odds": "10/1",
+          "trainer": "James Moffatt",
+          "wins": 2,
+          "runs": 4,
+          "sr": 50.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        },
+        {
+          "horse": "Last Man d'Arcy",
+          "odds": "5/1",
+          "trainer": "Jennie Candlish",
+          "wins": 9,
+          "runs": 21,
+          "sr": 43.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        },
+        {
+          "horse": "Disco Annie",
+          "odds": "10/1",
+          "trainer": "S England",
+          "wins": 5,
+          "runs": 15,
+          "sr": 33.3,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "14:36",
+      "meeting": "Hexham",
+      "n": 10,
+      "picks": [
+        {
+          "horse": "Secret Secret",
+          "odds": "14/1",
+          "trainer": "James Moffatt",
+          "wins": 2,
+          "runs": 4,
+          "sr": 50.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        },
+        {
+          "horse": "The Brave Guy",
+          "odds": "10/3",
+          "trainer": "Jennie Candlish",
+          "wins": 9,
+          "runs": 21,
+          "sr": 43.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "15:06",
+      "meeting": "Hexham",
+      "n": 11,
+      "picks": [
+        {
+          "horse": "Masterminding",
+          "odds": "7/2",
+          "trainer": "James Moffatt",
+          "wins": 2,
+          "runs": 4,
+          "sr": 50.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        },
+        {
+          "horse": "Alidam",
+          "odds": "3/1",
+          "trainer": "Jennie Candlish",
+          "wins": 9,
+          "runs": 21,
+          "sr": 43.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "15:24",
+      "meeting": "Lingfield",
+      "n": 14,
+      "picks": [
+        {
+          "horse": "Cancan In The Rain",
+          "odds": "10/1",
+          "trainer": "Gihan Arnolda",
+          "wins": 2,
+          "runs": 5,
+          "sr": 40.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "16:45",
+      "meeting": "Dundalk",
+      "n": 14,
+      "picks": [
+        {
+          "horse": "Kariata",
+          "odds": "14/1",
+          "trainer": "J P Murtagh",
+          "wins": 4,
+          "runs": 8,
+          "sr": 50.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "17:00",
+      "meeting": "Kempton",
+      "n": 10,
+      "picks": [
+        {
+          "horse": "Future Role",
+          "odds": "11/4",
+          "trainer": "Charlie Appleby",
+          "wins": 5,
+          "runs": 10,
+          "sr": 50.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "17:30",
+      "meeting": "Kempton",
+      "n": 13,
+      "picks": [
+        {
+          "horse": "Superstorm",
+          "odds": "2/1",
+          "trainer": "Hayley Burton",
+          "wins": 2,
+          "runs": 2,
+          "sr": 100.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "17:45",
+      "meeting": "Dundalk",
+      "n": 14,
+      "picks": [
+        {
+          "horse": "Professor Finnegan",
+          "odds": "3/1",
+          "trainer": "J P Murtagh",
+          "wins": 4,
+          "runs": 8,
+          "sr": 50.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "18:30",
+      "meeting": "Kempton",
+      "n": 10,
+      "picks": [
+        {
+          "horse": "Natural Storm",
+          "odds": "11/10",
+          "trainer": "Charlie Appleby",
+          "wins": 5,
+          "runs": 10,
+          "sr": 50.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "19:00",
+      "meeting": "Kempton",
+      "n": 8,
+      "picks": [
+        {
+          "horse": "Time To Turn",
+          "odds": "2/1",
+          "trainer": "Charlie Appleby",
+          "wins": 5,
+          "runs": 10,
+          "sr": 50.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        },
+        {
+          "horse": "Tyrrhenian Sea",
+          "odds": "9/2",
+          "trainer": "Roger Varian",
+          "wins": 3,
+          "runs": 9,
+          "sr": 33.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "19:30",
+      "meeting": "Kempton",
+      "n": 14,
+      "picks": [
+        {
+          "horse": "Zachary Hickes",
+          "odds": "5/1",
+          "trainer": "Roger Varian",
+          "wins": 3,
+          "runs": 9,
+          "sr": 33.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "20:30",
+      "meeting": "Kempton",
+      "n": 14,
+      "picks": [
+        {
+          "horse": "My Boy Harry",
+          "odds": "6/1",
+          "trainer": "Hayley Burton",
+          "wins": 2,
+          "runs": 2,
+          "sr": 100.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        },
+        {
+          "horse": "Tactical Plan",
+          "odds": "8/1",
+          "trainer": "Martin Dunne",
+          "wins": 2,
+          "runs": 5,
+          "sr": 40.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    }
+  ],
+  "bank": {
+    "open": 7.5,
+    "now": 7.5,
+    "pl": 0.0,
+    "start": "2026-11-17",
+    "start_amt": 10.0
+  }
+}
