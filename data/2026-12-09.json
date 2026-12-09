@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generated": "2026-12-09T18:02:26+00:00",
+  "generated": "2026-12-09T19:02:17+00:00",
   "source": "horseracing.net",
   "card_source": "horseracing.net",
   "rule": {
@@ -154,7 +154,7 @@
     "picks": 19,
     "trainers": 10,
     "staked": 1.33,
-    "pending": 5
+    "pending": 4
   },
   "races": [
     {
@@ -393,8 +393,8 @@
           "wins": 5,
           "runs": 10,
           "sr": 50.0,
-          "res": "",
-          "pos": 0,
+          "res": "WIN",
+          "pos": 1,
           "stake": 0.07
         }
       ]
@@ -431,7 +431,7 @@
     {
       "time": "20:30",
       "meeting": "Kempton",
-      "n": 13,
+      "n": 12,
       "picks": [
         {
           "horse": "My Boy Harry",
@@ -460,8 +460,8 @@
   ],
   "bank": {
     "open": 7.5,
-    "now": 7.81,
-    "pl": 0.31,
+    "now": 7.89,
+    "pl": 0.39,
     "start": "2026-11-17",
     "start_amt": 10.0
   }
