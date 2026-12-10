@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "generated": "2026-12-10T07:32:45+00:00",
+  "generated": "2026-12-10T13:02:17+00:00",
   "source": "horseracing.net",
   "card_source": "horseracing.net",
   "rule": {
@@ -115,11 +115,11 @@
     }
   ],
   "counts": {
-    "races": 7,
-    "picks": 9,
+    "races": 6,
+    "picks": 8,
     "trainers": 5,
-    "staked": 0.72,
-    "pending": 9
+    "staked": 0.64,
+    "pending": 7
   },
   "races": [
     {
@@ -134,7 +134,7 @@
           "wins": 6,
           "runs": 12,
           "sr": 50.0,
-          "res": "",
+          "res": "LOSE",
           "pos": 0,
           "stake": 0.08
         }
@@ -212,7 +212,7 @@
       "picks": [
         {
           "horse": "Joseph Banks",
-          "odds": "66/1",
+          "odds": "150/1",
           "trainer": "E A L Dunlop",
           "wins": 4,
           "runs": 8,
@@ -230,7 +230,7 @@
       "picks": [
         {
           "horse": "Now U Have It",
-          "odds": "15/2",
+          "odds": "14/1",
           "trainer": "Jack Jones",
           "wins": 2,
           "runs": 4,
@@ -241,25 +241,7 @@
         },
         {
           "horse": "Train In Vain",
-          "odds": "4/1",
-          "trainer": "M Botti",
-          "wins": 6,
-          "runs": 13,
-          "sr": 46.2,
-          "res": "",
-          "pos": null,
-          "stake": 0.08
-        }
-      ]
-    },
-    {
-      "time": "20:00",
-      "meeting": "Chelmsford",
-      "n": 8,
-      "picks": [
-        {
-          "horse": "Advancing",
-          "odds": "7/1",
+          "odds": "7/2",
           "trainer": "M Botti",
           "wins": 6,
           "runs": 13,
@@ -273,8 +255,8 @@
   ],
   "bank": {
     "open": 7.61,
-    "now": 7.61,
-    "pl": 0.0,
+    "now": 7.53,
+    "pl": -0.08,
     "start": "2026-11-17",
     "start_amt": 10.0
   }
