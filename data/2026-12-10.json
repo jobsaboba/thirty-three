@@ -1,13 +1,14 @@
 {
   "date": "2026-12-10",
-  "generated": "2026-12-10T06:07:36+00:00",
+  "generated": "2026-12-10T07:32:45+00:00",
   "source": "horseracing.net",
   "card_source": "horseracing.net",
   "rule": {
     "sr_min": 33.0,
     "wins_min": 2,
     "days": 14,
-    "min_runners": 8
+    "min_runners": 8,
+    "min_odds": 3.0
   },
   "hot_trainers": [
     {
@@ -114,11 +115,11 @@
     }
   ],
   "counts": {
-    "races": 8,
-    "picks": 11,
+    "races": 7,
+    "picks": 9,
     "trainers": 5,
     "staked": 0.72,
-    "pending": 11
+    "pending": 9
   },
   "races": [
     {
@@ -205,24 +206,6 @@
       ]
     },
     {
-      "time": "17:00",
-      "meeting": "Chelmsford",
-      "n": 12,
-      "picks": [
-        {
-          "horse": "Pride's Queen",
-          "odds": "",
-          "trainer": "M Botti",
-          "wins": 6,
-          "runs": 13,
-          "sr": 46.2,
-          "res": "",
-          "pos": null,
-          "stake": null
-        }
-      ]
-    },
-    {
       "time": "18:30",
       "meeting": "Chelmsford",
       "n": 11,
@@ -237,17 +220,6 @@
           "res": "",
           "pos": null,
           "stake": 0.08
-        },
-        {
-          "horse": "Pride's King",
-          "odds": "",
-          "trainer": "M Botti",
-          "wins": 6,
-          "runs": 13,
-          "sr": 46.2,
-          "res": "",
-          "pos": null,
-          "stake": null
         }
       ]
     },
