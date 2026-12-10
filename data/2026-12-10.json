@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "generated": "2026-12-10T15:32:13+00:00",
+  "generated": "2026-12-10T18:32:03+00:00",
   "source": "horseracing.net",
   "card_source": "horseracing.net",
   "rule": {
@@ -212,7 +212,7 @@
       "picks": [
         {
           "horse": "Joseph Banks",
-          "odds": "150/1",
+          "odds": "200/1",
           "trainer": "E A L Dunlop",
           "wins": 4,
           "runs": 8,
