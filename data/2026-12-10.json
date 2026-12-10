@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "generated": "2026-12-10T18:32:03+00:00",
+  "generated": "2026-12-10T19:02:20+00:00",
   "source": "horseracing.net",
   "card_source": "horseracing.net",
   "rule": {
@@ -115,11 +115,11 @@
     }
   ],
   "counts": {
-    "races": 6,
-    "picks": 7,
-    "trainers": 4,
-    "staked": 0.56,
-    "pending": 2
+    "races": 5,
+    "picks": 6,
+    "trainers": 3,
+    "staked": 0.48,
+    "pending": 1
   },
   "races": [
     {
@@ -206,31 +206,13 @@
       ]
     },
     {
-      "time": "18:30",
-      "meeting": "Chelmsford",
-      "n": 11,
-      "picks": [
-        {
-          "horse": "Joseph Banks",
-          "odds": "200/1",
-          "trainer": "E A L Dunlop",
-          "wins": 4,
-          "runs": 8,
-          "sr": 50.0,
-          "res": "",
-          "pos": null,
-          "stake": 0.08
-        }
-      ]
-    },
-    {
       "time": "19:00",
       "meeting": "Chelmsford",
       "n": 11,
       "picks": [
         {
           "horse": "Now U Have It",
-          "odds": "20/1",
+          "odds": "25/1",
           "trainer": "Jack Jones",
           "wins": 2,
           "runs": 4,
