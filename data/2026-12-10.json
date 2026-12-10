@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "generated": "2026-12-10T14:31:54+00:00",
+  "generated": "2026-12-10T15:02:38+00:00",
   "source": "horseracing.net",
   "card_source": "horseracing.net",
   "rule": {
@@ -116,10 +116,10 @@
   ],
   "counts": {
     "races": 6,
-    "picks": 8,
-    "trainers": 5,
-    "staked": 0.64,
-    "pending": 5
+    "picks": 7,
+    "trainers": 4,
+    "staked": 0.56,
+    "pending": 3
   },
   "races": [
     {
@@ -181,8 +181,8 @@
           "wins": 6,
           "runs": 12,
           "sr": 50.0,
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 4,
           "stake": 0.08
         }
       ]
@@ -230,22 +230,11 @@
       "picks": [
         {
           "horse": "Now U Have It",
-          "odds": "14/1",
+          "odds": "20/1",
           "trainer": "Jack Jones",
           "wins": 2,
           "runs": 4,
           "sr": 50.0,
-          "res": "",
-          "pos": null,
-          "stake": 0.08
-        },
-        {
-          "horse": "Train In Vain",
-          "odds": "10/3",
-          "trainer": "M Botti",
-          "wins": 6,
-          "runs": 13,
-          "sr": 46.2,
           "res": "",
           "pos": null,
           "stake": 0.08
@@ -255,8 +244,8 @@
   ],
   "bank": {
     "open": 7.61,
-    "now": 7.37,
-    "pl": -0.24,
+    "now": 7.29,
+    "pl": -0.32,
     "start": "2026-11-17",
     "start_amt": 10.0
   }
