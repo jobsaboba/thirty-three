@@ -1,0 +1,309 @@
+{
+  "date": "2026-12-10",
+  "generated": "2026-12-10T06:07:36+00:00",
+  "source": "horseracing.net",
+  "card_source": "horseracing.net",
+  "rule": {
+    "sr_min": 33.0,
+    "wins_min": 2,
+    "days": 14,
+    "min_runners": 8
+  },
+  "hot_trainers": [
+    {
+      "trainer": "Charlie Longsdon",
+      "wins": 6,
+      "runs": 12,
+      "sr": 50.0
+    },
+    {
+      "trainer": "Jack Jones",
+      "wins": 2,
+      "runs": 4,
+      "sr": 50.0
+    },
+    {
+      "trainer": "Syd Hosie",
+      "wins": 2,
+      "runs": 6,
+      "sr": 33.0
+    },
+    {
+      "trainer": "R Donohoe",
+      "wins": 2,
+      "runs": 3,
+      "sr": 66.7
+    },
+    {
+      "trainer": "R Spencer",
+      "wins": 2,
+      "runs": 3,
+      "sr": 66.7
+    },
+    {
+      "trainer": "R L Llewellyn",
+      "wins": 2,
+      "runs": 3,
+      "sr": 66.7
+    },
+    {
+      "trainer": "Mrs E Bishop",
+      "wins": 2,
+      "runs": 3,
+      "sr": 66.7
+    },
+    {
+      "trainer": "E A L Dunlop",
+      "wins": 4,
+      "runs": 8,
+      "sr": 50.0
+    },
+    {
+      "trainer": "M Herrington",
+      "wins": 2,
+      "runs": 4,
+      "sr": 50.0
+    },
+    {
+      "trainer": "M Botti",
+      "wins": 6,
+      "runs": 13,
+      "sr": 46.2
+    },
+    {
+      "trainer": "James Moffatt",
+      "wins": 2,
+      "runs": 5,
+      "sr": 40.0
+    },
+    {
+      "trainer": "C Appleby",
+      "wins": 4,
+      "runs": 10,
+      "sr": 40.0
+    },
+    {
+      "trainer": "S England",
+      "wins": 5,
+      "runs": 14,
+      "sr": 35.7
+    },
+    {
+      "trainer": "P R Chamings",
+      "wins": 2,
+      "runs": 6,
+      "sr": 33.3
+    },
+    {
+      "trainer": "P A Fahy",
+      "wins": 2,
+      "runs": 6,
+      "sr": 33.3
+    },
+    {
+      "trainer": "K R Burke",
+      "wins": 2,
+      "runs": 6,
+      "sr": 33.3
+    },
+    {
+      "trainer": "J W Mullins",
+      "wins": 2,
+      "runs": 6,
+      "sr": 33.3
+    }
+  ],
+  "counts": {
+    "races": 8,
+    "picks": 11,
+    "trainers": 5,
+    "staked": 0.72,
+    "pending": 11
+  },
+  "races": [
+    {
+      "time": "12:45",
+      "meeting": "Newcastle",
+      "n": 10,
+      "picks": [
+        {
+          "horse": "Donegal",
+          "odds": "7/2",
+          "trainer": "Charlie Longsdon",
+          "wins": 6,
+          "runs": 12,
+          "sr": 50.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.08
+        }
+      ]
+    },
+    {
+      "time": "12:55",
+      "meeting": "Warwick",
+      "n": 15,
+      "picks": [
+        {
+          "horse": "The Bardman",
+          "odds": "25/1",
+          "trainer": "Charlie Longsdon",
+          "wins": 6,
+          "runs": 12,
+          "sr": 50.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.08
+        },
+        {
+          "horse": "Soldier In Defence",
+          "odds": "100/1",
+          "trainer": "Syd Hosie",
+          "wins": 2,
+          "runs": 6,
+          "sr": 33.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.08
+        }
+      ]
+    },
+    {
+      "time": "14:25",
+      "meeting": "Warwick",
+      "n": 14,
+      "picks": [
+        {
+          "horse": "Sign Again",
+          "odds": "14/1",
+          "trainer": "Charlie Longsdon",
+          "wins": 6,
+          "runs": 12,
+          "sr": 50.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.08
+        }
+      ]
+    },
+    {
+      "time": "14:55",
+      "meeting": "Warwick",
+      "n": 14,
+      "picks": [
+        {
+          "horse": "Chemoulin",
+          "odds": "10/1",
+          "trainer": "Charlie Longsdon",
+          "wins": 6,
+          "runs": 12,
+          "sr": 50.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.08
+        }
+      ]
+    },
+    {
+      "time": "17:00",
+      "meeting": "Chelmsford",
+      "n": 12,
+      "picks": [
+        {
+          "horse": "Pride's Queen",
+          "odds": "",
+          "trainer": "M Botti",
+          "wins": 6,
+          "runs": 13,
+          "sr": 46.2,
+          "res": "",
+          "pos": null,
+          "stake": null
+        }
+      ]
+    },
+    {
+      "time": "18:30",
+      "meeting": "Chelmsford",
+      "n": 11,
+      "picks": [
+        {
+          "horse": "Joseph Banks",
+          "odds": "66/1",
+          "trainer": "E A L Dunlop",
+          "wins": 4,
+          "runs": 8,
+          "sr": 50.0,
+          "res": "",
+          "pos": null,
+          "stake": 0.08
+        },
+        {
+          "horse": "Pride's King",
+          "odds": "",
+          "trainer": "M Botti",
+          "wins": 6,
+          "runs": 13,
+          "sr": 46.2,
+          "res": "",
+          "pos": null,
+          "stake": null
+        }
+      ]
+    },
+    {
+      "time": "19:00",
+      "meeting": "Chelmsford",
+      "n": 11,
+      "picks": [
+        {
+          "horse": "Now U Have It",
+          "odds": "15/2",
+          "trainer": "Jack Jones",
+          "wins": 2,
+          "runs": 4,
+          "sr": 50.0,
+          "res": "",
+          "pos": null,
+          "stake": 0.08
+        },
+        {
+          "horse": "Train In Vain",
+          "odds": "4/1",
+          "trainer": "M Botti",
+          "wins": 6,
+          "runs": 13,
+          "sr": 46.2,
+          "res": "",
+          "pos": null,
+          "stake": 0.08
+        }
+      ]
+    },
+    {
+      "time": "20:00",
+      "meeting": "Chelmsford",
+      "n": 8,
+      "picks": [
+        {
+          "horse": "Advancing",
+          "odds": "7/1",
+          "trainer": "M Botti",
+          "wins": 6,
+          "runs": 13,
+          "sr": 46.2,
+          "res": "",
+          "pos": null,
+          "stake": 0.08
+        }
+      ]
+    }
+  ],
+  "bank": {
+    "open": 7.61,
+    "now": 7.61,
+    "pl": 0.0,
+    "start": "2026-11-17",
+    "start_amt": 10.0
+  }
+}
