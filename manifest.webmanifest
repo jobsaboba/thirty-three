@@ -1,7 +1,7 @@
 {
   "name": "33% — Top Trainers",
   "short_name": "33%",
-  "description": "Every horse whose trainer has 3+ wins and a 33%+ strike rate over the last 14 days.",
+  "description": "Every horse at 3/1 or bigger whose trainer has 2+ wins and a 33%+ strike rate over the last 14 days.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
