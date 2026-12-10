@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "generated": "2026-12-10T19:02:20+00:00",
+  "generated": "2026-12-10T19:32:01+00:00",
   "source": "horseracing.net",
   "card_source": "horseracing.net",
   "rule": {
@@ -115,11 +115,11 @@
     }
   ],
   "counts": {
-    "races": 5,
-    "picks": 6,
-    "trainers": 3,
-    "staked": 0.48,
-    "pending": 1
+    "races": 4,
+    "picks": 5,
+    "trainers": 2,
+    "staked": 0.4,
+    "pending": 0
   },
   "races": [
     {
@@ -201,24 +201,6 @@
           "sr": 50.0,
           "res": "WIN",
           "pos": 1,
-          "stake": 0.08
-        }
-      ]
-    },
-    {
-      "time": "19:00",
-      "meeting": "Chelmsford",
-      "n": 11,
-      "picks": [
-        {
-          "horse": "Now U Have It",
-          "odds": "25/1",
-          "trainer": "Jack Jones",
-          "wins": 2,
-          "runs": 4,
-          "sr": 50.0,
-          "res": "",
-          "pos": null,
           "stake": 0.08
         }
       ]
