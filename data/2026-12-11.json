@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated": "2026-12-11T13:31:40+00:00",
+  "generated": "2026-12-11T14:02:02+00:00",
   "source": "horseracing.net",
   "card_source": "horseracing.net",
   "rule": {
@@ -121,42 +121,13 @@
     }
   ],
   "counts": {
-    "races": 10,
-    "picks": 14,
-    "trainers": 8,
-    "staked": 1.12,
-    "pending": 14
+    "races": 9,
+    "picks": 12,
+    "trainers": 7,
+    "staked": 0.96,
+    "pending": 12
   },
   "races": [
-    {
-      "time": "13:35",
-      "meeting": "Bangor",
-      "n": 8,
-      "picks": [
-        {
-          "horse": "Big City Roller",
-          "odds": "13/2",
-          "trainer": "Charlie Longsdon",
-          "wins": 7,
-          "runs": 16,
-          "sr": 44.0,
-          "res": "",
-          "pos": null,
-          "stake": 0.08
-        },
-        {
-          "horse": "Jupiter Allen",
-          "odds": "5/1",
-          "trainer": "Chester Williams",
-          "wins": 2,
-          "runs": 6,
-          "sr": 33.3,
-          "res": "",
-          "pos": null,
-          "stake": 0.08
-        }
-      ]
-    },
     {
       "time": "14:45",
       "meeting": "Bangor",
