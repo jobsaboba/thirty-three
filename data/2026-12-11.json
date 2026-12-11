@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated": "2026-12-11T13:01:50+00:00",
+  "generated": "2026-12-11T13:31:40+00:00",
   "source": "horseracing.net",
   "card_source": "horseracing.net",
   "rule": {
@@ -121,31 +121,13 @@
     }
   ],
   "counts": {
-    "races": 11,
-    "picks": 15,
+    "races": 10,
+    "picks": 14,
     "trainers": 8,
-    "staked": 1.2,
-    "pending": 15
+    "staked": 1.12,
+    "pending": 14
   },
   "races": [
-    {
-      "time": "13:00",
-      "meeting": "Bangor",
-      "n": 10,
-      "picks": [
-        {
-          "horse": "Fortified Fortune",
-          "odds": "28/1",
-          "trainer": "Chester Williams",
-          "wins": 2,
-          "runs": 6,
-          "sr": 33.3,
-          "res": "",
-          "pos": null,
-          "stake": 0.08
-        }
-      ]
-    },
     {
       "time": "13:35",
       "meeting": "Bangor",
@@ -164,7 +146,7 @@
         },
         {
           "horse": "Jupiter Allen",
-          "odds": "11/2",
+          "odds": "5/1",
           "trainer": "Chester Williams",
           "wins": 2,
           "runs": 6,
