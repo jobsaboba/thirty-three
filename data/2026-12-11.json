@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated": "2026-12-11T15:31:41+00:00",
+  "generated": "2026-12-11T16:01:41+00:00",
   "source": "horseracing.net",
   "card_source": "horseracing.net",
   "rule": {
@@ -121,31 +121,13 @@
     }
   ],
   "counts": {
-    "races": 8,
-    "picks": 9,
-    "trainers": 4,
-    "staked": 0.72,
-    "pending": 9
+    "races": 7,
+    "picks": 8,
+    "trainers": 3,
+    "staked": 0.64,
+    "pending": 8
   },
   "races": [
-    {
-      "time": "15:20",
-      "meeting": "Bangor",
-      "n": 11,
-      "picks": [
-        {
-          "horse": "Night Dream",
-          "odds": "200/1",
-          "trainer": "Chester Williams",
-          "wins": 2,
-          "runs": 6,
-          "sr": 33.3,
-          "res": "",
-          "pos": null,
-          "stake": 0.08
-        }
-      ]
-    },
     {
       "time": "17:15",
       "meeting": "Dundalk",
