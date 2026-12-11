@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated": "2026-12-11T06:07:27+00:00",
+  "generated": "2026-12-11T13:01:50+00:00",
   "source": "horseracing.net",
   "card_source": "horseracing.net",
   "rule": {
@@ -121,67 +121,13 @@
     }
   ],
   "counts": {
-    "races": 14,
-    "picks": 18,
+    "races": 11,
+    "picks": 15,
     "trainers": 8,
-    "staked": 1.44,
-    "pending": 18
+    "staked": 1.2,
+    "pending": 15
   },
   "races": [
-    {
-      "time": "11:20",
-      "meeting": "Bangor",
-      "n": 10,
-      "picks": [
-        {
-          "horse": "Tails Of Gold",
-          "odds": "9/1",
-          "trainer": "Chester Williams",
-          "wins": 2,
-          "runs": 6,
-          "sr": 33.3,
-          "res": "",
-          "pos": null,
-          "stake": 0.08
-        }
-      ]
-    },
-    {
-      "time": "11:40",
-      "meeting": "Doncaster",
-      "n": 8,
-      "picks": [
-        {
-          "horse": "Adel",
-          "odds": "8/1",
-          "trainer": "Charlie Longsdon",
-          "wins": 7,
-          "runs": 16,
-          "sr": 44.0,
-          "res": "",
-          "pos": 0,
-          "stake": 0.08
-        }
-      ]
-    },
-    {
-      "time": "11:50",
-      "meeting": "Bangor",
-      "n": 12,
-      "picks": [
-        {
-          "horse": "Vale Of Tears",
-          "odds": "150/1",
-          "trainer": "Chester Williams",
-          "wins": 2,
-          "runs": 6,
-          "sr": 33.3,
-          "res": "",
-          "pos": null,
-          "stake": 0.08
-        }
-      ]
-    },
     {
       "time": "13:00",
       "meeting": "Bangor",
@@ -189,7 +135,7 @@
       "picks": [
         {
           "horse": "Fortified Fortune",
-          "odds": "14/1",
+          "odds": "28/1",
           "trainer": "Chester Williams",
           "wins": 2,
           "runs": 6,
@@ -207,7 +153,7 @@
       "picks": [
         {
           "horse": "Big City Roller",
-          "odds": "15/2",
+          "odds": "13/2",
           "trainer": "Charlie Longsdon",
           "wins": 7,
           "runs": 16,
@@ -218,7 +164,7 @@
         },
         {
           "horse": "Jupiter Allen",
-          "odds": "9/2",
+          "odds": "11/2",
           "trainer": "Chester Williams",
           "wins": 2,
           "runs": 6,
@@ -236,7 +182,7 @@
       "picks": [
         {
           "horse": "Tradecraft",
-          "odds": "14/1",
+          "odds": "33/1",
           "trainer": "James Moffatt",
           "wins": 3,
           "runs": 6,
@@ -247,7 +193,7 @@
         },
         {
           "horse": "Eddie My Eagle",
-          "odds": "4/1",
+          "odds": "10/3",
           "trainer": "Dan Horsford",
           "wins": 2,
           "runs": 5,
@@ -265,7 +211,7 @@
       "picks": [
         {
           "horse": "Grandads Gift",
-          "odds": "33/1",
+          "odds": "16/1",
           "trainer": "Emma-Jane Bishop",
           "wins": 2,
           "runs": 3,
@@ -276,7 +222,7 @@
         },
         {
           "horse": "Night Dream",
-          "odds": "20/1",
+          "odds": "25/1",
           "trainer": "Chester Williams",
           "wins": 2,
           "runs": 6,
@@ -308,7 +254,7 @@
     {
       "time": "17:45",
       "meeting": "Dundalk",
-      "n": 16,
+      "n": 13,
       "picks": [
         {
           "horse": "Chicago Call",
@@ -326,7 +272,7 @@
     {
       "time": "18:15",
       "meeting": "Dundalk",
-      "n": 17,
+      "n": 14,
       "picks": [
         {
           "horse": "Poweracclaim",
@@ -409,7 +355,7 @@
     {
       "time": "20:15",
       "meeting": "Dundalk",
-      "n": 17,
+      "n": 14,
       "picks": [
         {
           "horse": "Phlox",
