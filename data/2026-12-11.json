@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated": "2026-12-11T15:01:35+00:00",
+  "generated": "2026-12-11T15:31:41+00:00",
   "source": "horseracing.net",
   "card_source": "horseracing.net",
   "rule": {
@@ -122,10 +122,10 @@
   ],
   "counts": {
     "races": 8,
-    "picks": 10,
-    "trainers": 5,
-    "staked": 0.8,
-    "pending": 10
+    "picks": 9,
+    "trainers": 4,
+    "staked": 0.72,
+    "pending": 9
   },
   "races": [
     {
@@ -134,19 +134,8 @@
       "n": 11,
       "picks": [
         {
-          "horse": "Grandads Gift",
-          "odds": "18/1",
-          "trainer": "Emma-Jane Bishop",
-          "wins": 2,
-          "runs": 3,
-          "sr": 67.0,
-          "res": "",
-          "pos": null,
-          "stake": 0.08
-        },
-        {
           "horse": "Night Dream",
-          "odds": "40/1",
+          "odds": "200/1",
           "trainer": "Chester Williams",
           "wins": 2,
           "runs": 6,
