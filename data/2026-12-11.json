@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated": "2026-12-11T19:31:46+00:00",
+  "generated": "2026-12-11T20:01:47+00:00",
   "source": "horseracing.net",
   "card_source": "horseracing.net",
   "rule": {
@@ -125,7 +125,7 @@
     "picks": 8,
     "trainers": 3,
     "staked": 0.64,
-    "pending": 3
+    "pending": 1
   },
   "races": [
     {
@@ -167,7 +167,7 @@
     {
       "time": "18:15",
       "meeting": "Dundalk",
-      "n": 13,
+      "n": 14,
       "picks": [
         {
           "horse": "Poweracclaim",
@@ -230,8 +230,8 @@
           "wins": 3,
           "runs": 5,
           "sr": 60.0,
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 5,
           "stake": 0.08
         },
         {
@@ -241,8 +241,8 @@
           "wins": 3,
           "runs": 5,
           "sr": 60.0,
-          "res": "",
-          "pos": 0,
+          "res": "PLACE",
+          "pos": 3,
           "stake": 0.08
         }
       ]
@@ -268,8 +268,8 @@
   ],
   "bank": {
     "open": 8.09,
-    "now": 7.69,
-    "pl": -0.4,
+    "now": 7.53,
+    "pl": -0.56,
     "start": "2026-11-17",
     "start_amt": 10.0
   }
