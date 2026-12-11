@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated": "2026-12-11T14:31:44+00:00",
+  "generated": "2026-12-11T15:01:35+00:00",
   "source": "horseracing.net",
   "card_source": "horseracing.net",
   "rule": {
@@ -121,42 +121,13 @@
     }
   ],
   "counts": {
-    "races": 9,
-    "picks": 12,
-    "trainers": 7,
-    "staked": 0.96,
-    "pending": 12
+    "races": 8,
+    "picks": 10,
+    "trainers": 5,
+    "staked": 0.8,
+    "pending": 10
   },
   "races": [
-    {
-      "time": "14:45",
-      "meeting": "Bangor",
-      "n": 10,
-      "picks": [
-        {
-          "horse": "Tradecraft",
-          "odds": "40/1",
-          "trainer": "James Moffatt",
-          "wins": 3,
-          "runs": 6,
-          "sr": 50.0,
-          "res": "",
-          "pos": null,
-          "stake": 0.08
-        },
-        {
-          "horse": "Eddie My Eagle",
-          "odds": "10/3",
-          "trainer": "Dan Horsford",
-          "wins": 2,
-          "runs": 5,
-          "sr": 40.0,
-          "res": "",
-          "pos": null,
-          "stake": 0.08
-        }
-      ]
-    },
     {
       "time": "15:20",
       "meeting": "Bangor",
@@ -164,7 +135,7 @@
       "picks": [
         {
           "horse": "Grandads Gift",
-          "odds": "16/1",
+          "odds": "18/1",
           "trainer": "Emma-Jane Bishop",
           "wins": 2,
           "runs": 3,
@@ -175,7 +146,7 @@
         },
         {
           "horse": "Night Dream",
-          "odds": "33/1",
+          "odds": "40/1",
           "trainer": "Chester Williams",
           "wins": 2,
           "runs": 6,
