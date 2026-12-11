@@ -1,0 +1,435 @@
+{
+  "date": "2026-12-11",
+  "generated": "2026-12-11T06:07:27+00:00",
+  "source": "horseracing.net",
+  "card_source": "horseracing.net",
+  "rule": {
+    "sr_min": 33.0,
+    "wins_min": 2,
+    "days": 14,
+    "min_runners": 8,
+    "min_odds": 3.0
+  },
+  "hot_trainers": [
+    {
+      "trainer": "Emma-Jane Bishop",
+      "wins": 2,
+      "runs": 3,
+      "sr": 67.0
+    },
+    {
+      "trainer": "Michael Herrington",
+      "wins": 3,
+      "runs": 5,
+      "sr": 60.0
+    },
+    {
+      "trainer": "Jack Jones",
+      "wins": 2,
+      "runs": 4,
+      "sr": 50.0
+    },
+    {
+      "trainer": "James Moffatt",
+      "wins": 3,
+      "runs": 6,
+      "sr": 50.0
+    },
+    {
+      "trainer": "Charlie Longsdon",
+      "wins": 7,
+      "runs": 16,
+      "sr": 44.0
+    },
+    {
+      "trainer": "J P Murtagh",
+      "wins": 3,
+      "runs": 7,
+      "sr": 43.0
+    },
+    {
+      "trainer": "Dan Horsford",
+      "wins": 2,
+      "runs": 5,
+      "sr": 40.0
+    },
+    {
+      "trainer": "Deborah Cole",
+      "wins": 2,
+      "runs": 2,
+      "sr": 100.0
+    },
+    {
+      "trainer": "R Spencer",
+      "wins": 2,
+      "runs": 3,
+      "sr": 66.7
+    },
+    {
+      "trainer": "R L Llewellyn",
+      "wins": 2,
+      "runs": 3,
+      "sr": 66.7
+    },
+    {
+      "trainer": "E A L Dunlop",
+      "wins": 4,
+      "runs": 9,
+      "sr": 44.4
+    },
+    {
+      "trainer": "P R Chamings",
+      "wins": 2,
+      "runs": 5,
+      "sr": 40.0
+    },
+    {
+      "trainer": "C Appleby",
+      "wins": 4,
+      "runs": 10,
+      "sr": 40.0
+    },
+    {
+      "trainer": "M Botti",
+      "wins": 7,
+      "runs": 18,
+      "sr": 38.9
+    },
+    {
+      "trainer": "Chester Williams",
+      "wins": 2,
+      "runs": 6,
+      "sr": 33.3
+    },
+    {
+      "trainer": "C Hills",
+      "wins": 2,
+      "runs": 6,
+      "sr": 33.3
+    },
+    {
+      "trainer": "P A Fahy",
+      "wins": 2,
+      "runs": 6,
+      "sr": 33.3
+    },
+    {
+      "trainer": "K R Burke",
+      "wins": 2,
+      "runs": 6,
+      "sr": 33.3
+    }
+  ],
+  "counts": {
+    "races": 14,
+    "picks": 18,
+    "trainers": 8,
+    "staked": 1.44,
+    "pending": 18
+  },
+  "races": [
+    {
+      "time": "11:20",
+      "meeting": "Bangor",
+      "n": 10,
+      "picks": [
+        {
+          "horse": "Tails Of Gold",
+          "odds": "9/1",
+          "trainer": "Chester Williams",
+          "wins": 2,
+          "runs": 6,
+          "sr": 33.3,
+          "res": "",
+          "pos": null,
+          "stake": 0.08
+        }
+      ]
+    },
+    {
+      "time": "11:40",
+      "meeting": "Doncaster",
+      "n": 8,
+      "picks": [
+        {
+          "horse": "Adel",
+          "odds": "8/1",
+          "trainer": "Charlie Longsdon",
+          "wins": 7,
+          "runs": 16,
+          "sr": 44.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.08
+        }
+      ]
+    },
+    {
+      "time": "11:50",
+      "meeting": "Bangor",
+      "n": 12,
+      "picks": [
+        {
+          "horse": "Vale Of Tears",
+          "odds": "150/1",
+          "trainer": "Chester Williams",
+          "wins": 2,
+          "runs": 6,
+          "sr": 33.3,
+          "res": "",
+          "pos": null,
+          "stake": 0.08
+        }
+      ]
+    },
+    {
+      "time": "13:00",
+      "meeting": "Bangor",
+      "n": 10,
+      "picks": [
+        {
+          "horse": "Fortified Fortune",
+          "odds": "14/1",
+          "trainer": "Chester Williams",
+          "wins": 2,
+          "runs": 6,
+          "sr": 33.3,
+          "res": "",
+          "pos": null,
+          "stake": 0.08
+        }
+      ]
+    },
+    {
+      "time": "13:35",
+      "meeting": "Bangor",
+      "n": 8,
+      "picks": [
+        {
+          "horse": "Big City Roller",
+          "odds": "15/2",
+          "trainer": "Charlie Longsdon",
+          "wins": 7,
+          "runs": 16,
+          "sr": 44.0,
+          "res": "",
+          "pos": null,
+          "stake": 0.08
+        },
+        {
+          "horse": "Jupiter Allen",
+          "odds": "9/2",
+          "trainer": "Chester Williams",
+          "wins": 2,
+          "runs": 6,
+          "sr": 33.3,
+          "res": "",
+          "pos": null,
+          "stake": 0.08
+        }
+      ]
+    },
+    {
+      "time": "14:45",
+      "meeting": "Bangor",
+      "n": 10,
+      "picks": [
+        {
+          "horse": "Tradecraft",
+          "odds": "14/1",
+          "trainer": "James Moffatt",
+          "wins": 3,
+          "runs": 6,
+          "sr": 50.0,
+          "res": "",
+          "pos": null,
+          "stake": 0.08
+        },
+        {
+          "horse": "Eddie My Eagle",
+          "odds": "4/1",
+          "trainer": "Dan Horsford",
+          "wins": 2,
+          "runs": 5,
+          "sr": 40.0,
+          "res": "",
+          "pos": null,
+          "stake": 0.08
+        }
+      ]
+    },
+    {
+      "time": "15:20",
+      "meeting": "Bangor",
+      "n": 11,
+      "picks": [
+        {
+          "horse": "Grandads Gift",
+          "odds": "33/1",
+          "trainer": "Emma-Jane Bishop",
+          "wins": 2,
+          "runs": 3,
+          "sr": 67.0,
+          "res": "",
+          "pos": null,
+          "stake": 0.08
+        },
+        {
+          "horse": "Night Dream",
+          "odds": "20/1",
+          "trainer": "Chester Williams",
+          "wins": 2,
+          "runs": 6,
+          "sr": 33.3,
+          "res": "",
+          "pos": null,
+          "stake": 0.08
+        }
+      ]
+    },
+    {
+      "time": "17:15",
+      "meeting": "Dundalk",
+      "n": 8,
+      "picks": [
+        {
+          "horse": "Sapphire Sun",
+          "odds": "8/1",
+          "trainer": "J P Murtagh",
+          "wins": 3,
+          "runs": 7,
+          "sr": 43.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.08
+        }
+      ]
+    },
+    {
+      "time": "17:45",
+      "meeting": "Dundalk",
+      "n": 16,
+      "picks": [
+        {
+          "horse": "Chicago Call",
+          "odds": "12/1",
+          "trainer": "J P Murtagh",
+          "wins": 3,
+          "runs": 7,
+          "sr": 43.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.08
+        }
+      ]
+    },
+    {
+      "time": "18:15",
+      "meeting": "Dundalk",
+      "n": 17,
+      "picks": [
+        {
+          "horse": "Poweracclaim",
+          "odds": "12/1",
+          "trainer": "J P Murtagh",
+          "wins": 3,
+          "runs": 7,
+          "sr": 43.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.08
+        }
+      ]
+    },
+    {
+      "time": "18:45",
+      "meeting": "Dundalk",
+      "n": 14,
+      "picks": [
+        {
+          "horse": "Secret Vega",
+          "odds": "16/1",
+          "trainer": "J P Murtagh",
+          "wins": 3,
+          "runs": 7,
+          "sr": 43.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.08
+        }
+      ]
+    },
+    {
+      "time": "19:00",
+      "meeting": "Southwell",
+      "n": 9,
+      "picks": [
+        {
+          "horse": "Aloisi Star",
+          "odds": "7/1",
+          "trainer": "K R Burke",
+          "wins": 2,
+          "runs": 6,
+          "sr": 33.3,
+          "res": "",
+          "pos": 0,
+          "stake": 0.08
+        }
+      ]
+    },
+    {
+      "time": "19:30",
+      "meeting": "Southwell",
+      "n": 11,
+      "picks": [
+        {
+          "horse": "Down To The Kid",
+          "odds": "33/1",
+          "trainer": "Michael Herrington",
+          "wins": 3,
+          "runs": 5,
+          "sr": 60.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.08
+        },
+        {
+          "horse": "Feel The Need",
+          "odds": "10/1",
+          "trainer": "Michael Herrington",
+          "wins": 3,
+          "runs": 5,
+          "sr": 60.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.08
+        }
+      ]
+    },
+    {
+      "time": "20:15",
+      "meeting": "Dundalk",
+      "n": 17,
+      "picks": [
+        {
+          "horse": "Phlox",
+          "odds": "12/1",
+          "trainer": "J P Murtagh",
+          "wins": 3,
+          "runs": 7,
+          "sr": 43.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.08
+        }
+      ]
+    }
+  ],
+  "bank": {
+    "open": 8.09,
+    "now": 8.09,
+    "pl": 0.0,
+    "start": "2026-11-17",
+    "start_amt": 10.0
+  }
+}
