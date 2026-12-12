@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "generated": "2026-12-12T13:02:07+00:00",
+  "generated": "2026-12-12T14:02:13+00:00",
   "source": "horseracing.net",
   "card_source": "horseracing.net",
   "rule": {
@@ -133,11 +133,11 @@
     }
   ],
   "counts": {
-    "races": 15,
-    "picks": 22,
+    "races": 14,
+    "picks": 21,
     "trainers": 9,
-    "staked": 1.54,
-    "pending": 19
+    "staked": 1.47,
+    "pending": 16
   },
   "races": [
     {
@@ -199,8 +199,8 @@
           "wins": 2,
           "runs": 4,
           "sr": 50.0,
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 7,
           "stake": 0.07
         },
         {
@@ -210,8 +210,8 @@
           "wins": 5,
           "runs": 15,
           "sr": 33.0,
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 9,
           "stake": 0.07
         }
       ]
@@ -333,24 +333,6 @@
           "wins": 2,
           "runs": 6,
           "sr": 33.0,
-          "res": "",
-          "pos": 0,
-          "stake": 0.07
-        }
-      ]
-    },
-    {
-      "time": "16:00",
-      "meeting": "Wolverhampton",
-      "n": 8,
-      "picks": [
-        {
-          "horse": "Made All",
-          "odds": "25/1",
-          "trainer": "Sam England",
-          "wins": 4,
-          "runs": 11,
-          "sr": 36.0,
           "res": "",
           "pos": 0,
           "stake": 0.07
@@ -490,8 +472,8 @@
   ],
   "bank": {
     "open": 7.45,
-    "now": 7.24,
-    "pl": -0.21,
+    "now": 7.1,
+    "pl": -0.35,
     "start": "2026-11-17",
     "start_amt": 10.0
   }
