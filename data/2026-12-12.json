@@ -1,0 +1,581 @@
+{
+  "date": "2026-12-12",
+  "generated": "2026-12-12T06:07:29+00:00",
+  "source": "horseracing.net",
+  "card_source": "horseracing.net",
+  "rule": {
+    "sr_min": 33.0,
+    "wins_min": 2,
+    "days": 14,
+    "min_runners": 8,
+    "min_odds": 3.0
+  },
+  "hot_trainers": [
+    {
+      "trainer": "Jack Jones",
+      "wins": 2,
+      "runs": 4,
+      "sr": 50.0
+    },
+    {
+      "trainer": "Hayley Burton",
+      "wins": 2,
+      "runs": 4,
+      "sr": 50.0
+    },
+    {
+      "trainer": "Edward Bethell",
+      "wins": 3,
+      "runs": 7,
+      "sr": 43.0
+    },
+    {
+      "trainer": "Robbie Llewellyn",
+      "wins": 2,
+      "runs": 5,
+      "sr": 40.0
+    },
+    {
+      "trainer": "Charlie Longsdon",
+      "wins": 6,
+      "runs": 16,
+      "sr": 38.0
+    },
+    {
+      "trainer": "Sam England",
+      "wins": 4,
+      "runs": 11,
+      "sr": 36.0
+    },
+    {
+      "trainer": "Marco Botti",
+      "wins": 6,
+      "runs": 17,
+      "sr": 35.0
+    },
+    {
+      "trainer": "Chris Gordon",
+      "wins": 5,
+      "runs": 15,
+      "sr": 33.0
+    },
+    {
+      "trainer": "Patrick Morris",
+      "wins": 5,
+      "runs": 15,
+      "sr": 33.0
+    },
+    {
+      "trainer": "P A Fahy",
+      "wins": 2,
+      "runs": 6,
+      "sr": 33.0
+    },
+    {
+      "trainer": "Deborah Cole",
+      "wins": 2,
+      "runs": 2,
+      "sr": 100.0
+    },
+    {
+      "trainer": "Mrs E Bishop",
+      "wins": 2,
+      "runs": 3,
+      "sr": 66.7
+    },
+    {
+      "trainer": "R Spencer",
+      "wins": 2,
+      "runs": 3,
+      "sr": 66.7
+    },
+    {
+      "trainer": "E A L Dunlop",
+      "wins": 4,
+      "runs": 9,
+      "sr": 44.4
+    },
+    {
+      "trainer": "C Hills",
+      "wins": 2,
+      "runs": 5,
+      "sr": 40.0
+    },
+    {
+      "trainer": "P R Chamings",
+      "wins": 2,
+      "runs": 5,
+      "sr": 40.0
+    },
+    {
+      "trainer": "C Appleby",
+      "wins": 2,
+      "runs": 5,
+      "sr": 40.0
+    },
+    {
+      "trainer": "S Allwood",
+      "wins": 2,
+      "runs": 6,
+      "sr": 33.3
+    },
+    {
+      "trainer": "James Moffatt",
+      "wins": 2,
+      "runs": 6,
+      "sr": 33.3
+    },
+    {
+      "trainer": "Chester Williams",
+      "wins": 2,
+      "runs": 6,
+      "sr": 33.3
+    }
+  ],
+  "counts": {
+    "races": 19,
+    "picks": 27,
+    "trainers": 10,
+    "staked": 1.89,
+    "pending": 27
+  },
+  "races": [
+    {
+      "time": "12:12",
+      "meeting": "Lingfield",
+      "n": 17,
+      "picks": [
+        {
+          "horse": "Uncle Scrooge",
+          "odds": "12/1",
+          "trainer": "Chris Gordon",
+          "wins": 5,
+          "runs": 15,
+          "sr": 33.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        },
+        {
+          "horse": "Push Push",
+          "odds": "10/1",
+          "trainer": "Chris Gordon",
+          "wins": 5,
+          "runs": 15,
+          "sr": 33.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "12:47",
+      "meeting": "Lingfield",
+      "n": 10,
+      "picks": [
+        {
+          "horse": "The Drunken Sailor",
+          "odds": "50/1",
+          "trainer": "Chris Gordon",
+          "wins": 5,
+          "runs": 15,
+          "sr": 33.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "13:22",
+      "meeting": "Lingfield",
+      "n": 15,
+      "picks": [
+        {
+          "horse": "Ol Parson",
+          "odds": "10/1",
+          "trainer": "Jack Jones",
+          "wins": 2,
+          "runs": 4,
+          "sr": 50.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        },
+        {
+          "horse": "Moon Monarch",
+          "odds": "8/1",
+          "trainer": "Chris Gordon",
+          "wins": 5,
+          "runs": 15,
+          "sr": 33.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "13:57",
+      "meeting": "Lingfield",
+      "n": 8,
+      "picks": [
+        {
+          "horse": "Swindon Village",
+          "odds": "8/1",
+          "trainer": "Charlie Longsdon",
+          "wins": 6,
+          "runs": 16,
+          "sr": 38.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "14:05",
+      "meeting": "Doncaster",
+      "n": 8,
+      "picks": [
+        {
+          "horse": "Williethebuilder",
+          "odds": "7/1",
+          "trainer": "Chester Williams",
+          "wins": 2,
+          "runs": 6,
+          "sr": 33.3,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "14:18",
+      "meeting": "Wolverhampton",
+      "n": 11,
+      "picks": [
+        {
+          "horse": "Fancy Dancer",
+          "odds": "12/1",
+          "trainer": "Hayley Burton",
+          "wins": 2,
+          "runs": 4,
+          "sr": 50.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "14:32",
+      "meeting": "Lingfield",
+      "n": 8,
+      "picks": [
+        {
+          "horse": "No Tackle",
+          "odds": "14/1",
+          "trainer": "Robbie Llewellyn",
+          "wins": 2,
+          "runs": 5,
+          "sr": 40.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "14:40",
+      "meeting": "Doncaster",
+      "n": 9,
+      "picks": [
+        {
+          "horse": "Jeteye",
+          "odds": "7/2",
+          "trainer": "Sam England",
+          "wins": 4,
+          "runs": 11,
+          "sr": 36.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "15:10",
+      "meeting": "Newcastle",
+      "n": 14,
+      "picks": [
+        {
+          "horse": "Seventy",
+          "odds": "25/1",
+          "trainer": "Sam England",
+          "wins": 4,
+          "runs": 11,
+          "sr": 36.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        },
+        {
+          "horse": "Golspie",
+          "odds": "7/2",
+          "trainer": "Patrick Morris",
+          "wins": 5,
+          "runs": 15,
+          "sr": 33.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "15:15",
+      "meeting": "Doncaster",
+      "n": 8,
+      "picks": [
+        {
+          "horse": "Freshers Week",
+          "odds": "5/1",
+          "trainer": "Charlie Longsdon",
+          "wins": 6,
+          "runs": 16,
+          "sr": 38.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        },
+        {
+          "horse": "Beau Quali",
+          "odds": "12/1",
+          "trainer": "Chester Williams",
+          "wins": 2,
+          "runs": 6,
+          "sr": 33.3,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "15:22",
+      "meeting": "Fairyhouse",
+      "n": 19,
+      "picks": [
+        {
+          "horse": "A Chairde Go Leir",
+          "odds": "100/1",
+          "trainer": "P A Fahy",
+          "wins": 2,
+          "runs": 6,
+          "sr": 33.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        },
+        {
+          "horse": "Fiery Robin",
+          "odds": "50/1",
+          "trainer": "P A Fahy",
+          "wins": 2,
+          "runs": 6,
+          "sr": 33.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        },
+        {
+          "horse": "Kyleasha",
+          "odds": "25/1",
+          "trainer": "P A Fahy",
+          "wins": 2,
+          "runs": 6,
+          "sr": 33.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "15:45",
+      "meeting": "Newcastle",
+      "n": 8,
+      "picks": [
+        {
+          "horse": "Backstage Pass",
+          "odds": "14/1",
+          "trainer": "Edward Bethell",
+          "wins": 3,
+          "runs": 7,
+          "sr": 43.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "16:00",
+      "meeting": "Wolverhampton",
+      "n": 8,
+      "picks": [
+        {
+          "horse": "Made All",
+          "odds": "25/1",
+          "trainer": "Sam England",
+          "wins": 4,
+          "runs": 11,
+          "sr": 36.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "16:15",
+      "meeting": "Newcastle",
+      "n": 8,
+      "picks": [
+        {
+          "horse": "Time And Effort",
+          "odds": "4/1",
+          "trainer": "Patrick Morris",
+          "wins": 5,
+          "runs": 15,
+          "sr": 33.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "16:45",
+      "meeting": "Newcastle",
+      "n": 9,
+      "picks": [
+        {
+          "horse": "Harewood",
+          "odds": "10/1",
+          "trainer": "Edward Bethell",
+          "wins": 3,
+          "runs": 7,
+          "sr": 43.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "17:15",
+      "meeting": "Newcastle",
+      "n": 10,
+      "picks": [
+        {
+          "horse": "Lessay",
+          "odds": "9/2",
+          "trainer": "Patrick Morris",
+          "wins": 5,
+          "runs": 15,
+          "sr": 33.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "17:30",
+      "meeting": "Wolverhampton",
+      "n": 10,
+      "picks": [
+        {
+          "horse": "Edmond Halley",
+          "odds": "8/1",
+          "trainer": "Edward Bethell",
+          "wins": 3,
+          "runs": 7,
+          "sr": 43.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        },
+        {
+          "horse": "Lady Delila",
+          "odds": "14/1",
+          "trainer": "Patrick Morris",
+          "wins": 5,
+          "runs": 15,
+          "sr": 33.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "18:30",
+      "meeting": "Wolverhampton",
+      "n": 9,
+      "picks": [
+        {
+          "horse": "Amber Hamur",
+          "odds": "8/1",
+          "trainer": "Edward Bethell",
+          "wins": 3,
+          "runs": 7,
+          "sr": 43.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "19:15",
+      "meeting": "Newcastle",
+      "n": 9,
+      "picks": [
+        {
+          "horse": "Asian Journey",
+          "odds": "7/2",
+          "trainer": "Sam England",
+          "wins": 4,
+          "runs": 11,
+          "sr": 36.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        },
+        {
+          "horse": "Tasever",
+          "odds": "6/1",
+          "trainer": "Patrick Morris",
+          "wins": 5,
+          "runs": 15,
+          "sr": 33.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    }
+  ],
+  "bank": {
+    "open": 7.45,
+    "now": 7.45,
+    "pl": 0.0,
+    "start": "2026-11-17",
+    "start_amt": 10.0
+  }
+}
