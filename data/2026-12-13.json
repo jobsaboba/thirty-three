@@ -1,0 +1,228 @@
+{
+  "date": "2026-12-13",
+  "generated": "2026-12-13T06:03:29+00:00",
+  "source": "horseracing.net",
+  "card_source": "horseracing.net",
+  "rule": {
+    "sr_min": 33.0,
+    "wins_min": 2,
+    "days": 14,
+    "min_runners": 8,
+    "min_odds": 3.0
+  },
+  "hot_trainers": [
+    {
+      "trainer": "Deborah Cole",
+      "wins": 2,
+      "runs": 2,
+      "sr": 100.0
+    },
+    {
+      "trainer": "Emma-Jane Bishop",
+      "wins": 2,
+      "runs": 3,
+      "sr": 67.0
+    },
+    {
+      "trainer": "James Moffatt",
+      "wins": 3,
+      "runs": 7,
+      "sr": 43.0
+    },
+    {
+      "trainer": "Hayley Burton",
+      "wins": 2,
+      "runs": 5,
+      "sr": 40.0
+    },
+    {
+      "trainer": "R Spencer",
+      "wins": 2,
+      "runs": 3,
+      "sr": 66.7
+    },
+    {
+      "trainer": "R L Llewellyn",
+      "wins": 2,
+      "runs": 4,
+      "sr": 50.0
+    },
+    {
+      "trainer": "S Allwood",
+      "wins": 2,
+      "runs": 4,
+      "sr": 50.0
+    },
+    {
+      "trainer": "C E Longsdon",
+      "wins": 6,
+      "runs": 13,
+      "sr": 46.2
+    },
+    {
+      "trainer": "E A L Dunlop",
+      "wins": 4,
+      "runs": 9,
+      "sr": 44.4
+    },
+    {
+      "trainer": "Chester Williams",
+      "wins": 2,
+      "runs": 5,
+      "sr": 40.0
+    },
+    {
+      "trainer": "C Hills",
+      "wins": 2,
+      "runs": 5,
+      "sr": 40.0
+    },
+    {
+      "trainer": "P R Chamings",
+      "wins": 2,
+      "runs": 5,
+      "sr": 40.0
+    },
+    {
+      "trainer": "C Appleby",
+      "wins": 2,
+      "runs": 5,
+      "sr": 40.0
+    },
+    {
+      "trainer": "M Botti",
+      "wins": 6,
+      "runs": 17,
+      "sr": 35.3
+    },
+    {
+      "trainer": "Jack Jones",
+      "wins": 2,
+      "runs": 6,
+      "sr": 33.3
+    },
+    {
+      "trainer": "W J Haggas",
+      "wins": 3,
+      "runs": 9,
+      "sr": 33.3
+    }
+  ],
+  "counts": {
+    "races": 5,
+    "picks": 6,
+    "trainers": 4,
+    "staked": 0.42,
+    "pending": 6
+  },
+  "races": [
+    {
+      "time": "12:25",
+      "meeting": "Southwell",
+      "n": 8,
+      "picks": [
+        {
+          "horse": "Ballygelly",
+          "odds": "5/1",
+          "trainer": "Emma-Jane Bishop",
+          "wins": 2,
+          "runs": 3,
+          "sr": 67.0,
+          "res": "",
+          "pos": null,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "13:25",
+      "meeting": "Southwell",
+      "n": 10,
+      "picks": [
+        {
+          "horse": "The Dancing Blue",
+          "odds": "33/1",
+          "trainer": "Emma-Jane Bishop",
+          "wins": 2,
+          "runs": 3,
+          "sr": 67.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        },
+        {
+          "horse": "Astroscope",
+          "odds": "150/1",
+          "trainer": "Hayley Burton",
+          "wins": 2,
+          "runs": 5,
+          "sr": 40.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "13:59",
+      "meeting": "Southwell",
+      "n": 12,
+      "picks": [
+        {
+          "horse": "Battle Of Omdurman",
+          "odds": "16/1",
+          "trainer": "Deborah Cole",
+          "wins": 2,
+          "runs": 2,
+          "sr": 100.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "14:08",
+      "meeting": "Carlisle",
+      "n": 12,
+      "picks": [
+        {
+          "horse": "Dusky Days",
+          "odds": "16/1",
+          "trainer": "James Moffatt",
+          "wins": 3,
+          "runs": 7,
+          "sr": 43.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "14:43",
+      "meeting": "Carlisle",
+      "n": 12,
+      "picks": [
+        {
+          "horse": "Jet Light",
+          "odds": "14/1",
+          "trainer": "James Moffatt",
+          "wins": 3,
+          "runs": 7,
+          "sr": 43.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    }
+  ],
+  "bank": {
+    "open": 6.92,
+    "now": 6.92,
+    "pl": 0.0,
+    "start": "2026-11-17",
+    "start_amt": 10.0
+  }
+}
