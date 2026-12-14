@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "generated": "2026-12-14T14:01:49+00:00",
+  "generated": "2026-12-14T14:31:42+00:00",
   "source": "horseracing.net",
   "card_source": "horseracing.net",
   "rule": {
@@ -103,17 +103,17 @@
     }
   ],
   "counts": {
-    "races": 9,
-    "picks": 9,
-    "trainers": 6,
-    "staked": 0.63,
-    "pending": 5
+    "races": 8,
+    "picks": 8,
+    "trainers": 5,
+    "staked": 0.56,
+    "pending": 4
   },
   "races": [
     {
       "time": "12:30",
       "meeting": "Plumpton",
-      "n": 10,
+      "n": 9,
       "picks": [
         {
           "horse": "Vale Magic",
@@ -142,24 +142,6 @@
           "sr": 40.0,
           "res": "LOSE",
           "pos": 8,
-          "stake": 0.07
-        }
-      ]
-    },
-    {
-      "time": "13:30",
-      "meeting": "Plumpton",
-      "n": 8,
-      "picks": [
-        {
-          "horse": "Treasure Born",
-          "odds": "6/1",
-          "trainer": "Jamie Snowden",
-          "wins": 5,
-          "runs": 15,
-          "sr": 33.3,
-          "res": "LOSE",
-          "pos": 6,
           "stake": 0.07
         }
       ]
@@ -194,7 +176,7 @@
           "wins": 2,
           "runs": 5,
           "sr": 40.0,
-          "res": "",
+          "res": "LOSE",
           "pos": 0,
           "stake": 0.07
         }
