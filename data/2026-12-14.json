@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "generated": "2026-12-14T15:01:46+00:00",
+  "generated": "2026-12-14T15:31:51+00:00",
   "source": "horseracing.net",
   "card_source": "horseracing.net",
   "rule": {
@@ -103,11 +103,11 @@
     }
   ],
   "counts": {
-    "races": 9,
-    "picks": 9,
-    "trainers": 6,
-    "staked": 0.63,
-    "pending": 3
+    "races": 8,
+    "picks": 8,
+    "trainers": 5,
+    "staked": 0.56,
+    "pending": 2
   },
   "races": [
     {
@@ -142,24 +142,6 @@
           "sr": 40.0,
           "res": "LOSE",
           "pos": 8,
-          "stake": 0.07
-        }
-      ]
-    },
-    {
-      "time": "13:30",
-      "meeting": "Plumpton",
-      "n": 8,
-      "picks": [
-        {
-          "horse": "Treasure Born",
-          "odds": "6/1",
-          "trainer": "Jamie Snowden",
-          "wins": 5,
-          "runs": 15,
-          "sr": 33.3,
-          "res": "LOSE",
-          "pos": 6,
           "stake": 0.07
         }
       ]
@@ -230,8 +212,8 @@
           "wins": 2,
           "runs": 6,
           "sr": 33.0,
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 7,
           "stake": 0.07
         }
       ]
