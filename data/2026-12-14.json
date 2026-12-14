@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "generated": "2026-12-14T13:01:46+00:00",
+  "generated": "2026-12-14T13:31:47+00:00",
   "source": "horseracing.net",
   "card_source": "horseracing.net",
   "rule": {
@@ -113,7 +113,7 @@
     {
       "time": "12:30",
       "meeting": "Plumpton",
-      "n": 10,
+      "n": 9,
       "picks": [
         {
           "horse": "Vale Magic",
