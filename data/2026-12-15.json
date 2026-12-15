@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "generated": "2026-12-15T13:01:02+00:00",
+  "generated": "2026-12-15T19:31:12+00:00",
   "source": "horseracing.net",
   "card_source": "horseracing.net",
   "rule": {
@@ -97,32 +97,13 @@
     }
   ],
   "counts": {
-    "races": 1,
-    "picks": 1,
-    "trainers": 1,
-    "staked": 0.06,
-    "pending": 1
+    "races": 0,
+    "picks": 0,
+    "trainers": 0,
+    "staked": 0,
+    "pending": 0
   },
-  "races": [
-    {
-      "time": "19:30",
-      "meeting": "Wolverhampton",
-      "n": 11,
-      "picks": [
-        {
-          "horse": "Havana Joy",
-          "odds": "20/1",
-          "trainer": "Charles Hills",
-          "wins": 2,
-          "runs": 4,
-          "sr": 50.0,
-          "res": "",
-          "pos": 0,
-          "stake": 0.06
-        }
-      ]
-    }
-  ],
+  "races": [],
   "bank": {
     "open": 6.01,
     "now": 6.01,
