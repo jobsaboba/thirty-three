@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated": "2026-12-16T06:07:29+00:00",
+  "generated": "2026-12-16T13:02:07+00:00",
   "source": "horseracing.net",
   "card_source": "horseracing.net",
   "rule": {
@@ -115,17 +115,17 @@
     }
   ],
   "counts": {
-    "races": 7,
-    "picks": 9,
-    "trainers": 8,
-    "staked": 0.54,
-    "pending": 9
+    "races": 6,
+    "picks": 8,
+    "trainers": 7,
+    "staked": 0.48,
+    "pending": 7
   },
   "races": [
     {
       "time": "12:30",
       "meeting": "Newbury",
-      "n": 20,
+      "n": 19,
       "picks": [
         {
           "horse": "Power Of The Sea",
@@ -134,7 +134,7 @@
           "wins": 2,
           "runs": 4,
           "sr": 50.0,
-          "res": "",
+          "res": "LOSE",
           "pos": 0,
           "stake": 0.06
         }
@@ -179,7 +179,7 @@
     {
       "time": "16:15",
       "meeting": "Kempton",
-      "n": 12,
+      "n": 11,
       "picks": [
         {
           "horse": "Master Dandy",
@@ -251,30 +251,12 @@
           "stake": 0.06
         }
       ]
-    },
-    {
-      "time": "19:45",
-      "meeting": "Kempton",
-      "n": 8,
-      "picks": [
-        {
-          "horse": "Mitbaahy",
-          "odds": "5/1",
-          "trainer": "Charles Hills",
-          "wins": 2,
-          "runs": 5,
-          "sr": 40.0,
-          "res": "",
-          "pos": 0,
-          "stake": 0.06
-        }
-      ]
     }
   ],
   "bank": {
     "open": 6.01,
-    "now": 6.01,
-    "pl": 0.0,
+    "now": 5.95,
+    "pl": -0.06,
     "start": "2026-11-17",
     "start_amt": 10.0
   }
