@@ -1,0 +1,281 @@
+{
+  "date": "2026-12-16",
+  "generated": "2026-12-16T06:07:29+00:00",
+  "source": "horseracing.net",
+  "card_source": "horseracing.net",
+  "rule": {
+    "sr_min": 33.0,
+    "wins_min": 2,
+    "days": 14,
+    "min_runners": 8,
+    "min_odds": 3.0
+  },
+  "hot_trainers": [
+    {
+      "trainer": "Charlie Fellowes",
+      "wins": 2,
+      "runs": 4,
+      "sr": 50.0
+    },
+    {
+      "trainer": "Richard Hughes",
+      "wins": 3,
+      "runs": 6,
+      "sr": 50.0
+    },
+    {
+      "trainer": "Robbie Llewellyn",
+      "wins": 2,
+      "runs": 4,
+      "sr": 50.0
+    },
+    {
+      "trainer": "Charlie Longsdon",
+      "wins": 6,
+      "runs": 15,
+      "sr": 40.0
+    },
+    {
+      "trainer": "Charles Hills",
+      "wins": 2,
+      "runs": 5,
+      "sr": 40.0
+    },
+    {
+      "trainer": "Daisy Hitchins",
+      "wins": 2,
+      "runs": 5,
+      "sr": 40.0
+    },
+    {
+      "trainer": "William Haggas",
+      "wins": 4,
+      "runs": 12,
+      "sr": 33.0
+    },
+    {
+      "trainer": "Jamie Snowden",
+      "wins": 7,
+      "runs": 21,
+      "sr": 33.0
+    },
+    {
+      "trainer": "T M Walsh",
+      "wins": 2,
+      "runs": 2,
+      "sr": 100.0
+    },
+    {
+      "trainer": "R Spencer",
+      "wins": 2,
+      "runs": 2,
+      "sr": 100.0
+    },
+    {
+      "trainer": "W J Knight",
+      "wins": 2,
+      "runs": 3,
+      "sr": 66.7
+    },
+    {
+      "trainer": "Deborah Cole",
+      "wins": 2,
+      "runs": 3,
+      "sr": 66.7
+    },
+    {
+      "trainer": "S Allwood",
+      "wins": 2,
+      "runs": 3,
+      "sr": 66.7
+    },
+    {
+      "trainer": "E A L Dunlop",
+      "wins": 3,
+      "runs": 7,
+      "sr": 42.9
+    },
+    {
+      "trainer": "M Murphy",
+      "wins": 2,
+      "runs": 5,
+      "sr": 40.0
+    },
+    {
+      "trainer": "Chester Williams",
+      "wins": 2,
+      "runs": 5,
+      "sr": 40.0
+    },
+    {
+      "trainer": "Edward F Power",
+      "wins": 2,
+      "runs": 6,
+      "sr": 33.3
+    }
+  ],
+  "counts": {
+    "races": 7,
+    "picks": 9,
+    "trainers": 8,
+    "staked": 0.54,
+    "pending": 9
+  },
+  "races": [
+    {
+      "time": "12:30",
+      "meeting": "Newbury",
+      "n": 20,
+      "picks": [
+        {
+          "horse": "Power Of The Sea",
+          "odds": "66/1",
+          "trainer": "Robbie Llewellyn",
+          "wins": 2,
+          "runs": 4,
+          "sr": 50.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    },
+    {
+      "time": "15:20",
+      "meeting": "Newbury",
+      "n": 11,
+      "picks": [
+        {
+          "horse": "Starfire Forlonge",
+          "odds": "8/1",
+          "trainer": "Jamie Snowden",
+          "wins": 7,
+          "runs": 21,
+          "sr": 33.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    },
+    {
+      "time": "16:10",
+      "meeting": "Southwell",
+      "n": 10,
+      "picks": [
+        {
+          "horse": "Medvedev",
+          "odds": "7/1",
+          "trainer": "William Haggas",
+          "wins": 4,
+          "runs": 12,
+          "sr": 33.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    },
+    {
+      "time": "16:15",
+      "meeting": "Kempton",
+      "n": 12,
+      "picks": [
+        {
+          "horse": "Master Dandy",
+          "odds": "25/1",
+          "trainer": "Daisy Hitchins",
+          "wins": 2,
+          "runs": 5,
+          "sr": 40.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    },
+    {
+      "time": "16:45",
+      "meeting": "Kempton",
+      "n": 10,
+      "picks": [
+        {
+          "horse": "Bint Shaqwar",
+          "odds": "6/1",
+          "trainer": "Richard Hughes",
+          "wins": 3,
+          "runs": 6,
+          "sr": 50.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        },
+        {
+          "horse": "Perfect Supernova",
+          "odds": "8/1",
+          "trainer": "Charlie Fellowes",
+          "wins": 2,
+          "runs": 4,
+          "sr": 50.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    },
+    {
+      "time": "19:15",
+      "meeting": "Kempton",
+      "n": 9,
+      "picks": [
+        {
+          "horse": "Tilted Kilt",
+          "odds": "7/1",
+          "trainer": "W J Knight",
+          "wins": 2,
+          "runs": 3,
+          "sr": 66.7,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        },
+        {
+          "horse": "Sea Founder",
+          "odds": "3/1",
+          "trainer": "Richard Hughes",
+          "wins": 3,
+          "runs": 6,
+          "sr": 50.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    },
+    {
+      "time": "19:45",
+      "meeting": "Kempton",
+      "n": 8,
+      "picks": [
+        {
+          "horse": "Mitbaahy",
+          "odds": "5/1",
+          "trainer": "Charles Hills",
+          "wins": 2,
+          "runs": 5,
+          "sr": 40.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    }
+  ],
+  "bank": {
+    "open": 6.01,
+    "now": 6.01,
+    "pl": 0.0,
+    "start": "2026-11-17",
+    "start_amt": 10.0
+  }
+}
