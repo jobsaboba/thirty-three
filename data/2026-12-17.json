@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "generated": "2026-12-17T18:02:13+00:00",
+  "generated": "2026-12-17T18:32:35+00:00",
   "source": "horseracing.net",
   "card_source": "horseracing.net",
   "rule": {
@@ -127,11 +127,11 @@
     }
   ],
   "counts": {
-    "races": 14,
-    "picks": 16,
-    "trainers": 6,
-    "staked": 0.96,
-    "pending": 2
+    "races": 13,
+    "picks": 14,
+    "trainers": 4,
+    "staked": 0.84,
+    "pending": 0
   },
   "races": [
     {
@@ -375,35 +375,6 @@
           "sr": 33.0,
           "res": "LOSE",
           "pos": 8,
-          "stake": 0.06
-        }
-      ]
-    },
-    {
-      "time": "18:00",
-      "meeting": "Chelmsford",
-      "n": 10,
-      "picks": [
-        {
-          "horse": "Chedi",
-          "odds": "18/1",
-          "trainer": "Charlie Fellowes",
-          "wins": 2,
-          "runs": 5,
-          "sr": 40.0,
-          "res": "",
-          "pos": null,
-          "stake": 0.06
-        },
-        {
-          "horse": "True Knight",
-          "odds": "125/1",
-          "trainer": "Ed Dunlop",
-          "wins": 2,
-          "runs": 5,
-          "sr": 40.0,
-          "res": "",
-          "pos": null,
           "stake": 0.06
         }
       ]
