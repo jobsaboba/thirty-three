@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "generated": "2026-12-17T13:32:12+00:00",
+  "generated": "2026-12-17T14:02:01+00:00",
   "source": "horseracing.net",
   "card_source": "horseracing.net",
   "rule": {
@@ -131,13 +131,13 @@
     "picks": 21,
     "trainers": 8,
     "staked": 1.26,
-    "pending": 15
+    "pending": 14
   },
   "races": [
     {
       "time": "11:40",
       "meeting": "Lingfield",
-      "n": 9,
+      "n": 10,
       "picks": [
         {
           "horse": "Minzaal Euthenia",
@@ -254,7 +254,7 @@
           "wins": 2,
           "runs": 6,
           "sr": 33.0,
-          "res": "",
+          "res": "LOSE",
           "pos": 0,
           "stake": 0.06
         }
@@ -393,7 +393,7 @@
     {
       "time": "15:45",
       "meeting": "Exeter",
-      "n": 9,
+      "n": 8,
       "picks": [
         {
           "horse": "Henry Box Brown",
@@ -480,8 +480,8 @@
   ],
   "bank": {
     "open": 5.53,
-    "now": 5.59,
-    "pl": 0.06,
+    "now": 5.53,
+    "pl": 0.0,
     "start": "2026-11-17",
     "start_amt": 10.0
   }
