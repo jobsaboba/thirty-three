@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "generated": "2026-12-17T17:32:02+00:00",
+  "generated": "2026-12-17T18:02:13+00:00",
   "source": "horseracing.net",
   "card_source": "horseracing.net",
   "rule": {
@@ -127,11 +127,11 @@
     }
   ],
   "counts": {
-    "races": 15,
-    "picks": 19,
-    "trainers": 7,
-    "staked": 1.14,
-    "pending": 5
+    "races": 14,
+    "picks": 16,
+    "trainers": 6,
+    "staked": 0.96,
+    "pending": 2
   },
   "races": [
     {
@@ -380,53 +380,13 @@
       ]
     },
     {
-      "time": "17:30",
-      "meeting": "Chelmsford",
-      "n": 9,
-      "picks": [
-        {
-          "horse": "Haunting",
-          "odds": "50/1",
-          "trainer": "Richard Hughes",
-          "wins": 3,
-          "runs": 6,
-          "sr": 50.0,
-          "res": "",
-          "pos": null,
-          "stake": 0.06
-        },
-        {
-          "horse": "Global Twilight",
-          "odds": "150/1",
-          "trainer": "Charlie Fellowes",
-          "wins": 2,
-          "runs": 5,
-          "sr": 40.0,
-          "res": "",
-          "pos": null,
-          "stake": 0.06
-        },
-        {
-          "horse": "Third Chapter",
-          "odds": "10/1",
-          "trainer": "William Haggas",
-          "wins": 4,
-          "runs": 12,
-          "sr": 33.0,
-          "res": "",
-          "pos": null,
-          "stake": 0.06
-        }
-      ]
-    },
-    {
       "time": "18:00",
       "meeting": "Chelmsford",
       "n": 10,
       "picks": [
         {
           "horse": "Chedi",
-          "odds": "20/1",
+          "odds": "18/1",
           "trainer": "Charlie Fellowes",
           "wins": 2,
           "runs": 5,
@@ -437,7 +397,7 @@
         },
         {
           "horse": "True Knight",
-          "odds": "66/1",
+          "odds": "125/1",
           "trainer": "Ed Dunlop",
           "wins": 2,
           "runs": 5,
