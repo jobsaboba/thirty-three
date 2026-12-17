@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "generated": "2026-12-17T14:32:22+00:00",
+  "generated": "2026-12-17T15:02:12+00:00",
   "source": "horseracing.net",
   "card_source": "horseracing.net",
   "rule": {
@@ -127,11 +127,11 @@
     }
   ],
   "counts": {
-    "races": 16,
-    "picks": 21,
-    "trainers": 8,
-    "staked": 1.26,
-    "pending": 12
+    "races": 15,
+    "picks": 19,
+    "trainers": 7,
+    "staked": 1.14,
+    "pending": 8
   },
   "races": [
     {
@@ -308,37 +308,8 @@
           "wins": 2,
           "runs": 2,
           "sr": 100.0,
-          "res": "",
-          "pos": 0,
-          "stake": 0.06
-        }
-      ]
-    },
-    {
-      "time": "14:45",
-      "meeting": "Exeter",
-      "n": 8,
-      "picks": [
-        {
-          "horse": "Mountain Port",
-          "odds": "12/1",
-          "trainer": "Daisy Hitchins",
-          "wins": 2,
-          "runs": 4,
-          "sr": 50.0,
-          "res": "",
-          "pos": 0,
-          "stake": 0.06
-        },
-        {
-          "horse": "Lelant",
-          "odds": "8/1",
-          "trainer": "Chester Williams",
-          "wins": 2,
-          "runs": 6,
-          "sr": 33.0,
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 4,
           "stake": 0.06
         }
       ]
@@ -355,7 +326,7 @@
           "wins": 2,
           "runs": 6,
           "sr": 33.0,
-          "res": "",
+          "res": "LOSE",
           "pos": 0,
           "stake": 0.06
         }
@@ -480,8 +451,8 @@
   ],
   "bank": {
     "open": 5.53,
-    "now": 5.83,
-    "pl": 0.3,
+    "now": 5.71,
+    "pl": 0.18,
     "start": "2026-11-17",
     "start_amt": 10.0
   }
