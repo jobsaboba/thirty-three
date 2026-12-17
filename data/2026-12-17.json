@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "generated": "2026-12-17T15:02:12+00:00",
+  "generated": "2026-12-17T15:32:21+00:00",
   "source": "horseracing.net",
   "card_source": "horseracing.net",
   "rule": {
@@ -131,7 +131,7 @@
     "picks": 19,
     "trainers": 7,
     "staked": 1.14,
-    "pending": 8
+    "pending": 6
   },
   "races": [
     {
@@ -344,8 +344,8 @@
           "wins": 2,
           "runs": 6,
           "sr": 33.0,
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 15,
           "stake": 0.06
         },
         {
@@ -355,8 +355,8 @@
           "wins": 2,
           "runs": 6,
           "sr": 33.0,
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 11,
           "stake": 0.06
         }
       ]
@@ -408,7 +408,7 @@
         },
         {
           "horse": "Third Chapter",
-          "odds": "14/1",
+          "odds": "12/1",
           "trainer": "William Haggas",
           "wins": 4,
           "runs": 12,
@@ -451,8 +451,8 @@
   ],
   "bank": {
     "open": 5.53,
-    "now": 5.71,
-    "pl": 0.18,
+    "now": 5.59,
+    "pl": 0.06,
     "start": "2026-11-17",
     "start_amt": 10.0
   }
