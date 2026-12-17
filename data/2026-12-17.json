@@ -1,0 +1,488 @@
+{
+  "date": "2026-12-17",
+  "generated": "2026-12-17T06:07:31+00:00",
+  "source": "horseracing.net",
+  "card_source": "horseracing.net",
+  "rule": {
+    "sr_min": 33.0,
+    "wins_min": 2,
+    "days": 14,
+    "min_runners": 8,
+    "min_odds": 3.0
+  },
+  "hot_trainers": [
+    {
+      "trainer": "T M Walsh",
+      "wins": 2,
+      "runs": 2,
+      "sr": 100.0
+    },
+    {
+      "trainer": "Richard Spencer",
+      "wins": 2,
+      "runs": 2,
+      "sr": 100.0
+    },
+    {
+      "trainer": "Richard Hughes",
+      "wins": 3,
+      "runs": 6,
+      "sr": 50.0
+    },
+    {
+      "trainer": "Daisy Hitchins",
+      "wins": 2,
+      "runs": 4,
+      "sr": 50.0
+    },
+    {
+      "trainer": "Ed Dunlop",
+      "wins": 2,
+      "runs": 5,
+      "sr": 40.0
+    },
+    {
+      "trainer": "Charlie Fellowes",
+      "wins": 2,
+      "runs": 5,
+      "sr": 40.0
+    },
+    {
+      "trainer": "Robbie Llewellyn",
+      "wins": 2,
+      "runs": 5,
+      "sr": 40.0
+    },
+    {
+      "trainer": "William Haggas",
+      "wins": 4,
+      "runs": 12,
+      "sr": 33.0
+    },
+    {
+      "trainer": "Chester Williams",
+      "wins": 2,
+      "runs": 6,
+      "sr": 33.0
+    },
+    {
+      "trainer": "Edward F Power",
+      "wins": 2,
+      "runs": 6,
+      "sr": 33.0
+    },
+    {
+      "trainer": "Mike Murphy",
+      "wins": 2,
+      "runs": 6,
+      "sr": 33.0
+    },
+    {
+      "trainer": "Deborah Cole",
+      "wins": 2,
+      "runs": 3,
+      "sr": 66.7
+    },
+    {
+      "trainer": "S Allwood",
+      "wins": 2,
+      "runs": 3,
+      "sr": 66.7
+    },
+    {
+      "trainer": "W J Knight",
+      "wins": 2,
+      "runs": 4,
+      "sr": 50.0
+    },
+    {
+      "trainer": "C Hills",
+      "wins": 2,
+      "runs": 4,
+      "sr": 50.0
+    },
+    {
+      "trainer": "C E Longsdon",
+      "wins": 5,
+      "runs": 12,
+      "sr": 41.7
+    },
+    {
+      "trainer": "S England",
+      "wins": 5,
+      "runs": 13,
+      "sr": 38.5
+    },
+    {
+      "trainer": "Jamie Snowden",
+      "wins": 5,
+      "runs": 15,
+      "sr": 33.3
+    },
+    {
+      "trainer": "Robson Aguiar",
+      "wins": 3,
+      "runs": 9,
+      "sr": 33.3
+    }
+  ],
+  "counts": {
+    "races": 16,
+    "picks": 21,
+    "trainers": 8,
+    "staked": 1.26,
+    "pending": 21
+  },
+  "races": [
+    {
+      "time": "11:40",
+      "meeting": "Lingfield",
+      "n": 11,
+      "picks": [
+        {
+          "horse": "Minzaal Euthenia",
+          "odds": "10/1",
+          "trainer": "Richard Hughes",
+          "wins": 3,
+          "runs": 6,
+          "sr": 50.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    },
+    {
+      "time": "12:04",
+      "meeting": "Catterick",
+      "n": 11,
+      "picks": [
+        {
+          "horse": "Cave Article",
+          "odds": "6/1",
+          "trainer": "Chester Williams",
+          "wins": 2,
+          "runs": 6,
+          "sr": 33.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    },
+    {
+      "time": "12:21",
+      "meeting": "Ffos Las",
+      "n": 10,
+      "picks": [
+        {
+          "horse": "Lara K",
+          "odds": "150/1",
+          "trainer": "Chester Williams",
+          "wins": 2,
+          "runs": 6,
+          "sr": 33.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    },
+    {
+      "time": "12:51",
+      "meeting": "Ffos Las",
+      "n": 15,
+      "picks": [
+        {
+          "horse": "Nuala Rocket",
+          "odds": "100/1",
+          "trainer": "Chester Williams",
+          "wins": 2,
+          "runs": 6,
+          "sr": 33.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    },
+    {
+      "time": "13:15",
+      "meeting": "Exeter",
+      "n": 13,
+      "picks": [
+        {
+          "horse": "Triple Edge",
+          "odds": "66/1",
+          "trainer": "Chester Williams",
+          "wins": 2,
+          "runs": 6,
+          "sr": 33.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    },
+    {
+      "time": "13:21",
+      "meeting": "Ffos Las",
+      "n": 15,
+      "picks": [
+        {
+          "horse": "Put The Lights On",
+          "odds": "150/1",
+          "trainer": "Chester Williams",
+          "wins": 2,
+          "runs": 6,
+          "sr": 33.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    },
+    {
+      "time": "13:51",
+      "meeting": "Ffos Las",
+      "n": 14,
+      "picks": [
+        {
+          "horse": "Minella Apprentice",
+          "odds": "33/1",
+          "trainer": "Chester Williams",
+          "wins": 2,
+          "runs": 6,
+          "sr": 33.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    },
+    {
+      "time": "14:04",
+      "meeting": "Catterick",
+      "n": 8,
+      "picks": [
+        {
+          "horse": "Milady Du Breuil",
+          "odds": "6/1",
+          "trainer": "Chester Williams",
+          "wins": 2,
+          "runs": 6,
+          "sr": 33.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    },
+    {
+      "time": "14:21",
+      "meeting": "Ffos Las",
+      "n": 18,
+      "picks": [
+        {
+          "horse": "Klic Boum",
+          "odds": "6/1",
+          "trainer": "Chester Williams",
+          "wins": 2,
+          "runs": 6,
+          "sr": 33.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    },
+    {
+      "time": "14:27",
+      "meeting": "Punchestown",
+      "n": 14,
+      "picks": [
+        {
+          "horse": "Are You There",
+          "odds": "8/1",
+          "trainer": "T M Walsh",
+          "wins": 2,
+          "runs": 2,
+          "sr": 100.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    },
+    {
+      "time": "14:45",
+      "meeting": "Exeter",
+      "n": 8,
+      "picks": [
+        {
+          "horse": "Mountain Port",
+          "odds": "12/1",
+          "trainer": "Daisy Hitchins",
+          "wins": 2,
+          "runs": 4,
+          "sr": 50.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        },
+        {
+          "horse": "Lelant",
+          "odds": "8/1",
+          "trainer": "Chester Williams",
+          "wins": 2,
+          "runs": 6,
+          "sr": 33.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    },
+    {
+      "time": "14:51",
+      "meeting": "Ffos Las",
+      "n": 12,
+      "picks": [
+        {
+          "horse": "Where's Cato",
+          "odds": "12/1",
+          "trainer": "Chester Williams",
+          "wins": 2,
+          "runs": 6,
+          "sr": 33.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    },
+    {
+      "time": "14:57",
+      "meeting": "Punchestown",
+      "n": 25,
+      "picks": [
+        {
+          "horse": "Tudorista",
+          "odds": "7/2",
+          "trainer": "Edward F Power",
+          "wins": 2,
+          "runs": 6,
+          "sr": 33.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        },
+        {
+          "horse": "Yolanda's Star",
+          "odds": "12/1",
+          "trainer": "Edward F Power",
+          "wins": 2,
+          "runs": 6,
+          "sr": 33.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    },
+    {
+      "time": "15:45",
+      "meeting": "Exeter",
+      "n": 9,
+      "picks": [
+        {
+          "horse": "Henry Box Brown",
+          "odds": "20/1",
+          "trainer": "Chester Williams",
+          "wins": 2,
+          "runs": 6,
+          "sr": 33.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    },
+    {
+      "time": "17:30",
+      "meeting": "Chelmsford",
+      "n": 9,
+      "picks": [
+        {
+          "horse": "Haunting",
+          "odds": "50/1",
+          "trainer": "Richard Hughes",
+          "wins": 3,
+          "runs": 6,
+          "sr": 50.0,
+          "res": "",
+          "pos": null,
+          "stake": 0.06
+        },
+        {
+          "horse": "Global Twilight",
+          "odds": "66/1",
+          "trainer": "Charlie Fellowes",
+          "wins": 2,
+          "runs": 5,
+          "sr": 40.0,
+          "res": "",
+          "pos": null,
+          "stake": 0.06
+        },
+        {
+          "horse": "Third Chapter",
+          "odds": "10/1",
+          "trainer": "William Haggas",
+          "wins": 4,
+          "runs": 12,
+          "sr": 33.0,
+          "res": "",
+          "pos": null,
+          "stake": 0.06
+        }
+      ]
+    },
+    {
+      "time": "18:00",
+      "meeting": "Chelmsford",
+      "n": 10,
+      "picks": [
+        {
+          "horse": "Chedi",
+          "odds": "33/1",
+          "trainer": "Charlie Fellowes",
+          "wins": 2,
+          "runs": 5,
+          "sr": 40.0,
+          "res": "",
+          "pos": null,
+          "stake": 0.06
+        },
+        {
+          "horse": "True Knight",
+          "odds": "66/1",
+          "trainer": "Ed Dunlop",
+          "wins": 2,
+          "runs": 5,
+          "sr": 40.0,
+          "res": "",
+          "pos": null,
+          "stake": 0.06
+        }
+      ]
+    }
+  ],
+  "bank": {
+    "open": 5.53,
+    "now": 5.53,
+    "pl": 0.0,
+    "start": "2026-11-17",
+    "start_amt": 10.0
+  }
+}
