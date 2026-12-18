@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "generated": "2026-12-18T15:02:18+00:00",
+  "generated": "2026-12-18T15:31:59+00:00",
   "source": "horseracing.net",
   "card_source": "horseracing.net",
   "rule": {
@@ -103,11 +103,11 @@
     }
   ],
   "counts": {
-    "races": 9,
-    "picks": 12,
+    "races": 8,
+    "picks": 11,
     "trainers": 7,
-    "staked": 0.72,
-    "pending": 6
+    "staked": 0.66,
+    "pending": 4
   },
   "races": [
     {
@@ -216,7 +216,7 @@
           "wins": 5,
           "runs": 15,
           "sr": 33.0,
-          "res": "",
+          "res": "LOSE",
           "pos": 0,
           "stake": 0.06
         }
@@ -234,24 +234,6 @@
           "wins": 2,
           "runs": 5,
           "sr": 40.0,
-          "res": "",
-          "pos": 0,
-          "stake": 0.06
-        }
-      ]
-    },
-    {
-      "time": "16:20",
-      "meeting": "Dundalk",
-      "n": 14,
-      "picks": [
-        {
-          "horse": "Bull Shark",
-          "odds": "9/2",
-          "trainer": "Robson De Aguiar",
-          "wins": 3,
-          "runs": 9,
-          "sr": 33.0,
           "res": "",
           "pos": 0,
           "stake": 0.06
@@ -308,8 +290,8 @@
   ],
   "bank": {
     "open": 5.53,
-    "now": 6.73,
-    "pl": 1.2,
+    "now": 6.67,
+    "pl": 1.14,
     "start": "2026-11-17",
     "start_amt": 10.0
   }
