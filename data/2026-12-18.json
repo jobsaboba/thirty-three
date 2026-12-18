@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "generated": "2026-12-18T06:07:32+00:00",
+  "generated": "2026-12-18T13:02:07+00:00",
   "source": "horseracing.net",
   "card_source": "horseracing.net",
   "rule": {
@@ -103,31 +103,13 @@
     }
   ],
   "counts": {
-    "races": 10,
-    "picks": 14,
-    "trainers": 8,
-    "staked": 0.84,
-    "pending": 14
+    "races": 9,
+    "picks": 12,
+    "trainers": 7,
+    "staked": 0.72,
+    "pending": 11
   },
   "races": [
-    {
-      "time": "12:05",
-      "meeting": "Uttoxeter",
-      "n": 14,
-      "picks": [
-        {
-          "horse": "Monkey Puzzler",
-          "odds": "100/1",
-          "trainer": "Sam Allwood",
-          "wins": 2,
-          "runs": 3,
-          "sr": 67.0,
-          "res": "",
-          "pos": 0,
-          "stake": 0.06
-        }
-      ]
-    },
     {
       "time": "12:45",
       "meeting": "Ascot",
@@ -140,8 +122,8 @@
           "wins": 2,
           "runs": 5,
           "sr": 40.0,
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 7,
           "stake": 0.06
         }
       ]
@@ -196,7 +178,7 @@
     {
       "time": "14:42",
       "meeting": "Uttoxeter",
-      "n": 14,
+      "n": 13,
       "picks": [
         {
           "horse": "Prince Phil",
@@ -261,22 +243,11 @@
     {
       "time": "16:20",
       "meeting": "Dundalk",
-      "n": 17,
+      "n": 14,
       "picks": [
         {
           "horse": "Bull Shark",
           "odds": "9/2",
-          "trainer": "Robson De Aguiar",
-          "wins": 3,
-          "runs": 9,
-          "sr": 33.0,
-          "res": "",
-          "pos": 0,
-          "stake": 0.06
-        },
-        {
-          "horse": "Swietenia",
-          "odds": "25/1",
           "trainer": "Robson De Aguiar",
           "wins": 3,
           "runs": 9,
@@ -308,7 +279,7 @@
     {
       "time": "18:20",
       "meeting": "Dundalk",
-      "n": 17,
+      "n": 14,
       "picks": [
         {
           "horse": "Jabuti",
@@ -337,8 +308,8 @@
   ],
   "bank": {
     "open": 5.53,
-    "now": 5.53,
-    "pl": 0.0,
+    "now": 5.47,
+    "pl": -0.06,
     "start": "2026-11-17",
     "start_amt": 10.0
   }
