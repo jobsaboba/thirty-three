@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generated": "2026-12-19T14:02:01+00:00",
+  "generated": "2026-12-19T15:02:04+00:00",
   "source": "horseracing.net",
   "card_source": "horseracing.net",
   "rule": {
@@ -107,7 +107,7 @@
     "picks": 9,
     "trainers": 5,
     "staked": 0.63,
-    "pending": 4
+    "pending": 3
   },
   "races": [
     {
@@ -198,7 +198,7 @@
           "wins": 5,
           "runs": 14,
           "sr": 35.7,
-          "res": "",
+          "res": "LOSE",
           "pos": 0,
           "stake": 0.07
         }
@@ -207,7 +207,7 @@
     {
       "time": "14:55",
       "meeting": "Ascot",
-      "n": 13,
+      "n": 12,
       "picks": [
         {
           "horse": "Bad",
@@ -261,8 +261,8 @@
   ],
   "bank": {
     "open": 7.33,
-    "now": 6.98,
-    "pl": -0.35,
+    "now": 6.91,
+    "pl": -0.42,
     "start": "2026-11-17",
     "start_amt": 10.0
   }
