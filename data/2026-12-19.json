@@ -1,0 +1,316 @@
+{
+  "date": "2026-12-19",
+  "generated": "2026-12-19T06:07:33+00:00",
+  "source": "horseracing.net",
+  "card_source": "horseracing.net",
+  "rule": {
+    "sr_min": 33.0,
+    "wins_min": 2,
+    "days": 14,
+    "min_runners": 8,
+    "min_odds": 3.0
+  },
+  "hot_trainers": [
+    {
+      "trainer": "Ed Dunlop",
+      "wins": 3,
+      "runs": 7,
+      "sr": 43.0
+    },
+    {
+      "trainer": "Sam England",
+      "wins": 5,
+      "runs": 13,
+      "sr": 38.0
+    },
+    {
+      "trainer": "K R Burke",
+      "wins": 4,
+      "runs": 11,
+      "sr": 36.0
+    },
+    {
+      "trainer": "R Spencer",
+      "wins": 2,
+      "runs": 2,
+      "sr": 100.0
+    },
+    {
+      "trainer": "T M Walsh",
+      "wins": 2,
+      "runs": 3,
+      "sr": 66.7
+    },
+    {
+      "trainer": "S Allwood",
+      "wins": 2,
+      "runs": 3,
+      "sr": 66.7
+    },
+    {
+      "trainer": "W J Knight",
+      "wins": 2,
+      "runs": 4,
+      "sr": 50.0
+    },
+    {
+      "trainer": "C Hills",
+      "wins": 2,
+      "runs": 4,
+      "sr": 50.0
+    },
+    {
+      "trainer": "M Murphy",
+      "wins": 2,
+      "runs": 4,
+      "sr": 50.0
+    },
+    {
+      "trainer": "R L Llewellyn",
+      "wins": 2,
+      "runs": 5,
+      "sr": 40.0
+    },
+    {
+      "trainer": "Robson Aguiar",
+      "wins": 3,
+      "runs": 8,
+      "sr": 37.5
+    },
+    {
+      "trainer": "S Crisford",
+      "wins": 4,
+      "runs": 11,
+      "sr": 36.4
+    },
+    {
+      "trainer": "C E Longsdon",
+      "wins": 4,
+      "runs": 11,
+      "sr": 36.4
+    },
+    {
+      "trainer": "B Pauling",
+      "wins": 5,
+      "runs": 14,
+      "sr": 35.7
+    },
+    {
+      "trainer": "Christian Williams",
+      "wins": 6,
+      "runs": 18,
+      "sr": 33.3
+    }
+  ],
+  "counts": {
+    "races": 9,
+    "picks": 12,
+    "trainers": 5,
+    "staked": 0.84,
+    "pending": 12
+  },
+  "races": [
+    {
+      "time": "12:50",
+      "meeting": "Haydock",
+      "n": 9,
+      "picks": [
+        {
+          "horse": "Saligo Bay",
+          "odds": "25/1",
+          "trainer": "Sam England",
+          "wins": 5,
+          "runs": 13,
+          "sr": 38.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        },
+        {
+          "horse": "Our Boy Stan",
+          "odds": "10/1",
+          "trainer": "B Pauling",
+          "wins": 5,
+          "runs": 14,
+          "sr": 35.7,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        },
+        {
+          "horse": "Doyen Star",
+          "odds": "16/1",
+          "trainer": "Christian Williams",
+          "wins": 6,
+          "runs": 18,
+          "sr": 33.3,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        },
+        {
+          "horse": "Trade War",
+          "odds": "16/1",
+          "trainer": "Christian Williams",
+          "wins": 6,
+          "runs": 18,
+          "sr": 33.3,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "13:10",
+      "meeting": "Ascot",
+      "n": 8,
+      "picks": [
+        {
+          "horse": "Dr T J Eckleburg",
+          "odds": "25/1",
+          "trainer": "Christian Williams",
+          "wins": 6,
+          "runs": 18,
+          "sr": 33.3,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "13:39",
+      "meeting": "Wolverhampton",
+      "n": 10,
+      "picks": [
+        {
+          "horse": "Pressured",
+          "odds": "9/2",
+          "trainer": "Ed Dunlop",
+          "wins": 3,
+          "runs": 7,
+          "sr": 43.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "14:38",
+      "meeting": "Haydock",
+      "n": 8,
+      "picks": [
+        {
+          "horse": "Jig's Forge",
+          "odds": "13/2",
+          "trainer": "B Pauling",
+          "wins": 5,
+          "runs": 14,
+          "sr": 35.7,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "14:55",
+      "meeting": "Ascot",
+      "n": 13,
+      "picks": [
+        {
+          "horse": "Bad",
+          "odds": "20/1",
+          "trainer": "B Pauling",
+          "wins": 5,
+          "runs": 14,
+          "sr": 35.7,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "15:30",
+      "meeting": "Ascot",
+      "n": 15,
+      "picks": [
+        {
+          "horse": "Messerschmitt",
+          "odds": "25/1",
+          "trainer": "B Pauling",
+          "wins": 5,
+          "runs": 14,
+          "sr": 35.7,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "15:55",
+      "meeting": "Wolverhampton",
+      "n": 8,
+      "picks": [
+        {
+          "horse": "Sandal's Song",
+          "odds": "3/1",
+          "trainer": "K R Burke",
+          "wins": 4,
+          "runs": 11,
+          "sr": 36.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "17:15",
+      "meeting": "Newcastle",
+      "n": 8,
+      "picks": [
+        {
+          "horse": "Made All",
+          "odds": "12/1",
+          "trainer": "Sam England",
+          "wins": 5,
+          "runs": 13,
+          "sr": 38.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "17:45",
+      "meeting": "Newcastle",
+      "n": 10,
+      "picks": [
+        {
+          "horse": "Chapman's Peak",
+          "odds": "7/2",
+          "trainer": "Ed Dunlop",
+          "wins": 3,
+          "runs": 7,
+          "sr": 43.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    }
+  ],
+  "bank": {
+    "open": 7.33,
+    "now": 7.33,
+    "pl": 0.0,
+    "start": "2026-11-17",
+    "start_amt": 10.0
+  }
+}
