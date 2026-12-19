@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generated": "2026-12-19T06:07:33+00:00",
+  "generated": "2026-12-19T13:02:06+00:00",
   "source": "horseracing.net",
   "card_source": "horseracing.net",
   "rule": {
@@ -103,17 +103,17 @@
     }
   ],
   "counts": {
-    "races": 9,
-    "picks": 12,
+    "races": 7,
+    "picks": 9,
     "trainers": 5,
-    "staked": 0.84,
-    "pending": 12
+    "staked": 0.63,
+    "pending": 9
   },
   "races": [
     {
       "time": "12:50",
       "meeting": "Haydock",
-      "n": 9,
+      "n": 8,
       "picks": [
         {
           "horse": "Saligo Bay",
@@ -122,17 +122,6 @@
           "wins": 5,
           "runs": 13,
           "sr": 38.0,
-          "res": "",
-          "pos": 0,
-          "stake": 0.07
-        },
-        {
-          "horse": "Our Boy Stan",
-          "odds": "10/1",
-          "trainer": "B Pauling",
-          "wins": 5,
-          "runs": 14,
-          "sr": 35.7,
           "res": "",
           "pos": 0,
           "stake": 0.07
@@ -234,24 +223,6 @@
       ]
     },
     {
-      "time": "15:30",
-      "meeting": "Ascot",
-      "n": 15,
-      "picks": [
-        {
-          "horse": "Messerschmitt",
-          "odds": "25/1",
-          "trainer": "B Pauling",
-          "wins": 5,
-          "runs": 14,
-          "sr": 35.7,
-          "res": "",
-          "pos": 0,
-          "stake": 0.07
-        }
-      ]
-    },
-    {
       "time": "15:55",
       "meeting": "Wolverhampton",
       "n": 8,
@@ -263,24 +234,6 @@
           "wins": 4,
           "runs": 11,
           "sr": 36.0,
-          "res": "",
-          "pos": 0,
-          "stake": 0.07
-        }
-      ]
-    },
-    {
-      "time": "17:15",
-      "meeting": "Newcastle",
-      "n": 8,
-      "picks": [
-        {
-          "horse": "Made All",
-          "odds": "12/1",
-          "trainer": "Sam England",
-          "wins": 5,
-          "runs": 13,
-          "sr": 38.0,
           "res": "",
           "pos": 0,
           "stake": 0.07
