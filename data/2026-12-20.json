@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-20",
+  "generated": "2026-12-20T05:55:31+00:00",
+  "source": "horseracing.net",
+  "card_source": "horseracing.net",
+  "rule": {
+    "sr_min": 33.0,
+    "wins_min": 2,
+    "days": 14,
+    "min_runners": 8,
+    "min_odds": 3.0
+  },
+  "hot_trainers": [
+    {
+      "trainer": "Richard Spencer",
+      "wins": 2,
+      "runs": 3,
+      "sr": 67.0
+    },
+    {
+      "trainer": "Charles Hills",
+      "wins": 2,
+      "runs": 4,
+      "sr": 50.0
+    },
+    {
+      "trainer": "Mike Murphy",
+      "wins": 2,
+      "runs": 6,
+      "sr": 33.0
+    },
+    {
+      "trainer": "S Allwood",
+      "wins": 2,
+      "runs": 3,
+      "sr": 66.7
+    },
+    {
+      "trainer": "E A L Dunlop",
+      "wins": 4,
+      "runs": 8,
+      "sr": 50.0
+    },
+    {
+      "trainer": "R Craggs",
+      "wins": 2,
+      "runs": 4,
+      "sr": 50.0
+    },
+    {
+      "trainer": "W J Knight",
+      "wins": 2,
+      "runs": 4,
+      "sr": 50.0
+    },
+    {
+      "trainer": "K R Burke",
+      "wins": 4,
+      "runs": 10,
+      "sr": 40.0
+    },
+    {
+      "trainer": "S R B Crawford",
+      "wins": 2,
+      "runs": 5,
+      "sr": 40.0
+    },
+    {
+      "trainer": "Robson Aguiar",
+      "wins": 3,
+      "runs": 8,
+      "sr": 37.5
+    },
+    {
+      "trainer": "S Crisford",
+      "wins": 4,
+      "runs": 11,
+      "sr": 36.4
+    },
+    {
+      "trainer": "C E Longsdon",
+      "wins": 4,
+      "runs": 11,
+      "sr": 36.4
+    },
+    {
+      "trainer": "C Johnston",
+      "wins": 7,
+      "runs": 21,
+      "sr": 33.3
+    }
+  ],
+  "counts": {
+    "races": 2,
+    "picks": 3,
+    "trainers": 3,
+    "staked": 0.21,
+    "pending": 3
+  },
+  "races": [
+    {
+      "time": "12:33",
+      "meeting": "Lingfield",
+      "n": 10,
+      "picks": [
+        {
+          "horse": "Heart Of Glass",
+          "odds": "7/2",
+          "trainer": "Richard Spencer",
+          "wins": 2,
+          "runs": 3,
+          "sr": 67.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        },
+        {
+          "horse": "Maktoo",
+          "odds": "5/1",
+          "trainer": "Charles Hills",
+          "wins": 2,
+          "runs": 4,
+          "sr": 50.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "13:33",
+      "meeting": "Lingfield",
+      "n": 14,
+      "picks": [
+        {
+          "horse": "Vitalline",
+          "odds": "12/1",
+          "trainer": "K R Burke",
+          "wins": 4,
+          "runs": 10,
+          "sr": 40.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    }
+  ],
+  "bank": {
+    "open": 7.01,
+    "now": 7.01,
+    "pl": 0.0,
+    "start": "2026-11-17",
+    "start_amt": 10.0
+  }
+}
