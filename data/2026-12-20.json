@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "generated": "2026-12-20T05:55:31+00:00",
+  "generated": "2026-12-20T13:01:22+00:00",
   "source": "horseracing.net",
   "card_source": "horseracing.net",
   "rule": {
@@ -95,13 +95,13 @@
     "picks": 3,
     "trainers": 3,
     "staked": 0.21,
-    "pending": 3
+    "pending": 1
   },
   "races": [
     {
       "time": "12:33",
       "meeting": "Lingfield",
-      "n": 10,
+      "n": 9,
       "picks": [
         {
           "horse": "Heart Of Glass",
@@ -110,8 +110,8 @@
           "wins": 2,
           "runs": 3,
           "sr": 67.0,
-          "res": "",
-          "pos": 0,
+          "res": "PLACE",
+          "pos": 2,
           "stake": 0.07
         },
         {
@@ -121,8 +121,8 @@
           "wins": 2,
           "runs": 4,
           "sr": 50.0,
-          "res": "",
-          "pos": 0,
+          "res": "PLACE",
+          "pos": 3,
           "stake": 0.07
         }
       ]
@@ -148,8 +148,8 @@
   ],
   "bank": {
     "open": 7.01,
-    "now": 7.01,
-    "pl": 0.0,
+    "now": 6.87,
+    "pl": -0.14,
     "start": "2026-11-17",
     "start_amt": 10.0
   }
