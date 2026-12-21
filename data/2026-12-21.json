@@ -1,0 +1,328 @@
+{
+  "date": "2026-12-21",
+  "generated": "2026-12-21T06:06:33+00:00",
+  "source": "horseracing.net",
+  "card_source": "horseracing.net",
+  "rule": {
+    "sr_min": 33.0,
+    "wins_min": 2,
+    "days": 14,
+    "min_runners": 8,
+    "min_odds": 3.0
+  },
+  "hot_trainers": [
+    {
+      "trainer": "Pam Sly",
+      "wins": 4,
+      "runs": 4,
+      "sr": 100.0
+    },
+    {
+      "trainer": "Sam Allwood",
+      "wins": 2,
+      "runs": 3,
+      "sr": 67.0
+    },
+    {
+      "trainer": "Archie Watson",
+      "wins": 3,
+      "runs": 8,
+      "sr": 38.0
+    },
+    {
+      "trainer": "Kayley Woollacott",
+      "wins": 2,
+      "runs": 6,
+      "sr": 33.0
+    },
+    {
+      "trainer": "R Spencer",
+      "wins": 2,
+      "runs": 3,
+      "sr": 66.7
+    },
+    {
+      "trainer": "E A L Dunlop",
+      "wins": 4,
+      "runs": 8,
+      "sr": 50.0
+    },
+    {
+      "trainer": "R Craggs",
+      "wins": 2,
+      "runs": 4,
+      "sr": 50.0
+    },
+    {
+      "trainer": "W J Knight",
+      "wins": 2,
+      "runs": 4,
+      "sr": 50.0
+    },
+    {
+      "trainer": "M Murphy",
+      "wins": 2,
+      "runs": 4,
+      "sr": 50.0
+    },
+    {
+      "trainer": "N G Richards",
+      "wins": 4,
+      "runs": 9,
+      "sr": 44.4
+    },
+    {
+      "trainer": "C Hills",
+      "wins": 2,
+      "runs": 5,
+      "sr": 40.0
+    },
+    {
+      "trainer": "K R Burke",
+      "wins": 4,
+      "runs": 10,
+      "sr": 40.0
+    },
+    {
+      "trainer": "S R B Crawford",
+      "wins": 2,
+      "runs": 5,
+      "sr": 40.0
+    },
+    {
+      "trainer": "Robson Aguiar",
+      "wins": 3,
+      "runs": 8,
+      "sr": 37.5
+    },
+    {
+      "trainer": "S Crisford",
+      "wins": 4,
+      "runs": 11,
+      "sr": 36.4
+    },
+    {
+      "trainer": "C E Longsdon",
+      "wins": 4,
+      "runs": 11,
+      "sr": 36.4
+    },
+    {
+      "trainer": "C Johnston",
+      "wins": 7,
+      "runs": 21,
+      "sr": 33.3
+    },
+    {
+      "trainer": "Harry Derham",
+      "wins": 4,
+      "runs": 12,
+      "sr": 33.3
+    },
+    {
+      "trainer": "Christian Williams",
+      "wins": 4,
+      "runs": 12,
+      "sr": 33.3
+    },
+    {
+      "trainer": "Jamie Snowden",
+      "wins": 5,
+      "runs": 15,
+      "sr": 33.3
+    }
+  ],
+  "counts": {
+    "races": 8,
+    "picks": 11,
+    "trainers": 5,
+    "staked": 0.77,
+    "pending": 11
+  },
+  "races": [
+    {
+      "time": "12:20",
+      "meeting": "Huntingdon",
+      "n": 8,
+      "picks": [
+        {
+          "horse": "Leech",
+          "odds": "7/2",
+          "trainer": "Christian Williams",
+          "wins": 4,
+          "runs": 12,
+          "sr": 33.3,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "12:30",
+      "meeting": "Taunton",
+      "n": 12,
+      "picks": [
+        {
+          "horse": "George's Maze",
+          "odds": "50/1",
+          "trainer": "Christian Williams",
+          "wins": 4,
+          "runs": 12,
+          "sr": 33.3,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        },
+        {
+          "horse": "Massimass",
+          "odds": "25/1",
+          "trainer": "Christian Williams",
+          "wins": 4,
+          "runs": 12,
+          "sr": 33.3,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "12:50",
+      "meeting": "Huntingdon",
+      "n": 14,
+      "picks": [
+        {
+          "horse": "Crystal Glade",
+          "odds": "25/1",
+          "trainer": "Pam Sly",
+          "wins": 4,
+          "runs": 4,
+          "sr": 100.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "13:00",
+      "meeting": "Taunton",
+      "n": 10,
+      "picks": [
+        {
+          "horse": "Sioux Falls",
+          "odds": "20/1",
+          "trainer": "Christian Williams",
+          "wins": 4,
+          "runs": 12,
+          "sr": 33.3,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        },
+        {
+          "horse": "Knock Off Soxs",
+          "odds": "10/1",
+          "trainer": "Kayley Woollacott",
+          "wins": 2,
+          "runs": 6,
+          "sr": 33.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "14:00",
+      "meeting": "Taunton",
+      "n": 13,
+      "picks": [
+        {
+          "horse": "Viva Vincente",
+          "odds": "6/1",
+          "trainer": "Christian Williams",
+          "wins": 4,
+          "runs": 12,
+          "sr": 33.3,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        },
+        {
+          "horse": "Savant Du Mesnil",
+          "odds": "14/1",
+          "trainer": "Kayley Woollacott",
+          "wins": 2,
+          "runs": 6,
+          "sr": 33.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "14:30",
+      "meeting": "Taunton",
+      "n": 9,
+      "picks": [
+        {
+          "horse": "Yorgunnabeplucky",
+          "odds": "8/1",
+          "trainer": "Christian Williams",
+          "wins": 4,
+          "runs": 12,
+          "sr": 33.3,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "15:20",
+      "meeting": "Huntingdon",
+      "n": 11,
+      "picks": [
+        {
+          "horse": "Little Pi",
+          "odds": "4/1",
+          "trainer": "Sam Allwood",
+          "wins": 2,
+          "runs": 3,
+          "sr": 67.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    },
+    {
+      "time": "17:00",
+      "meeting": "Wolverhampton",
+      "n": 8,
+      "picks": [
+        {
+          "horse": "Palliser",
+          "odds": "7/2",
+          "trainer": "Archie Watson",
+          "wins": 3,
+          "runs": 8,
+          "sr": 38.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.07
+        }
+      ]
+    }
+  ],
+  "bank": {
+    "open": 6.8,
+    "now": 6.8,
+    "pl": 0.0,
+    "start": "2026-11-17",
+    "start_amt": 10.0
+  }
+}
