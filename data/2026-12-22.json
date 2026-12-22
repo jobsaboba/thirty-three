@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-22",
+  "generated": "2026-12-22T05:56:32+00:00",
+  "source": "horseracing.net",
+  "card_source": "horseracing.net",
+  "rule": {
+    "sr_min": 33.0,
+    "wins_min": 2,
+    "days": 14,
+    "min_runners": 8,
+    "min_odds": 3.0
+  },
+  "hot_trainers": [
+    {
+      "trainer": "K R Burke",
+      "wins": 5,
+      "runs": 11,
+      "sr": 45.0
+    },
+    {
+      "trainer": "Jamie Snowden",
+      "wins": 6,
+      "runs": 17,
+      "sr": 35.0
+    },
+    {
+      "trainer": "Nicky Richards",
+      "wins": 4,
+      "runs": 12,
+      "sr": 33.0
+    },
+    {
+      "trainer": "Charlie Longsdon",
+      "wins": 5,
+      "runs": 15,
+      "sr": 33.0
+    },
+    {
+      "trainer": "M Murphy",
+      "wins": 2,
+      "runs": 3,
+      "sr": 66.7
+    },
+    {
+      "trainer": "S Allwood",
+      "wins": 2,
+      "runs": 4,
+      "sr": 50.0
+    },
+    {
+      "trainer": "R Craggs",
+      "wins": 2,
+      "runs": 4,
+      "sr": 50.0
+    },
+    {
+      "trainer": "W J Knight",
+      "wins": 2,
+      "runs": 4,
+      "sr": 50.0
+    },
+    {
+      "trainer": "Christian Williams",
+      "wins": 4,
+      "runs": 9,
+      "sr": 44.4
+    },
+    {
+      "trainer": "S Crisford",
+      "wins": 4,
+      "runs": 9,
+      "sr": 44.4
+    },
+    {
+      "trainer": "E A L Dunlop",
+      "wins": 3,
+      "runs": 7,
+      "sr": 42.9
+    },
+    {
+      "trainer": "S R B Crawford",
+      "wins": 2,
+      "runs": 5,
+      "sr": 40.0
+    },
+    {
+      "trainer": "Robson Aguiar",
+      "wins": 3,
+      "runs": 8,
+      "sr": 37.5
+    },
+    {
+      "trainer": "J Mackie",
+      "wins": 4,
+      "runs": 12,
+      "sr": 33.3
+    },
+    {
+      "trainer": "C Johnston",
+      "wins": 6,
+      "runs": 18,
+      "sr": 33.3
+    }
+  ],
+  "counts": {
+    "races": 3,
+    "picks": 3,
+    "trainers": 2,
+    "staked": 0.18,
+    "pending": 3
+  },
+  "races": [
+    {
+      "time": "13:30",
+      "meeting": "Lingfield",
+      "n": 10,
+      "picks": [
+        {
+          "horse": "Royale Navy",
+          "odds": "4/1",
+          "trainer": "Jamie Snowden",
+          "wins": 6,
+          "runs": 17,
+          "sr": 35.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    },
+    {
+      "time": "14:00",
+      "meeting": "Lingfield",
+      "n": 9,
+      "picks": [
+        {
+          "horse": "Passing Well",
+          "odds": "4/1",
+          "trainer": "Jamie Snowden",
+          "wins": 6,
+          "runs": 17,
+          "sr": 35.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    },
+    {
+      "time": "14:30",
+      "meeting": "Lingfield",
+      "n": 10,
+      "picks": [
+        {
+          "horse": "Jukebox Joker",
+          "odds": "7/1",
+          "trainer": "Christian Williams",
+          "wins": 4,
+          "runs": 9,
+          "sr": 44.4,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    }
+  ],
+  "bank": {
+    "open": 6.17,
+    "now": 6.17,
+    "pl": 0.0,
+    "start": "2026-11-17",
+    "start_amt": 10.0
+  }
+}
