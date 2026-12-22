@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "generated": "2026-12-22T14:31:29+00:00",
+  "generated": "2026-12-22T15:01:34+00:00",
   "source": "horseracing.net",
   "card_source": "horseracing.net",
   "rule": {
@@ -107,7 +107,7 @@
     "picks": 3,
     "trainers": 2,
     "staked": 0.18,
-    "pending": 1
+    "pending": 0
   },
   "races": [
     {
@@ -158,8 +158,8 @@
           "wins": 4,
           "runs": 9,
           "sr": 44.4,
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 5,
           "stake": 0.06
         }
       ]
@@ -167,8 +167,8 @@
   ],
   "bank": {
     "open": 6.17,
-    "now": 6.35,
-    "pl": 0.18,
+    "now": 6.29,
+    "pl": 0.12,
     "start": "2026-11-17",
     "start_amt": 10.0
   }
