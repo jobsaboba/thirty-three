@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "generated": "2026-12-26T14:03:03+00:00",
+  "generated": "2026-12-26T14:33:41+00:00",
   "source": "horseracing.net",
   "card_source": "horseracing.net",
   "rule": {
@@ -140,10 +140,10 @@
   ],
   "counts": {
     "races": 10,
-    "picks": 14,
+    "picks": 13,
     "trainers": 9,
-    "staked": 0.84,
-    "pending": 8
+    "staked": 0.78,
+    "pending": 7
   },
   "races": [
     {
@@ -266,17 +266,6 @@
           "wins": 3,
           "runs": 9,
           "sr": 33.3,
-          "res": "",
-          "pos": 0,
-          "stake": 0.06
-        },
-        {
-          "horse": "Gata Ban",
-          "odds": "10/3",
-          "trainer": "Neil Mulholland",
-          "wins": 6,
-          "runs": 18,
-          "sr": 33.0,
           "res": "",
           "pos": 0,
           "stake": 0.06
