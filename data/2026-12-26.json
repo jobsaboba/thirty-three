@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "generated": "2026-12-26T14:33:41+00:00",
+  "generated": "2026-12-26T15:03:06+00:00",
   "source": "horseracing.net",
   "card_source": "horseracing.net",
   "rule": {
@@ -139,11 +139,11 @@
     }
   ],
   "counts": {
-    "races": 10,
-    "picks": 13,
+    "races": 9,
+    "picks": 12,
     "trainers": 9,
-    "staked": 0.78,
-    "pending": 7
+    "staked": 0.72,
+    "pending": 6
   },
   "races": [
     {
@@ -250,24 +250,6 @@
           "sr": 33.0,
           "res": "LOSE",
           "pos": 7,
-          "stake": 0.06
-        }
-      ]
-    },
-    {
-      "time": "14:38",
-      "meeting": "Wincanton",
-      "n": 8,
-      "picks": [
-        {
-          "horse": "Solar System",
-          "odds": "9/2",
-          "trainer": "P Hobbs J White",
-          "wins": 3,
-          "runs": 9,
-          "sr": 33.3,
-          "res": "",
-          "pos": 0,
           "stake": 0.06
         }
       ]
