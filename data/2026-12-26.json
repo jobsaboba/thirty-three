@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "generated": "2026-12-26T06:07:38+00:00",
+  "generated": "2026-12-26T13:03:20+00:00",
   "source": "horseracing.net",
   "card_source": "horseracing.net",
   "rule": {
@@ -139,11 +139,11 @@
     }
   ],
   "counts": {
-    "races": 11,
-    "picks": 15,
+    "races": 10,
+    "picks": 14,
     "trainers": 9,
-    "staked": 0.9,
-    "pending": 15
+    "staked": 0.84,
+    "pending": 10
   },
   "races": [
     {
@@ -158,8 +158,8 @@
           "wins": 2,
           "runs": 4,
           "sr": 50.0,
-          "res": "",
-          "pos": 0,
+          "res": "WIN",
+          "pos": 1,
           "stake": 0.06
         }
       ]
@@ -167,7 +167,7 @@
     {
       "time": "11:52",
       "meeting": "Wetherby",
-      "n": 13,
+      "n": 11,
       "picks": [
         {
           "horse": "Lady Northumbria",
@@ -176,7 +176,7 @@
           "wins": 2,
           "runs": 3,
           "sr": 67.0,
-          "res": "",
+          "res": "LOSE",
           "pos": 0,
           "stake": 0.06
         }
@@ -194,8 +194,8 @@
           "wins": 4,
           "runs": 5,
           "sr": 80.0,
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 8,
           "stake": 0.06
         }
       ]
@@ -212,8 +212,8 @@
           "wins": 3,
           "runs": 9,
           "sr": 33.3,
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 6,
           "stake": 0.06
         }
       ]
@@ -244,24 +244,6 @@
         {
           "horse": "Ike Sport",
           "odds": "8/1",
-          "trainer": "Neil Mulholland",
-          "wins": 6,
-          "runs": 18,
-          "sr": 33.0,
-          "res": "",
-          "pos": 0,
-          "stake": 0.06
-        }
-      ]
-    },
-    {
-      "time": "14:22",
-      "meeting": "Market Rasen",
-      "n": 9,
-      "picks": [
-        {
-          "horse": "Alright Dai",
-          "odds": "7/2",
           "trainer": "Neil Mulholland",
           "wins": 6,
           "runs": 18,
@@ -304,7 +286,7 @@
     {
       "time": "15:17",
       "meeting": "Wetherby",
-      "n": 13,
+      "n": 10,
       "picks": [
         {
           "horse": "National Question",
@@ -391,8 +373,8 @@
   ],
   "bank": {
     "open": 6.29,
-    "now": 6.29,
-    "pl": 0.0,
+    "now": 6.31,
+    "pl": 0.02,
     "start": "2026-11-17",
     "start_amt": 10.0
   }
