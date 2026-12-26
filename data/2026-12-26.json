@@ -1,0 +1,399 @@
+{
+  "date": "2026-12-26",
+  "generated": "2026-12-26T06:07:38+00:00",
+  "source": "horseracing.net",
+  "card_source": "horseracing.net",
+  "rule": {
+    "sr_min": 33.0,
+    "wins_min": 2,
+    "days": 14,
+    "min_runners": 8,
+    "min_odds": 3.0
+  },
+  "hot_trainers": [
+    {
+      "trainer": "Chris Honour",
+      "wins": 4,
+      "runs": 5,
+      "sr": 80.0
+    },
+    {
+      "trainer": "Jamie Insole",
+      "wins": 2,
+      "runs": 3,
+      "sr": 67.0
+    },
+    {
+      "trainer": "Adam Nicol",
+      "wins": 2,
+      "runs": 3,
+      "sr": 67.0
+    },
+    {
+      "trainer": "Charlie Longsdon",
+      "wins": 4,
+      "runs": 7,
+      "sr": 57.0
+    },
+    {
+      "trainer": "Richard Hobson",
+      "wins": 2,
+      "runs": 4,
+      "sr": 50.0
+    },
+    {
+      "trainer": "D Donovan",
+      "wins": 2,
+      "runs": 4,
+      "sr": 50.0
+    },
+    {
+      "trainer": "Mike Murphy",
+      "wins": 2,
+      "runs": 4,
+      "sr": 50.0
+    },
+    {
+      "trainer": "K R Burke",
+      "wins": 5,
+      "runs": 11,
+      "sr": 45.0
+    },
+    {
+      "trainer": "Jamie Snowden",
+      "wins": 6,
+      "runs": 16,
+      "sr": 38.0
+    },
+    {
+      "trainer": "Nicky Richards",
+      "wins": 3,
+      "runs": 8,
+      "sr": 38.0
+    },
+    {
+      "trainer": "John & Thady Gosden",
+      "wins": 4,
+      "runs": 12,
+      "sr": 33.0
+    },
+    {
+      "trainer": "Archie Watson",
+      "wins": 2,
+      "runs": 6,
+      "sr": 33.0
+    },
+    {
+      "trainer": "Neil Mulholland",
+      "wins": 6,
+      "runs": 18,
+      "sr": 33.0
+    },
+    {
+      "trainer": "Christian Williams",
+      "wins": 3,
+      "runs": 4,
+      "sr": 75.0
+    },
+    {
+      "trainer": "W J Knight",
+      "wins": 2,
+      "runs": 3,
+      "sr": 66.7
+    },
+    {
+      "trainer": "S Crisford",
+      "wins": 4,
+      "runs": 7,
+      "sr": 57.1
+    },
+    {
+      "trainer": "E A L Dunlop",
+      "wins": 2,
+      "runs": 4,
+      "sr": 50.0
+    },
+    {
+      "trainer": "R Craggs",
+      "wins": 2,
+      "runs": 4,
+      "sr": 50.0
+    },
+    {
+      "trainer": "D Marnane",
+      "wins": 2,
+      "runs": 4,
+      "sr": 50.0
+    },
+    {
+      "trainer": "J Mackie",
+      "wins": 4,
+      "runs": 10,
+      "sr": 40.0
+    },
+    {
+      "trainer": "P Hobbs J White",
+      "wins": 3,
+      "runs": 9,
+      "sr": 33.3
+    }
+  ],
+  "counts": {
+    "races": 11,
+    "picks": 15,
+    "trainers": 9,
+    "staked": 0.9,
+    "pending": 15
+  },
+  "races": [
+    {
+      "time": "11:15",
+      "meeting": "Lingfield",
+      "n": 11,
+      "picks": [
+        {
+          "horse": "Madame De Sevigne",
+          "odds": "10/3",
+          "trainer": "D Donovan",
+          "wins": 2,
+          "runs": 4,
+          "sr": 50.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    },
+    {
+      "time": "11:52",
+      "meeting": "Wetherby",
+      "n": 13,
+      "picks": [
+        {
+          "horse": "Lady Northumbria",
+          "odds": "66/1",
+          "trainer": "Adam Nicol",
+          "wins": 2,
+          "runs": 3,
+          "sr": 67.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    },
+    {
+      "time": "12:45",
+      "meeting": "Kempton",
+      "n": 10,
+      "picks": [
+        {
+          "horse": "Ramblingamblinman",
+          "odds": "100/1",
+          "trainer": "Chris Honour",
+          "wins": 4,
+          "runs": 5,
+          "sr": 80.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    },
+    {
+      "time": "12:53",
+      "meeting": "Wincanton",
+      "n": 8,
+      "picks": [
+        {
+          "horse": "Analogical",
+          "odds": "4/1",
+          "trainer": "P Hobbs J White",
+          "wins": 3,
+          "runs": 9,
+          "sr": 33.3,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    },
+    {
+      "time": "13:07",
+      "meeting": "Fontwell",
+      "n": 8,
+      "picks": [
+        {
+          "horse": "Double Click",
+          "odds": "9/2",
+          "trainer": "Jamie Snowden",
+          "wins": 6,
+          "runs": 16,
+          "sr": 38.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    },
+    {
+      "time": "13:40",
+      "meeting": "Aintree",
+      "n": 8,
+      "picks": [
+        {
+          "horse": "Ike Sport",
+          "odds": "8/1",
+          "trainer": "Neil Mulholland",
+          "wins": 6,
+          "runs": 18,
+          "sr": 33.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    },
+    {
+      "time": "14:22",
+      "meeting": "Market Rasen",
+      "n": 9,
+      "picks": [
+        {
+          "horse": "Alright Dai",
+          "odds": "7/2",
+          "trainer": "Neil Mulholland",
+          "wins": 6,
+          "runs": 18,
+          "sr": 33.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    },
+    {
+      "time": "14:38",
+      "meeting": "Wincanton",
+      "n": 8,
+      "picks": [
+        {
+          "horse": "Solar System",
+          "odds": "9/2",
+          "trainer": "P Hobbs J White",
+          "wins": 3,
+          "runs": 9,
+          "sr": 33.3,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        },
+        {
+          "horse": "Gata Ban",
+          "odds": "10/3",
+          "trainer": "Neil Mulholland",
+          "wins": 6,
+          "runs": 18,
+          "sr": 33.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    },
+    {
+      "time": "15:17",
+      "meeting": "Wetherby",
+      "n": 13,
+      "picks": [
+        {
+          "horse": "National Question",
+          "odds": "7/1",
+          "trainer": "Adam Nicol",
+          "wins": 2,
+          "runs": 3,
+          "sr": 67.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        },
+        {
+          "horse": "Stroll On By",
+          "odds": "14/1",
+          "trainer": "Charlie Longsdon",
+          "wins": 4,
+          "runs": 7,
+          "sr": 57.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        },
+        {
+          "horse": "Dilrisk",
+          "odds": "7/2",
+          "trainer": "Nicky Richards",
+          "wins": 3,
+          "runs": 8,
+          "sr": 38.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    },
+    {
+      "time": "15:40",
+      "meeting": "Kempton",
+      "n": 10,
+      "picks": [
+        {
+          "horse": "Mayhem Mya",
+          "odds": "20/1",
+          "trainer": "Chris Honour",
+          "wins": 4,
+          "runs": 5,
+          "sr": 80.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        },
+        {
+          "horse": "Popova",
+          "odds": "20/1",
+          "trainer": "Neil Mulholland",
+          "wins": 6,
+          "runs": 18,
+          "sr": 33.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    },
+    {
+      "time": "17:30",
+      "meeting": "Wolverhampton",
+      "n": 12,
+      "picks": [
+        {
+          "horse": "Aneirin's Sword",
+          "odds": "16/1",
+          "trainer": "Mike Murphy",
+          "wins": 2,
+          "runs": 4,
+          "sr": 50.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    }
+  ],
+  "bank": {
+    "open": 6.29,
+    "now": 6.29,
+    "pl": 0.0,
+    "start": "2026-11-17",
+    "start_amt": 10.0
+  }
+}
