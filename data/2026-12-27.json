@@ -1,0 +1,339 @@
+{
+  "date": "2026-12-27",
+  "generated": "2026-12-27T06:07:41+00:00",
+  "source": "horseracing.net",
+  "card_source": "horseracing.net",
+  "rule": {
+    "sr_min": 33.0,
+    "wins_min": 2,
+    "days": 14,
+    "min_runners": 8,
+    "min_odds": 3.0
+  },
+  "hot_trainers": [
+    {
+      "trainer": "Simon Crisford",
+      "wins": 5,
+      "runs": 9,
+      "sr": 56.0
+    },
+    {
+      "trainer": "Dan Horsford",
+      "wins": 2,
+      "runs": 4,
+      "sr": 50.0
+    },
+    {
+      "trainer": "Christian Williams",
+      "wins": 3,
+      "runs": 6,
+      "sr": 50.0
+    },
+    {
+      "trainer": "K R Burke",
+      "wins": 5,
+      "runs": 11,
+      "sr": 45.0
+    },
+    {
+      "trainer": "Jamie Snowden",
+      "wins": 7,
+      "runs": 16,
+      "sr": 44.0
+    },
+    {
+      "trainer": "Charlie Longsdon",
+      "wins": 3,
+      "runs": 7,
+      "sr": 43.0
+    },
+    {
+      "trainer": "John Mackie",
+      "wins": 3,
+      "runs": 9,
+      "sr": 33.0
+    },
+    {
+      "trainer": "W J Knight",
+      "wins": 2,
+      "runs": 3,
+      "sr": 66.7
+    },
+    {
+      "trainer": "D Donovan",
+      "wins": 2,
+      "runs": 4,
+      "sr": 50.0
+    },
+    {
+      "trainer": "E A L Dunlop",
+      "wins": 2,
+      "runs": 4,
+      "sr": 50.0
+    },
+    {
+      "trainer": "D Marnane",
+      "wins": 2,
+      "runs": 4,
+      "sr": 50.0
+    },
+    {
+      "trainer": "N G Richards",
+      "wins": 3,
+      "runs": 8,
+      "sr": 37.5
+    },
+    {
+      "trainer": "G Boughey",
+      "wins": 5,
+      "runs": 15,
+      "sr": 33.3
+    },
+    {
+      "trainer": "I Mohammed J Santos",
+      "wins": 2,
+      "runs": 6,
+      "sr": 33.3
+    },
+    {
+      "trainer": "J T Gosden",
+      "wins": 4,
+      "runs": 12,
+      "sr": 33.3
+    },
+    {
+      "trainer": "R A Teal",
+      "wins": 3,
+      "runs": 9,
+      "sr": 33.3
+    },
+    {
+      "trainer": "R M H Cowell",
+      "wins": 2,
+      "runs": 6,
+      "sr": 33.3
+    }
+  ],
+  "counts": {
+    "races": 9,
+    "picks": 13,
+    "trainers": 5,
+    "staked": 0.78,
+    "pending": 13
+  },
+  "races": [
+    {
+      "time": "11:45",
+      "meeting": "Hereford",
+      "n": 14,
+      "picks": [
+        {
+          "horse": "Jaunty Trooper",
+          "odds": "50/1",
+          "trainer": "Christian Williams",
+          "wins": 3,
+          "runs": 6,
+          "sr": 50.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    },
+    {
+      "time": "12:20",
+      "meeting": "Hereford",
+      "n": 14,
+      "picks": [
+        {
+          "horse": "Barton Pass",
+          "odds": "33/1",
+          "trainer": "Charlie Longsdon",
+          "wins": 3,
+          "runs": 7,
+          "sr": 43.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    },
+    {
+      "time": "12:55",
+      "meeting": "Hereford",
+      "n": 14,
+      "picks": [
+        {
+          "horse": "Can U Feel It",
+          "odds": "16/1",
+          "trainer": "Christian Williams",
+          "wins": 3,
+          "runs": 6,
+          "sr": 50.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        },
+        {
+          "horse": "Kaproyale",
+          "odds": "10/1",
+          "trainer": "Charlie Longsdon",
+          "wins": 3,
+          "runs": 7,
+          "sr": 43.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    },
+    {
+      "time": "13:17",
+      "meeting": "Wetherby",
+      "n": 10,
+      "picks": [
+        {
+          "horse": "Leonato",
+          "odds": "11/2",
+          "trainer": "Jamie Snowden",
+          "wins": 7,
+          "runs": 16,
+          "sr": 44.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        },
+        {
+          "horse": "Adel",
+          "odds": "5/1",
+          "trainer": "Charlie Longsdon",
+          "wins": 3,
+          "runs": 7,
+          "sr": 43.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        },
+        {
+          "horse": "Thomas Tallis",
+          "odds": "66/1",
+          "trainer": "John Mackie",
+          "wins": 3,
+          "runs": 9,
+          "sr": 33.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    },
+    {
+      "time": "13:55",
+      "meeting": "Wolverhampton",
+      "n": 9,
+      "picks": [
+        {
+          "horse": "Bomb Squad",
+          "odds": "7/1",
+          "trainer": "John Mackie",
+          "wins": 3,
+          "runs": 9,
+          "sr": 33.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    },
+    {
+      "time": "14:40",
+      "meeting": "Hereford",
+      "n": 14,
+      "picks": [
+        {
+          "horse": "Quinta Brigada",
+          "odds": "14/1",
+          "trainer": "Christian Williams",
+          "wins": 3,
+          "runs": 6,
+          "sr": 50.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    },
+    {
+      "time": "15:05",
+      "meeting": "Wolverhampton",
+      "n": 12,
+      "picks": [
+        {
+          "horse": "Late Claim",
+          "odds": "8/1",
+          "trainer": "John Mackie",
+          "wins": 3,
+          "runs": 9,
+          "sr": 33.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    },
+    {
+      "time": "15:15",
+      "meeting": "Hereford",
+      "n": 15,
+      "picks": [
+        {
+          "horse": "Guardami Ancora",
+          "odds": "25/1",
+          "trainer": "Christian Williams",
+          "wins": 3,
+          "runs": 6,
+          "sr": 50.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        },
+        {
+          "horse": "Dragons And Demons",
+          "odds": "6/1",
+          "trainer": "Christian Williams",
+          "wins": 3,
+          "runs": 6,
+          "sr": 50.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    },
+    {
+      "time": "15:37",
+      "meeting": "Wolverhampton",
+      "n": 11,
+      "picks": [
+        {
+          "horse": "Basics",
+          "odds": "9/2",
+          "trainer": "Simon Crisford",
+          "wins": 5,
+          "runs": 9,
+          "sr": 56.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    }
+  ],
+  "bank": {
+    "open": 5.83,
+    "now": 5.83,
+    "pl": 0.0,
+    "start": "2026-11-17",
+    "start_amt": 10.0
+  }
+}
