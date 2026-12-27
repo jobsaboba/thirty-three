@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "generated": "2026-12-27T06:07:41+00:00",
+  "generated": "2026-12-27T13:02:47+00:00",
   "source": "horseracing.net",
   "card_source": "horseracing.net",
   "rule": {
@@ -119,7 +119,7 @@
     "picks": 13,
     "trainers": 5,
     "staked": 0.78,
-    "pending": 13
+    "pending": 11
   },
   "races": [
     {
@@ -134,8 +134,8 @@
           "wins": 3,
           "runs": 6,
           "sr": 50.0,
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 13,
           "stake": 0.06
         }
       ]
@@ -152,8 +152,8 @@
           "wins": 3,
           "runs": 7,
           "sr": 43.0,
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 6,
           "stake": 0.06
         }
       ]
@@ -161,7 +161,7 @@
     {
       "time": "12:55",
       "meeting": "Hereford",
-      "n": 14,
+      "n": 12,
       "picks": [
         {
           "horse": "Can U Feel It",
@@ -190,7 +190,7 @@
     {
       "time": "13:17",
       "meeting": "Wetherby",
-      "n": 10,
+      "n": 9,
       "picks": [
         {
           "horse": "Leonato",
@@ -248,7 +248,7 @@
     {
       "time": "14:40",
       "meeting": "Hereford",
-      "n": 14,
+      "n": 13,
       "picks": [
         {
           "horse": "Quinta Brigada",
@@ -266,7 +266,7 @@
     {
       "time": "15:05",
       "meeting": "Wolverhampton",
-      "n": 12,
+      "n": 11,
       "picks": [
         {
           "horse": "Late Claim",
@@ -331,8 +331,8 @@
   ],
   "bank": {
     "open": 5.83,
-    "now": 5.83,
-    "pl": 0.0,
+    "now": 5.71,
+    "pl": -0.12,
     "start": "2026-11-17",
     "start_amt": 10.0
   }
