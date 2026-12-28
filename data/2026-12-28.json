@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generated": "2026-12-28T13:00:04+00:00",
+ "generated": "2026-12-28T13:20:03+00:00",
  "snapshot_fetched_at": "2026-12-28T11:00:03",
  "source": "horseracing.net/stats + /trainers",
  "rules": {
@@ -121,8 +121,8 @@
      "jockey": "Ben Jones",
      "odds": "5/4",
      "result_pos": null,
-     "result_txt": "",
-     "result_status": ""
+     "result_txt": "UR",
+     "result_status": "UR"
     },
     {
      "time": "14:05",
@@ -395,8 +395,8 @@
     "strike_pct": 50.0
    },
    "result_pos": null,
-   "result_txt": "",
-   "result_status": ""
+   "result_txt": "UR",
+   "result_status": "UR"
   },
   {
    "time": "13:10",
