@@ -333,15 +333,14 @@ ${renderContent()}`;
       els.refresh.disabled = true;
       els.refresh.textContent = "…";
       try {
-        await loadIndex(true);
-        await selectDate(state.date || defaultDate(), false);
-        toast("Up to date");
+        if (navigator.serviceWorker) {
+          const reg = await navigator.serviceWorker.getRegistration();
+          if (reg) await reg.update();
+        }
       } catch (err) {
-        toast("Could not refresh");
-      } finally {
-        els.refresh.disabled = false;
-        els.refresh.textContent = "⟳";
+        /* ignore update errors; reload still fetches fresh data */
       }
+      location.reload();
     });
     els.app.addEventListener("click", (ev) => {
       const tab = ev.target.closest("[data-tab]");
@@ -353,7 +352,18 @@ ${renderContent()}`;
   }
 
   if ("serviceWorker" in navigator) {
-    navigator.serviceWorker.register("./sw.js").catch(() => {});
+    const hadController = !!navigator.serviceWorker.controller;
+    let reloadedForUpdate = false;
+    navigator.serviceWorker.addEventListener("controllerchange", () => {
+      if (hadController && !reloadedForUpdate) {
+        reloadedForUpdate = true;
+        location.reload();
+      }
+    });
+    navigator.serviceWorker
+      .register("./sw.js", { updateViaCache: "none" })
+      .then((reg) => reg.update().catch(() => {}))
+      .catch(() => {});
   }
   bind();
   init();
