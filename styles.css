@@ -94,7 +94,7 @@ button,input{font:inherit}
 .seg button.on{background:var(--sky);color:#04121f}
 
 /* picks */
-.pick-list{display:flex;flex-direction:column;gap:8px}
+.pick-list{display:flex;flex-direction:column;gap:8px;margin:0;padding:0;list-style:none}
 .pick{
   display:flex;gap:11px;background:var(--panel);border:1px solid var(--line);
   border-left:4px solid var(--sky-line);border-radius:14px;padding:10px 12px;
