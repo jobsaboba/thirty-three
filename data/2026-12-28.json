@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generated": "2026-12-28T12:00:03+00:00",
+ "generated": "2026-12-28T12:40:04+00:00",
  "snapshot_fetched_at": "2026-12-28T11:00:03",
  "source": "horseracing.net/stats + /trainers",
  "rules": {
@@ -110,8 +110,8 @@
      "horse": "Ocean Master",
      "jockey": "David Bass",
      "odds": "11/1",
-     "result_pos": null,
-     "result_txt": "",
+     "result_pos": 4,
+     "result_txt": "4th",
      "result_status": ""
     },
     {
@@ -163,8 +163,8 @@
      "horse": "A Real Banter",
      "jockey": "Gavin Sheehan",
      "odds": "4/9",
-     "result_pos": null,
-     "result_txt": "",
+     "result_pos": 1,
+     "result_txt": "1st",
      "result_status": ""
     },
     {
@@ -337,8 +337,8 @@
     "strike": 0.38,
     "strike_pct": 38.0
    },
-   "result_pos": null,
-   "result_txt": "",
+   "result_pos": 1,
+   "result_txt": "1st",
    "result_status": ""
   },
   {
@@ -356,8 +356,8 @@
     "strike": 0.5,
     "strike_pct": 50.0
    },
-   "result_pos": null,
-   "result_txt": "",
+   "result_pos": 4,
+   "result_txt": "4th",
    "result_status": ""
   },
   {
