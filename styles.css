@@ -100,12 +100,13 @@ button,input{font:inherit}
   border-left:4px solid var(--sky-line);border-radius:14px;padding:10px 12px;
 }
 .pick.hot14{border-left-color:var(--sky)}
-.pick-time{flex:none;width:58px;text-align:center;padding-top:1px}
+.pick-side{flex:none;width:66px;display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center}
+.pick-time{width:100%;text-align:center;padding-top:1px}
 .pick-time b{display:block;font-size:16px;font-weight:900;letter-spacing:.2px;color:var(--sky2)}
 .pick-time span{display:block;font-size:10.5px;color:var(--muted);margin-top:2px;line-height:1.25;word-break:break-word}
 .pick-main{flex:1;min-width:0}
 .pick-horse{font-size:15.5px;font-weight:800;line-height:1.25}
-.pick-end{flex:none;display:flex;flex-direction:column;align-items:flex-end;gap:5px;min-width:48px}
+.pick-end{display:flex;flex-direction:column;align-items:center;gap:4px}
 .pick-end .odds,.pick-end .resbox{white-space:nowrap}
 .odds{font-size:12px;font-weight:800;color:#fde68a;background:var(--gold-bg);border:1px solid var(--gold-line);border-radius:7px;padding:1px 6px}
 .pick-jockey{font-size:12px;color:var(--muted);margin-top:2px}
@@ -129,7 +130,7 @@ button,input{font:inherit}
 .srbox b{display:block;font-size:19px;font-weight:900;line-height:1.05;color:var(--sky2)}
 .srbox small{display:block;font-size:9.5px;color:var(--muted);margin-top:2px;white-space:nowrap}
 .truns{list-style:none;margin:10px 0 0;padding:8px 0 0;border-top:1px solid rgba(148,180,220,.12)}
-.truns li{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:8px;align-items:center;padding:6px 0;font-size:12.8px}
+.truns li{display:grid;grid-template-columns:62px auto minmax(0,1fr);gap:8px;align-items:center;padding:6px 0;font-size:12.8px}
 .rleft{display:flex;flex-direction:column;gap:1px;line-height:1.2}
 .rmid{display:flex;flex-direction:column;gap:1px;min-width:0;line-height:1.3}
 .truns .rtime{font-weight:900;color:var(--sky2);white-space:nowrap}
@@ -137,7 +138,7 @@ button,input{font:inherit}
 .truns .rhorse{font-weight:750;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .truns .rjockey{color:var(--muted);font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .truns .rodds{font-size:11.5px;font-weight:800;color:#fde68a;white-space:nowrap}
-.rend{display:inline-flex;align-items:center;gap:5px;flex:none}
+.rend{display:inline-flex;flex-direction:column;align-items:center;gap:4px;flex:none}
 .norunners{color:var(--faint);font-size:12px;margin:9px 0 0;padding-top:8px;border-top:1px solid rgba(148,180,220,.12)}
 .empty{padding:22px 12px;text-align:center;color:var(--muted);font-size:13.5px}
 .empty h2{font-size:17px;color:var(--ink);margin:0 0 6px}

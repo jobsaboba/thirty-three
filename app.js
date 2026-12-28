@@ -140,13 +140,15 @@
       const jockey = p.jockey ? `<div class="pick-jockey">${esc(p.jockey)}</div>` : "";
       return `
 <li class="pick hot14">
-  <div class="pick-time"><b>${esc(p.time || "—")}</b><span>${esc(p.course || "")}</span></div>
+  <div class="pick-side">
+    <div class="pick-time"><b>${esc(p.time || "—")}</b><span>${esc(p.course || "")}</span></div>
+    <div class="pick-end">${odds}${resultBadge(p)}</div>
+  </div>
   <div class="pick-main">
     <div class="pick-horse">${esc(p.horse)}</div>
     ${jockey}
     <div class="pick-trainer">${esc(p.trainer)} ${trainerBadges(p)}</div>
   </div>
-  <div class="pick-end">${odds}${resultBadge(p)}</div>
 </li>`;
     }).join("");
     return `<ol class="pick-list">${items}</ol>`;
@@ -161,11 +163,11 @@
     <span class="rtime">${esc(r.time || "—")}</span>
     <span class="rcourse">${esc(r.course || "")}</span>
   </span>
+  <span class="rend">${r.odds ? `<span class="rodds">${esc(r.odds)}</span>` : ""}${resultBadge(r)}</span>
   <span class="rmid">
     <span class="rhorse">${esc(r.horse)}</span>
     <span class="rjockey">${esc(r.jockey || "")}</span>
   </span>
-  <span class="rend">${r.odds ? `<span class="rodds">${esc(r.odds)}</span>` : ""}${resultBadge(r)}</span>
 </li>`).join("");
     return `<ul class="truns">${rows}</ul>`;
   }
