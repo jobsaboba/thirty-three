@@ -75,6 +75,18 @@
     if (n % 100 >= 11 && n % 100 <= 13) return n + "th";
     return n + ({ 1: "st", 2: "nd", 3: "rd" }[n % 10] || "th");
   }
+  function fsMoney(v) {
+    return (v < 0 ? "−" : "") + "£" + Math.abs(Number(v) || 0).toFixed(2);
+  }
+  function stakeBadge(item) {
+    if (item && item.stake != null) {
+      return `<span class="stake" title="Stake = 1% of the day's opening bank">${fsMoney(Number(item.stake))}</span>`;
+    }
+    if (item && item.odds) {
+      return `<span class="stake none" title="No parsable price — not staked">no price</span>`;
+    }
+    return "";
+  }
   function resultBadge(item) {
     const pos = item && item.result_pos != null ? Number(item.result_pos) : NaN;
     if (Number.isFinite(pos) && pos > 0) {
@@ -130,6 +142,33 @@
     return `<span class="badge b14" title="Hot trainers: ${h.wins} wins from ${h.runs} in last 14 days">14d ${esc(fmtPct(h.strike))} (${esc(h.wins)}/${esc(h.runs)})</span>`;
   }
 
+  function renderBank(day) {
+    const b = day && day.bank;
+    if (!b) return "";
+    const pl = Number(b.pl) || 0;
+    const cls = pl > 0 ? "up" : pl < 0 ? "dn" : "";
+    const chip = (txt) => `<span class="bank-chip">${txt}</span>`;
+    return `
+<section class="bankcard" aria-label="Rolling bank">
+  <div class="bank-head">
+    <div>
+      <div class="bank-label">Bank · 1% of opening bank per horse · win-only</div>
+      <div class="bank-amount">
+        <span>${fsMoney(b.open)}</span><i>→</i><b>${fsMoney(b.now)}</b>
+      </div>
+    </div>
+    <span class="bank-pl ${cls}">${pl >= 0 ? "+" : ""}${fsMoney(pl)} ${state.date === todayISO() ? "today" : "day"}</span>
+  </div>
+  <div class="bank-chips">
+    ${chip(`1% = <b>${fsMoney(b.stake ?? b.open / 100)}</b> a horse`)}
+    ${chip(`staked ${fsMoney(b.staked || 0)}`)}
+    ${chip(`<b>${b.wins || 0}W</b> · ${b.places || 0}P · ${b.losses || 0}L`)}
+    ${b.pending ? chip(`${b.pending} pending`) : ""}
+    ${chip(`since ${esc(b.start || "")} · started ${fsMoney(b.start_amt || 0)}`)}
+  </div>
+</section>`;
+  }
+
   function renderPicks(day) {
     const picks = day.picks || [];
     if (!picks.length) {
@@ -147,7 +186,7 @@
   <div class="pick-main">
     <div class="pick-horse">${esc(p.horse)}</div>
     ${jockey}
-    <div class="pick-trainer">${esc(p.trainer)} ${trainerBadges(p)}</div>
+    <div class="pick-trainer">${esc(p.trainer)} ${trainerBadges(p)} ${stakeBadge(p)}</div>
   </div>
 </li>`;
     }).join("");
@@ -163,7 +202,7 @@
     <span class="rtime">${esc(r.time || "—")}</span>
     <span class="rcourse">${esc(r.course || "")}</span>
   </span>
-  <span class="rend">${r.odds ? `<span class="rodds">${esc(r.odds)}</span>` : ""}${resultBadge(r)}</span>
+  <span class="rend">${r.odds ? `<span class="rodds">${esc(r.odds)}</span>` : ""}${resultBadge(r)}${r.stake != null ? `<span class="rstake">${fsMoney(Number(r.stake))}</span>` : ""}</span>
   <span class="rmid">
     <span class="rhorse">${esc(r.horse)}</span>
     <span class="rjockey">${esc(r.jockey || "")}</span>
@@ -268,6 +307,7 @@
     <span class="chip gold"><b>${esc(c.picks || 0)}</b> runner${c.picks === 1 ? "" : "s"}</span>
   </div>
 </section>
+${renderBank(day)}
 ${renderContent()}`;
   }
 

@@ -1,17 +1,23 @@
 {
  "date": "2026-12-28",
- "generated": "2026-12-28T15:00:05+00:00",
+ "generated": "2026-12-28T15:06:16+00:00",
  "snapshot_fetched_at": "2026-12-28T11:00:03",
  "source": "horseracing.net/stats + /trainers",
  "rules": {
   "hot_min_wins": 2,
   "hot_min_strike": 0.33,
-  "days": 14
+  "days": 14,
+  "stake_pct": 0.01
  },
  "counts": {
   "hot14_33": 9,
   "trainers": 9,
-  "picks": 17
+  "picks": 17,
+  "staked": 1.7,
+  "pending": 6,
+  "wins": 2,
+  "places": 1,
+  "losses": 8
  },
  "trainers": [
   {
@@ -33,7 +39,10 @@
      "odds": "11/2",
      "result_pos": null,
      "result_txt": "",
-     "result_status": ""
+     "result_status": "",
+     "stake": 0.1,
+     "pnl": null,
+     "result_class": ""
     }
    ]
   },
@@ -56,7 +65,10 @@
      "odds": "31/1",
      "result_pos": 13,
      "result_txt": "13th",
-     "result_status": ""
+     "result_status": "",
+     "stake": 0.1,
+     "pnl": -0.1,
+     "result_class": "LOSE"
     },
     {
      "time": "17:00",
@@ -66,7 +78,10 @@
      "odds": "13/5",
      "result_pos": null,
      "result_txt": "",
-     "result_status": ""
+     "result_status": "",
+     "stake": 0.1,
+     "pnl": null,
+     "result_class": ""
     }
    ]
   },
@@ -89,7 +104,10 @@
      "odds": "12/1",
      "result_pos": null,
      "result_txt": "",
-     "result_status": ""
+     "result_status": "",
+     "stake": 0.1,
+     "pnl": null,
+     "result_class": ""
     }
    ]
   },
@@ -112,7 +130,10 @@
      "odds": "11/1",
      "result_pos": 4,
      "result_txt": "4th",
-     "result_status": ""
+     "result_status": "",
+     "stake": 0.1,
+     "pnl": -0.1,
+     "result_class": "LOSE"
     },
     {
      "time": "12:55",
@@ -122,7 +143,10 @@
      "odds": "5/4",
      "result_pos": null,
      "result_txt": "UR",
-     "result_status": "UR"
+     "result_status": "UR",
+     "stake": 0.1,
+     "pnl": -0.1,
+     "result_class": "LOSE"
     },
     {
      "time": "14:05",
@@ -132,7 +156,10 @@
      "odds": "13/5",
      "result_pos": 4,
      "result_txt": "4th",
-     "result_status": ""
+     "result_status": "",
+     "stake": 0.1,
+     "pnl": -0.1,
+     "result_class": "LOSE"
     },
     {
      "time": "15:05",
@@ -142,7 +169,10 @@
      "odds": "9/2",
      "result_pos": null,
      "result_txt": "",
-     "result_status": ""
+     "result_status": "",
+     "stake": 0.1,
+     "pnl": null,
+     "result_class": ""
     }
    ]
   },
@@ -165,7 +195,10 @@
      "odds": "4/9",
      "result_pos": 1,
      "result_txt": "1st",
-     "result_status": ""
+     "result_status": "",
+     "stake": 0.1,
+     "pnl": 0.04,
+     "result_class": "WIN"
     },
     {
      "time": "12:35",
@@ -175,7 +208,10 @@
      "odds": "22/1",
      "result_pos": 6,
      "result_txt": "6th",
-     "result_status": ""
+     "result_status": "",
+     "stake": 0.1,
+     "pnl": -0.1,
+     "result_class": "LOSE"
     },
     {
      "time": "13:10",
@@ -185,7 +221,10 @@
      "odds": "14/1",
      "result_pos": 5,
      "result_txt": "5th",
-     "result_status": ""
+     "result_status": "",
+     "stake": 0.1,
+     "pnl": -0.1,
+     "result_class": "LOSE"
     },
     {
      "time": "13:17",
@@ -195,7 +234,10 @@
      "odds": "2/9",
      "result_pos": 1,
      "result_txt": "1st",
-     "result_status": ""
+     "result_status": "",
+     "stake": 0.1,
+     "pnl": 0.02,
+     "result_class": "WIN"
     }
    ]
   },
@@ -218,7 +260,10 @@
      "odds": "8/1",
      "result_pos": 8,
      "result_txt": "8th",
-     "result_status": ""
+     "result_status": "",
+     "stake": 0.1,
+     "pnl": -0.1,
+     "result_class": "LOSE"
     }
    ]
   },
@@ -241,7 +286,10 @@
      "odds": "349/1",
      "result_pos": null,
      "result_txt": "U",
-     "result_status": "U"
+     "result_status": "U",
+     "stake": 0.1,
+     "pnl": -0.1,
+     "result_class": "LOSE"
     },
     {
      "time": "14:05",
@@ -251,7 +299,10 @@
      "odds": "13/5",
      "result_pos": 2,
      "result_txt": "2nd",
-     "result_status": ""
+     "result_status": "",
+     "stake": 0.1,
+     "pnl": -0.1,
+     "result_class": "PLACE"
     }
    ]
   },
@@ -274,7 +325,10 @@
      "odds": "9/2",
      "result_pos": null,
      "result_txt": "",
-     "result_status": ""
+     "result_status": "",
+     "stake": 0.1,
+     "pnl": null,
+     "result_class": ""
     }
    ]
   },
@@ -297,7 +351,10 @@
      "odds": "17/2",
      "result_pos": null,
      "result_txt": "",
-     "result_status": ""
+     "result_status": "",
+     "stake": 0.1,
+     "pnl": null,
+     "result_class": ""
     }
    ]
   }
@@ -320,7 +377,10 @@
    },
    "result_pos": null,
    "result_txt": "U",
-   "result_status": "U"
+   "result_status": "U",
+   "stake": 0.1,
+   "pnl": -0.1,
+   "result_class": "LOSE"
   },
   {
    "time": "12:10",
@@ -339,7 +399,10 @@
    },
    "result_pos": 1,
    "result_txt": "1st",
-   "result_status": ""
+   "result_status": "",
+   "stake": 0.1,
+   "pnl": 0.04,
+   "result_class": "WIN"
   },
   {
    "time": "12:20",
@@ -358,7 +421,10 @@
    },
    "result_pos": 4,
    "result_txt": "4th",
-   "result_status": ""
+   "result_status": "",
+   "stake": 0.1,
+   "pnl": -0.1,
+   "result_class": "LOSE"
   },
   {
    "time": "12:35",
@@ -377,7 +443,10 @@
    },
    "result_pos": 6,
    "result_txt": "6th",
-   "result_status": ""
+   "result_status": "",
+   "stake": 0.1,
+   "pnl": -0.1,
+   "result_class": "LOSE"
   },
   {
    "time": "12:55",
@@ -396,7 +465,10 @@
    },
    "result_pos": null,
    "result_txt": "UR",
-   "result_status": "UR"
+   "result_status": "UR",
+   "stake": 0.1,
+   "pnl": -0.1,
+   "result_class": "LOSE"
   },
   {
    "time": "13:10",
@@ -415,7 +487,10 @@
    },
    "result_pos": 5,
    "result_txt": "5th",
-   "result_status": ""
+   "result_status": "",
+   "stake": 0.1,
+   "pnl": -0.1,
+   "result_class": "LOSE"
   },
   {
    "time": "13:17",
@@ -434,7 +509,10 @@
    },
    "result_pos": 1,
    "result_txt": "1st",
-   "result_status": ""
+   "result_status": "",
+   "stake": 0.1,
+   "pnl": 0.02,
+   "result_class": "WIN"
   },
   {
    "time": "13:38",
@@ -453,7 +531,10 @@
    },
    "result_pos": 13,
    "result_txt": "13th",
-   "result_status": ""
+   "result_status": "",
+   "stake": 0.1,
+   "pnl": -0.1,
+   "result_class": "LOSE"
   },
   {
    "time": "14:05",
@@ -472,7 +553,10 @@
    },
    "result_pos": 4,
    "result_txt": "4th",
-   "result_status": ""
+   "result_status": "",
+   "stake": 0.1,
+   "pnl": -0.1,
+   "result_class": "LOSE"
   },
   {
    "time": "14:05",
@@ -491,7 +575,10 @@
    },
    "result_pos": 2,
    "result_txt": "2nd",
-   "result_status": ""
+   "result_status": "",
+   "stake": 0.1,
+   "pnl": -0.1,
+   "result_class": "PLACE"
   },
   {
    "time": "14:45",
@@ -510,7 +597,10 @@
    },
    "result_pos": null,
    "result_txt": "",
-   "result_status": ""
+   "result_status": "",
+   "stake": 0.1,
+   "pnl": null,
+   "result_class": ""
   },
   {
    "time": "14:50",
@@ -529,7 +619,10 @@
    },
    "result_pos": 8,
    "result_txt": "8th",
-   "result_status": ""
+   "result_status": "",
+   "stake": 0.1,
+   "pnl": -0.1,
+   "result_class": "LOSE"
   },
   {
    "time": "15:05",
@@ -548,7 +641,10 @@
    },
    "result_pos": null,
    "result_txt": "",
-   "result_status": ""
+   "result_status": "",
+   "stake": 0.1,
+   "pnl": null,
+   "result_class": ""
   },
   {
    "time": "15:35",
@@ -567,7 +663,10 @@
    },
    "result_pos": null,
    "result_txt": "",
-   "result_status": ""
+   "result_status": "",
+   "stake": 0.1,
+   "pnl": null,
+   "result_class": ""
   },
   {
    "time": "16:00",
@@ -586,7 +685,10 @@
    },
    "result_pos": null,
    "result_txt": "",
-   "result_status": ""
+   "result_status": "",
+   "stake": 0.1,
+   "pnl": null,
+   "result_class": ""
   },
   {
    "time": "16:00",
@@ -605,7 +707,10 @@
    },
    "result_pos": null,
    "result_txt": "",
-   "result_status": ""
+   "result_status": "",
+   "stake": 0.1,
+   "pnl": null,
+   "result_class": ""
   },
   {
    "time": "17:00",
@@ -624,7 +729,24 @@
    },
    "result_pos": null,
    "result_txt": "",
-   "result_status": ""
+   "result_status": "",
+   "stake": 0.1,
+   "pnl": null,
+   "result_class": ""
   }
- ]
+ ],
+ "bank": {
+  "open": 10.0,
+  "now": 9.17,
+  "pl": -0.83,
+  "stake": 0.1,
+  "staked": 1.7,
+  "pending": 6,
+  "settled": 11,
+  "wins": 2,
+  "places": 1,
+  "losses": 8,
+  "start": "2026-12-28",
+  "start_amt": 10.0
+ }
 }

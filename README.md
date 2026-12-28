@@ -9,8 +9,12 @@ according to the daily **horseracing.net** snapshots.
   … or NR / PU / F) once the race has settled.
 - **Hot 33%** — trainers on horseracing.net's Hot Trainers table: **33%+ strike
   rate and at least 2 wins in the last 14 days**, plus their runners today.
-
-Only the 14-day rule is used — no 30-day list, odds filter, bank or other data.
+- **Rolling bank** — starts at **£10 on 28 Dec 2026**. Every priced runner is
+  staked **1% of that day's opening bank**, win-only; wins pay full fractional
+  odds, places and losers forfeit the stake. The bank rolls into the next day.
+  The bank panel shows the day's open → current bank, P/L, per-horse stake,
+  total staked, pending bets and the W/P/L tally. Horses without a parsable
+  price are listed but unstaked; non-runners are void.
 
 ## Dates
 Daily snapshots are collected from **28 Dec 2026** onwards. The date strip and
