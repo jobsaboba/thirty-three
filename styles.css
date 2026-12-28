@@ -104,8 +104,10 @@ button,input{font:inherit}
 .pick-time b{display:block;font-size:16px;font-weight:900;letter-spacing:.2px;color:var(--sky2)}
 .pick-time span{display:block;font-size:10.5px;color:var(--muted);margin-top:2px;line-height:1.25;word-break:break-word}
 .pick-main{flex:1;min-width:0}
-.pick-horse{font-size:15.5px;font-weight:800;line-height:1.25;display:flex;align-items:baseline;gap:7px;flex-wrap:wrap}
-.pick-horse .odds{font-size:12px;font-weight:800;color:#fde68a;background:var(--gold-bg);border:1px solid var(--gold-line);border-radius:7px;padding:1px 6px}
+.pick-horse{font-size:15.5px;font-weight:800;line-height:1.25}
+.pick-end{flex:none;display:flex;flex-direction:column;align-items:flex-end;gap:5px;min-width:48px}
+.pick-end .odds,.pick-end .resbox{white-space:nowrap}
+.odds{font-size:12px;font-weight:800;color:#fde68a;background:var(--gold-bg);border:1px solid var(--gold-line);border-radius:7px;padding:1px 6px}
 .pick-jockey{font-size:12px;color:var(--muted);margin-top:2px}
 .pick-trainer{font-size:12.5px;font-weight:700;color:var(--ink);margin-top:6px;display:flex;align-items:center;gap:5px;flex-wrap:wrap}
 .badge{display:inline-flex;align-items:center;font-size:10px;font-weight:800;letter-spacing:.02em;border-radius:999px;padding:2px 7px;border:1px solid transparent;white-space:nowrap}
@@ -117,7 +119,6 @@ button,input{font:inherit}
 .resbox.r3{background:var(--gold-bg);border-color:var(--gold-line);color:#fde68a}
 .resbox.rx{background:rgba(255,255,255,.045);border-color:var(--line);color:var(--ink)}
 .resbox.st{background:var(--gold-bg);border-color:var(--gold-line);color:#fde68a}
-.rend{margin-left:auto;display:inline-flex;align-items:center;gap:5px;flex:none}
 
 /* trainer cards */
 .tcard{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px 13px;margin-bottom:10px}
@@ -128,12 +129,15 @@ button,input{font:inherit}
 .srbox b{display:block;font-size:19px;font-weight:900;line-height:1.05;color:var(--sky2)}
 .srbox small{display:block;font-size:9.5px;color:var(--muted);margin-top:2px;white-space:nowrap}
 .truns{list-style:none;margin:10px 0 0;padding:8px 0 0;border-top:1px solid rgba(148,180,220,.12)}
-.truns li{display:flex;align-items:baseline;gap:7px;padding:5px 0;font-size:12.8px;flex-wrap:wrap}
-.truns .rtime{font-weight:900;color:var(--sky2);width:42px;flex:none}
-.truns .rcourse{color:var(--muted);font-size:11.5px;min-width:74px;flex:none}
-.truns .rhorse{font-weight:750;color:var(--ink)}
-.truns .rjockey{color:var(--muted);font-size:11.5px}
+.truns li{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:8px;align-items:center;padding:6px 0;font-size:12.8px}
+.rleft{display:flex;flex-direction:column;gap:1px;line-height:1.2}
+.rmid{display:flex;flex-direction:column;gap:1px;min-width:0;line-height:1.3}
+.truns .rtime{font-weight:900;color:var(--sky2);white-space:nowrap}
+.truns .rcourse{color:var(--muted);font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.truns .rhorse{font-weight:750;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.truns .rjockey{color:var(--muted);font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .truns .rodds{font-size:11.5px;font-weight:800;color:#fde68a;white-space:nowrap}
+.rend{display:inline-flex;align-items:center;gap:5px;flex:none}
 .norunners{color:var(--faint);font-size:12px;margin:9px 0 0;padding-top:8px;border-top:1px solid rgba(148,180,220,.12)}
 .empty{padding:22px 12px;text-align:center;color:var(--muted);font-size:13.5px}
 .empty h2{font-size:17px;color:var(--ink);margin:0 0 6px}
