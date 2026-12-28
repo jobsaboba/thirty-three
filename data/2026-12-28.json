@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generated": "2026-12-28T16:00:03+00:00",
+ "generated": "2026-12-28T16:20:02+00:00",
  "snapshot_fetched_at": "2026-12-28T11:00:03",
  "source": "horseracing.net/stats + /trainers",
  "rules": {
@@ -14,9 +14,9 @@
   "trainers": 9,
   "picks": 17,
   "staked": 1.7,
-  "pending": 3,
+  "pending": 1,
   "wins": 3,
-  "places": 1,
+  "places": 3,
   "losses": 10
  },
  "trainers": [
@@ -102,12 +102,12 @@
      "horse": "Miss Mmmmm",
      "jockey": "Jack Nicholls",
      "odds": "12/1",
-     "result_pos": null,
-     "result_txt": "",
+     "result_pos": 3,
+     "result_txt": "3rd",
      "result_status": "",
      "stake": 0.1,
-     "pnl": null,
-     "result_class": ""
+     "pnl": -0.1,
+     "result_class": "PLACE"
     }
    ]
   },
@@ -323,12 +323,12 @@
      "horse": "Gilded Lily",
      "jockey": "Billy Loughnane",
      "odds": "9/2",
-     "result_pos": null,
-     "result_txt": "",
+     "result_pos": 2,
+     "result_txt": "2nd",
      "result_status": "",
      "stake": 0.1,
-     "pnl": null,
-     "result_class": ""
+     "pnl": -0.1,
+     "result_class": "PLACE"
     }
    ]
   },
@@ -683,12 +683,12 @@
     "strike": 0.33,
     "strike_pct": 33.0
    },
-   "result_pos": null,
-   "result_txt": "",
+   "result_pos": 2,
+   "result_txt": "2nd",
    "result_status": "",
    "stake": 0.1,
-   "pnl": null,
-   "result_class": ""
+   "pnl": -0.1,
+   "result_class": "PLACE"
   },
   {
    "time": "16:00",
@@ -705,12 +705,12 @@
     "strike": 0.5,
     "strike_pct": 50.0
    },
-   "result_pos": null,
-   "result_txt": "",
+   "result_pos": 3,
+   "result_txt": "3rd",
    "result_status": "",
    "stake": 0.1,
-   "pnl": null,
-   "result_class": ""
+   "pnl": -0.1,
+   "result_class": "PLACE"
   },
   {
    "time": "17:00",
@@ -737,14 +737,14 @@
  ],
  "bank": {
   "open": 10.0,
-  "now": 9.82,
-  "pl": -0.18,
+  "now": 9.62,
+  "pl": -0.38,
   "stake": 0.1,
   "staked": 1.7,
-  "pending": 3,
-  "settled": 14,
+  "pending": 1,
+  "settled": 16,
   "wins": 3,
-  "places": 1,
+  "places": 3,
   "losses": 10,
   "start": "2026-12-28",
   "start_amt": 10.0
