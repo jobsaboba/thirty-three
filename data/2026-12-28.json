@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generated": "2026-12-28T15:06:16+00:00",
+ "generated": "2026-12-28T15:20:04+00:00",
  "snapshot_fetched_at": "2026-12-28T11:00:03",
  "source": "horseracing.net/stats + /trainers",
  "rules": {
@@ -14,10 +14,10 @@
   "trainers": 9,
   "picks": 17,
   "staked": 1.7,
-  "pending": 6,
+  "pending": 5,
   "wins": 2,
   "places": 1,
-  "losses": 8
+  "losses": 9
  },
  "trainers": [
   {
@@ -37,12 +37,12 @@
      "horse": "Fenway Park",
      "jockey": "Ms J I Stokes",
      "odds": "11/2",
-     "result_pos": null,
-     "result_txt": "",
+     "result_pos": 6,
+     "result_txt": "6th",
      "result_status": "",
      "stake": 0.1,
-     "pnl": null,
-     "result_class": ""
+     "pnl": -0.1,
+     "result_class": "LOSE"
     }
    ]
   },
@@ -595,12 +595,12 @@
     "strike": 1.0,
     "strike_pct": 100.0
    },
-   "result_pos": null,
-   "result_txt": "",
+   "result_pos": 6,
+   "result_txt": "6th",
    "result_status": "",
    "stake": 0.1,
-   "pnl": null,
-   "result_class": ""
+   "pnl": -0.1,
+   "result_class": "LOSE"
   },
   {
    "time": "14:50",
@@ -737,15 +737,15 @@
  ],
  "bank": {
   "open": 10.0,
-  "now": 9.17,
-  "pl": -0.83,
+  "now": 9.07,
+  "pl": -0.93,
   "stake": 0.1,
   "staked": 1.7,
-  "pending": 6,
-  "settled": 11,
+  "pending": 5,
+  "settled": 12,
   "wins": 2,
   "places": 1,
-  "losses": 8,
+  "losses": 9,
   "start": "2026-12-28",
   "start_amt": 10.0
  }
