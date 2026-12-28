@@ -253,11 +253,9 @@
       return;
     }
     const c = day.counts || {};
-    const snap = snapshotTime(day.snapshot_fetched_at);
     els.app.innerHTML = `
 <section class="summary">
   <div class="day-title">${esc(longDate(day.date))}</div>
-  <div class="day-sub">${snap ? `Snapshot ${esc(snap)} · ` : ""}horseracing.net hot trainers</div>
   <div class="chips">
     <span class="chip hot"><b>${esc(c.hot14_33 || 0)}</b> trainers 33%+ · 2+ wins (14d)</span>
     <span class="chip gold"><b>${esc(c.picks || 0)}</b> runner${c.picks === 1 ? "" : "s"}</span>
