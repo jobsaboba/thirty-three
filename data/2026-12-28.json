@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generated": "2026-12-28T13:20:03+00:00",
+ "generated": "2026-12-28T13:40:06+00:00",
  "snapshot_fetched_at": "2026-12-28T11:00:03",
  "source": "horseracing.net/stats + /trainers",
  "rules": {
@@ -183,8 +183,8 @@
      "horse": "Hardy Du Seuil",
      "jockey": "Isabelle Ryder",
      "odds": "14/1",
-     "result_pos": null,
-     "result_txt": "",
+     "result_pos": 5,
+     "result_txt": "5th",
      "result_status": ""
     },
     {
@@ -193,8 +193,8 @@
      "horse": "L'Amandine",
      "jockey": "Gavin Sheehan",
      "odds": "2/9",
-     "result_pos": null,
-     "result_txt": "",
+     "result_pos": 1,
+     "result_txt": "1st",
      "result_status": ""
     }
    ]
@@ -413,8 +413,8 @@
     "strike": 0.38,
     "strike_pct": 38.0
    },
-   "result_pos": null,
-   "result_txt": "",
+   "result_pos": 5,
+   "result_txt": "5th",
    "result_status": ""
   },
   {
@@ -432,8 +432,8 @@
     "strike": 0.38,
     "strike_pct": 38.0
    },
-   "result_pos": null,
-   "result_txt": "",
+   "result_pos": 1,
+   "result_txt": "1st",
    "result_status": ""
   },
   {
