@@ -18,7 +18,7 @@ calendar picker let you go back through every stored day.
 
 ## Data + publishing
 - Standalone database: `/media/dave/WII/all-info-videos/database/hrnet_stats.sqlite`
-- Daily snapshot: `/home/dave/awimprovers/stats_history.py` (`hrnet-stats.sh`, 07:30 UK)
+- Daily snapshot: `/home/dave/awimprovers/stats_history.py` (`hrnet-stats.sh`, 05:00 UK daily)
 - This site's JSON: `/home/dave/awimprovers/publish_thirtythree.py`
   (run after each snapshot; writes `data/<date>.json` + `data/index.json` and
   commits/pushes this repo to GitHub Pages).
