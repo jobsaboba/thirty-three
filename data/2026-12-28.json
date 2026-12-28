@@ -1,0 +1,375 @@
+{
+  "date": "2026-12-28",
+  "generated": "2026-12-28T06:07:33+00:00",
+  "source": "horseracing.net",
+  "card_source": "horseracing.net",
+  "rule": {
+    "sr_min": 33.0,
+    "wins_min": 2,
+    "days": 14,
+    "min_runners": 8,
+    "min_odds": 3.0
+  },
+  "hot_trainers": [
+    {
+      "trainer": "N Stokes",
+      "wins": 2,
+      "runs": 2,
+      "sr": 100.0
+    },
+    {
+      "trainer": "D Donovan",
+      "wins": 3,
+      "runs": 5,
+      "sr": 60.0
+    },
+    {
+      "trainer": "K R Burke",
+      "wins": 6,
+      "runs": 12,
+      "sr": 50.0
+    },
+    {
+      "trainer": "Charlie Longsdon",
+      "wins": 5,
+      "runs": 10,
+      "sr": 50.0
+    },
+    {
+      "trainer": "Jamie Snowden",
+      "wins": 6,
+      "runs": 16,
+      "sr": 38.0
+    },
+    {
+      "trainer": "John & Thady Gosden",
+      "wins": 5,
+      "runs": 14,
+      "sr": 36.0
+    },
+    {
+      "trainer": "Jamie Insole",
+      "wins": 2,
+      "runs": 6,
+      "sr": 33.0
+    },
+    {
+      "trainer": "Richard Hobson",
+      "wins": 2,
+      "runs": 6,
+      "sr": 33.0
+    },
+    {
+      "trainer": "T Ellis",
+      "wins": 4,
+      "runs": 12,
+      "sr": 33.0
+    },
+    {
+      "trainer": "W J Knight",
+      "wins": 2,
+      "runs": 3,
+      "sr": 66.7
+    },
+    {
+      "trainer": "Dan Horsford",
+      "wins": 3,
+      "runs": 5,
+      "sr": 60.0
+    },
+    {
+      "trainer": "S Crisford",
+      "wins": 4,
+      "runs": 7,
+      "sr": 57.1
+    },
+    {
+      "trainer": "Christian Williams",
+      "wins": 3,
+      "runs": 6,
+      "sr": 50.0
+    },
+    {
+      "trainer": "E A L Dunlop",
+      "wins": 2,
+      "runs": 4,
+      "sr": 50.0
+    },
+    {
+      "trainer": "D Marnane",
+      "wins": 2,
+      "runs": 4,
+      "sr": 50.0
+    },
+    {
+      "trainer": "G Boughey",
+      "wins": 6,
+      "runs": 16,
+      "sr": 37.5
+    },
+    {
+      "trainer": "I Mohammed J Santos",
+      "wins": 2,
+      "runs": 6,
+      "sr": 33.3
+    },
+    {
+      "trainer": "R A Teal",
+      "wins": 3,
+      "runs": 9,
+      "sr": 33.3
+    },
+    {
+      "trainer": "R M H Cowell",
+      "wins": 2,
+      "runs": 6,
+      "sr": 33.3
+    },
+    {
+      "trainer": "D Bourke",
+      "wins": 2,
+      "runs": 6,
+      "sr": 33.3
+    }
+  ],
+  "counts": {
+    "races": 10,
+    "picks": 14,
+    "trainers": 10,
+    "staked": 0.84,
+    "pending": 14
+  },
+  "races": [
+    {
+      "time": "11:45",
+      "meeting": "Leicester",
+      "n": 12,
+      "picks": [
+        {
+          "horse": "Hedgelayers Dream",
+          "odds": "50/1",
+          "trainer": "T Ellis",
+          "wins": 4,
+          "runs": 12,
+          "sr": 33.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    },
+    {
+      "time": "12:05",
+      "meeting": "Chepstow",
+      "n": 16,
+      "picks": [
+        {
+          "horse": "Minella Mania",
+          "odds": "10/1",
+          "trainer": "Christian Williams",
+          "wins": 3,
+          "runs": 6,
+          "sr": 50.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    },
+    {
+      "time": "12:20",
+      "meeting": "Leicester",
+      "n": 13,
+      "picks": [
+        {
+          "horse": "Ocean Master",
+          "odds": "14/1",
+          "trainer": "Charlie Longsdon",
+          "wins": 5,
+          "runs": 10,
+          "sr": 50.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    },
+    {
+      "time": "12:35",
+      "meeting": "Chepstow",
+      "n": 18,
+      "picks": [
+        {
+          "horse": "Boyles Hill",
+          "odds": "7/1",
+          "trainer": "Christian Williams",
+          "wins": 3,
+          "runs": 6,
+          "sr": 50.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        },
+        {
+          "horse": "Marche d'Aligre",
+          "odds": "20/1",
+          "trainer": "Jamie Snowden",
+          "wins": 6,
+          "runs": 16,
+          "sr": 38.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    },
+    {
+      "time": "13:10",
+      "meeting": "Chepstow",
+      "n": 13,
+      "picks": [
+        {
+          "horse": "Shade Of Winter",
+          "odds": "8/1",
+          "trainer": "Christian Williams",
+          "wins": 3,
+          "runs": 6,
+          "sr": 50.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        },
+        {
+          "horse": "Hardy Du Seuil",
+          "odds": "25/1",
+          "trainer": "Jamie Snowden",
+          "wins": 6,
+          "runs": 16,
+          "sr": 38.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    },
+    {
+      "time": "13:38",
+      "meeting": "Southwell",
+      "n": 14,
+      "picks": [
+        {
+          "horse": "Jack Andrea",
+          "odds": "66/1",
+          "trainer": "D Donovan",
+          "wins": 3,
+          "runs": 5,
+          "sr": 60.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    },
+    {
+      "time": "14:45",
+      "meeting": "Limerick",
+      "n": 17,
+      "picks": [
+        {
+          "horse": "Fenway Park",
+          "odds": "10/1",
+          "trainer": "N Stokes",
+          "wins": 2,
+          "runs": 2,
+          "sr": 100.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    },
+    {
+      "time": "14:50",
+      "meeting": "Southwell",
+      "n": 9,
+      "picks": [
+        {
+          "horse": "Afif",
+          "odds": "7/1",
+          "trainer": "John & Thady Gosden",
+          "wins": 5,
+          "runs": 14,
+          "sr": 36.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    },
+    {
+      "time": "15:05",
+      "meeting": "Catterick",
+      "n": 12,
+      "picks": [
+        {
+          "horse": "Hay Max",
+          "odds": "5/1",
+          "trainer": "Charlie Longsdon",
+          "wins": 5,
+          "runs": 10,
+          "sr": 50.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    },
+    {
+      "time": "16:00",
+      "meeting": "Southwell",
+      "n": 13,
+      "picks": [
+        {
+          "horse": "Miss Mmmmm",
+          "odds": "7/1",
+          "trainer": "K R Burke",
+          "wins": 6,
+          "runs": 12,
+          "sr": 50.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        },
+        {
+          "horse": "Good Bye Girl",
+          "odds": "16/1",
+          "trainer": "G Boughey",
+          "wins": 6,
+          "runs": 16,
+          "sr": 37.5,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        },
+        {
+          "horse": "Gilded Lily",
+          "odds": "8/1",
+          "trainer": "Jamie Insole",
+          "wins": 2,
+          "runs": 6,
+          "sr": 33.0,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06
+        }
+      ]
+    }
+  ],
+  "bank": {
+    "open": 6.49,
+    "now": 6.49,
+    "pl": 0.0,
+    "start": "2026-11-17",
+    "start_amt": 10.0
+  }
+}
