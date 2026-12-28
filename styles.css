@@ -100,7 +100,6 @@ button,input{font:inherit}
   border-left:4px solid var(--sky-line);border-radius:14px;padding:10px 12px;
 }
 .pick.hot14{border-left-color:var(--sky)}
-.pick.d30only{border-left-color:var(--violet)}
 .pick-time{flex:none;width:58px;text-align:center;padding-top:1px}
 .pick-time b{display:block;font-size:16px;font-weight:900;letter-spacing:.2px;color:var(--sky2)}
 .pick-time span{display:block;font-size:10.5px;color:var(--muted);margin-top:2px;line-height:1.25;word-break:break-word}
@@ -111,8 +110,14 @@ button,input{font:inherit}
 .pick-trainer{font-size:12.5px;font-weight:700;color:var(--ink);margin-top:6px;display:flex;align-items:center;gap:5px;flex-wrap:wrap}
 .badge{display:inline-flex;align-items:center;font-size:10px;font-weight:800;letter-spacing:.02em;border-radius:999px;padding:2px 7px;border:1px solid transparent;white-space:nowrap}
 .badge.b14{background:var(--sky-bg);color:var(--sky2);border-color:var(--sky-line)}
-.badge.b30{background:var(--violet-bg);color:var(--violet);border-color:var(--violet-line)}
-.badge.b30muted{background:rgba(255,255,255,.04);color:var(--muted);border-color:var(--line)}
+.resbox{display:inline-flex;align-items:center;justify-content:center;min-width:31px;font-size:10.5px;font-weight:900;letter-spacing:.01em;border-radius:7px;padding:2px 6px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--muted);white-space:nowrap;line-height:1.35}
+.resbox.pending{border-style:dashed;color:var(--faint);opacity:.85}
+.resbox.r1{background:var(--green-bg);border-color:var(--green-line);color:var(--green)}
+.resbox.r2{background:var(--sky-bg);border-color:var(--sky-line);color:var(--sky2)}
+.resbox.r3{background:var(--gold-bg);border-color:var(--gold-line);color:#fde68a}
+.resbox.rx{background:rgba(255,255,255,.045);border-color:var(--line);color:var(--ink)}
+.resbox.st{background:var(--gold-bg);border-color:var(--gold-line);color:#fde68a}
+.rend{margin-left:auto;display:inline-flex;align-items:center;gap:5px;flex:none}
 
 /* trainer cards */
 .tcard{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px 13px;margin-bottom:10px}
@@ -120,9 +125,7 @@ button,input{font:inherit}
 .tcard-name{font-size:16px;font-weight:800;line-height:1.25}
 .tcard-meta{font-size:11.8px;color:var(--muted);margin-top:3px;line-height:1.45}
 .srbox{flex:none;text-align:center;background:var(--sky-bg);border:1px solid var(--sky-line);border-radius:11px;padding:6px 9px;min-width:72px}
-.srbox.d30{background:var(--violet-bg);border-color:var(--violet-line)}
 .srbox b{display:block;font-size:19px;font-weight:900;line-height:1.05;color:var(--sky2)}
-.srbox.d30 b{color:var(--violet)}
 .srbox small{display:block;font-size:9.5px;color:var(--muted);margin-top:2px;white-space:nowrap}
 .truns{list-style:none;margin:10px 0 0;padding:8px 0 0;border-top:1px solid rgba(148,180,220,.12)}
 .truns li{display:flex;align-items:baseline;gap:7px;padding:5px 0;font-size:12.8px;flex-wrap:wrap}
@@ -130,7 +133,7 @@ button,input{font:inherit}
 .truns .rcourse{color:var(--muted);font-size:11.5px;min-width:74px;flex:none}
 .truns .rhorse{font-weight:750;color:var(--ink)}
 .truns .rjockey{color:var(--muted);font-size:11.5px}
-.truns .rodds{margin-left:auto;font-size:11.5px;font-weight:800;color:#fde68a;white-space:nowrap}
+.truns .rodds{font-size:11.5px;font-weight:800;color:#fde68a;white-space:nowrap}
 .norunners{color:var(--faint);font-size:12px;margin:9px 0 0;padding-top:8px;border-top:1px solid rgba(148,180,220,.12)}
 .empty{padding:22px 12px;text-align:center;color:var(--muted);font-size:13.5px}
 .empty h2{font-size:17px;color:var(--ink);margin:0 0 6px}

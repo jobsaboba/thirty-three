@@ -69,6 +69,22 @@
     const m = String(iso).match(/T(\d{2}:\d{2})/);
     return m ? m[1] : "";
   }
+  function ordinal(n) {
+    n = Number(n);
+    if (!n) return "";
+    if (n % 100 >= 11 && n % 100 <= 13) return n + "th";
+    return n + ({ 1: "st", 2: "nd", 3: "rd" }[n % 10] || "th");
+  }
+  function resultBadge(item) {
+    const pos = item && item.result_pos != null ? Number(item.result_pos) : NaN;
+    if (Number.isFinite(pos) && pos > 0) {
+      const cls = pos === 1 ? "r1" : pos === 2 ? "r2" : pos === 3 ? "r3" : "rx";
+      return `<span class="resbox ${cls}" title="Finishing position">${esc(ordinal(pos))}</span>`;
+    }
+    const st = ((item && item.result_status) || "").trim();
+    if (st) return `<span class="resbox st" title="Result status">${esc(st)}</span>`;
+    return `<span class="resbox pending" title="Result not in yet">–</span>`;
+  }
 
   async function fetchJSON(path) {
     const bust = path + (path.includes("?") ? "&" : "?") + "t=" + Date.now();
@@ -109,19 +125,9 @@
 
   // ------------------------------------------------------------ rendering
   function trainerBadges(item) {
-    const bits = [];
-    if (item.qualifies_14 && item.hot14) {
-      bits.push(
-        `<span class="badge b14" title="Hot trainers: ${item.hot14.wins} wins from ${item.hot14.runs} in last 14 days">14d ${esc(fmtPct(item.hot14.strike))} (${esc(item.hot14.wins)}/${esc(item.hot14.runs)})</span>`
-      );
-    }
-    if (item.d30) {
-      const cls = item.qualifies_30 ? "b30" : "b30muted";
-      bits.push(
-        `<span class="badge ${cls}" title="Last 30 days: ${item.d30.wins} wins from ${item.d30.runs}">30d ${esc(fmtPct(item.d30.strike))} (${esc(item.d30.wins)}/${esc(item.d30.runs)})</span>`
-      );
-    }
-    return bits.join("");
+    if (!item || !item.hot14) return "";
+    const h = item.hot14;
+    return `<span class="badge b14" title="Hot trainers: ${h.wins} wins from ${h.runs} in last 14 days">14d ${esc(fmtPct(h.strike))} (${esc(h.wins)}/${esc(h.runs)})</span>`;
   }
 
   function renderPicks(day) {
@@ -130,14 +136,13 @@
       return `<div class="empty"><h2>No qualifying runners</h2><p>No runner today from a trainer with a 33%+ strike rate.</p></div>`;
     }
     const items = picks.map((p) => {
-      const cls = p.qualifies_14 ? "hot14" : "d30only";
       const odds = p.odds ? `<span class="odds">${esc(p.odds)}</span>` : "";
       const jockey = p.jockey ? `<div class="pick-jockey">${esc(p.jockey)}</div>` : "";
       return `
-<li class="pick ${cls}">
+<li class="pick hot14">
   <div class="pick-time"><b>${esc(p.time || "—")}</b><span>${esc(p.course || "")}</span></div>
   <div class="pick-main">
-    <div class="pick-horse">${esc(p.horse)} ${odds}</div>
+    <div class="pick-horse">${esc(p.horse)} ${odds}${resultBadge(p)}</div>
     ${jockey}
     <div class="pick-trainer">${esc(p.trainer)} ${trainerBadges(p)}</div>
   </div>
@@ -155,38 +160,28 @@
   <span class="rcourse">${esc(r.course || "")}</span>
   <span class="rhorse">${esc(r.horse)}</span>
   <span class="rjockey">${esc(r.jockey || "")}</span>
-  <span class="rodds">${esc(r.odds || "")}</span>
+  <span class="rend">${r.odds ? `<span class="rodds">${esc(r.odds)}</span>` : ""}${resultBadge(r)}</span>
 </li>`).join("");
     return `<ul class="truns">${rows}</ul>`;
   }
 
-  function renderHotTrainers(day, mode) {
-    const trainers = (day.trainers || []).filter((t) => mode === "hot" ? t.qualifies_14 : t.qualifies_30);
+  function renderHotTrainers(day) {
+    const trainers = (day.trainers || []).filter((t) => t.hot14);
     if (!trainers.length) {
-      return `<div class="empty"><h2>No trainers</h2><p>No trainers at 33%+ for this snapshot.</p></div>`;
+      return `<div class="empty"><h2>No trainers</h2><p>No trainers at 33%+ over the last 14 days for this snapshot.</p></div>`;
     }
     const cards = trainers.map((t) => {
-      const main = mode === "hot" ? t.hot14 : t.d30;
-      if (!main) return "";
-      const otherBits = [];
-      if (mode === "hot" && t.d30) {
-        otherBits.push(`Last 30 days: ${esc(t.d30.wins)} wins / ${esc(t.d30.runs)} runs (${esc(fmtPct(t.d30.strike))})`);
-      }
-      if (mode === "d30" && t.hot14) {
-        otherBits.push(`Hot list 14 days: ${esc(t.hot14.wins)} / ${esc(t.hot14.runs)} (${esc(fmtPct(t.hot14.strike))})`);
-      } else if (mode === "d30" && !t.hot14) {
-        otherBits.push("Not on the 14-day hot list");
-      }
+      const h = t.hot14;
       return `
 <div class="tcard">
   <div class="tcard-head">
     <div>
       <div class="tcard-name">${esc(t.name)}</div>
-      <div class="tcard-meta">${otherBits.join(" · ")}</div>
+      <div class="tcard-meta">Hot Trainers #${esc(h.rank || "–")} · ${esc(h.wins)} win${h.wins === 1 ? "" : "s"} from ${esc(h.runs)} in last 14 days</div>
     </div>
-    <div class="srbox ${mode === "d30" ? "d30" : ""}">
-      <b>${esc(fmtPct(main.strike))}</b>
-      <small>${mode === "hot" ? "14d" : "30d"} · ${esc(main.wins)}/${esc(main.runs)}</small>
+    <div class="srbox">
+      <b>${esc(fmtPct(h.strike))}</b>
+      <small>14d · ${esc(h.wins)}/${esc(h.runs)}</small>
     </div>
   </div>
   ${trainerRunners(t)}
@@ -203,15 +198,11 @@
     const tabs = [
       { id: "picks", label: picksLabel, n: c.picks || 0 },
       { id: "hot", label: "Hot 33%", n: c.hot14_33 || 0 },
-      { id: "d30", label: "30-day 33%", n: c.d30_33 || 0 },
     ];
     const seg = tabs.map((t) =>
       `<button type="button" class="${state.tab === t.id ? "on" : ""}" data-tab="${t.id}">${esc(t.label)}<b>${t.n}</b></button>`
     ).join("");
-    let body = "";
-    if (state.tab === "hot") body = renderHotTrainers(day, "hot");
-    else if (state.tab === "d30") body = renderHotTrainers(day, "d30");
-    else body = renderPicks(day);
+    let body = state.tab === "hot" ? renderHotTrainers(day) : renderPicks(day);
     return `<div class="seg" role="tablist">${seg}</div>${body}`;
   }
 
@@ -268,9 +259,8 @@
   <div class="day-title">${esc(longDate(day.date))}</div>
   <div class="day-sub">${snap ? `Snapshot ${esc(snap)} · ` : ""}horseracing.net hot trainers</div>
   <div class="chips">
-    <span class="chip hot"><b>${esc(c.hot14_33 || 0)}</b> trainers 33%+ (14d)</span>
+    <span class="chip hot"><b>${esc(c.hot14_33 || 0)}</b> trainers 33%+ · 2+ wins (14d)</span>
     <span class="chip gold"><b>${esc(c.picks || 0)}</b> runner${c.picks === 1 ? "" : "s"}</span>
-    <span class="chip"><b>${esc(c.d30_33 || 0)}</b> at 33%+ (30d)</span>
   </div>
 </section>
 ${renderContent()}`;

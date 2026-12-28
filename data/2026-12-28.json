@@ -1,19 +1,17 @@
 {
  "date": "2026-12-28",
- "generated": "2026-12-28T11:19:16+00:00",
+ "generated": "2026-12-28T11:32:05+00:00",
  "snapshot_fetched_at": "2026-12-28T11:00:03",
  "source": "horseracing.net/stats + /trainers",
  "rules": {
-  "hot14_min_wins": 2,
-  "hot14_min_strike": 0.33,
-  "d30_min_runs": 5,
-  "d30_min_strike": 0.33
+  "hot_min_wins": 2,
+  "hot_min_strike": 0.33,
+  "days": 14
  },
  "counts": {
   "hot14_33": 9,
-  "d30_33": 5,
-  "trainers": 10,
-  "picks": 18
+  "trainers": 9,
+  "picks": 17
  },
  "trainers": [
   {
@@ -26,21 +24,16 @@
     "strike": 1.0,
     "strike_pct": 100.0
    },
-   "d30": {
-    "wins": 2,
-    "runs": 2,
-    "strike": 1.0,
-    "strike_pct": 100.0
-   },
-   "qualifies_14": true,
-   "qualifies_30": false,
    "runners": [
     {
      "time": "14:45",
      "course": "Limerick",
      "horse": "Fenway Park",
      "jockey": "Ms J I Stokes",
-     "odds": "11/2"
+     "odds": "11/2",
+     "result_pos": null,
+     "result_txt": "",
+     "result_status": ""
     }
    ]
   },
@@ -54,77 +47,26 @@
     "strike": 0.6,
     "strike_pct": 60.0
    },
-   "d30": {
-    "wins": 3,
-    "runs": 9,
-    "strike": 0.333,
-    "strike_pct": 33.3
-   },
-   "qualifies_14": true,
-   "qualifies_30": true,
    "runners": [
     {
      "time": "13:38",
      "course": "Southwell",
      "horse": "Jack Andrea",
      "jockey": "David Probert",
-     "odds": "31/1"
+     "odds": "31/1",
+     "result_pos": null,
+     "result_txt": "",
+     "result_status": ""
     },
     {
      "time": "17:00",
      "course": "Southwell",
      "horse": "Senor Cortez",
      "jockey": "David Probert",
-     "odds": "13/5"
-    }
-   ]
-  },
-  {
-   "name": "Charlie Longsdon",
-   "slug": "charlie-longsdon",
-   "hot14": {
-    "rank": 4,
-    "wins": 5,
-    "runs": 10,
-    "strike": 0.5,
-    "strike_pct": 50.0
-   },
-   "d30": {
-    "wins": 12,
-    "runs": 27,
-    "strike": 0.444,
-    "strike_pct": 44.4
-   },
-   "qualifies_14": true,
-   "qualifies_30": true,
-   "runners": [
-    {
-     "time": "12:20",
-     "course": "Leicester",
-     "horse": "Ocean Master",
-     "jockey": "David Bass",
-     "odds": "11/1"
-    },
-    {
-     "time": "12:55",
-     "course": "Leicester",
-     "horse": "Ade Boy",
-     "jockey": "Ben Jones",
-     "odds": "5/4"
-    },
-    {
-     "time": "14:05",
-     "course": "Leicester",
-     "horse": "Bowmore",
-     "jockey": "David Bass",
-     "odds": "13/5"
-    },
-    {
-     "time": "15:05",
-     "course": "Catterick",
-     "horse": "Hay Max",
-     "jockey": "Daire McConville",
-     "odds": "9/2"
+     "odds": "13/5",
+     "result_pos": null,
+     "result_txt": "",
+     "result_status": ""
     }
    ]
   },
@@ -138,21 +80,69 @@
     "strike": 0.5,
     "strike_pct": 50.0
    },
-   "d30": {
-    "wins": 7,
-    "runs": 21,
-    "strike": 0.333,
-    "strike_pct": 33.3
-   },
-   "qualifies_14": true,
-   "qualifies_30": true,
    "runners": [
     {
      "time": "16:00",
      "course": "Southwell",
      "horse": "Miss Mmmmm",
      "jockey": "Jack Nicholls",
-     "odds": "12/1"
+     "odds": "12/1",
+     "result_pos": null,
+     "result_txt": "",
+     "result_status": ""
+    }
+   ]
+  },
+  {
+   "name": "Charlie Longsdon",
+   "slug": "charlie-longsdon",
+   "hot14": {
+    "rank": 4,
+    "wins": 5,
+    "runs": 10,
+    "strike": 0.5,
+    "strike_pct": 50.0
+   },
+   "runners": [
+    {
+     "time": "12:20",
+     "course": "Leicester",
+     "horse": "Ocean Master",
+     "jockey": "David Bass",
+     "odds": "11/1",
+     "result_pos": null,
+     "result_txt": "",
+     "result_status": ""
+    },
+    {
+     "time": "12:55",
+     "course": "Leicester",
+     "horse": "Ade Boy",
+     "jockey": "Ben Jones",
+     "odds": "5/4",
+     "result_pos": null,
+     "result_txt": "",
+     "result_status": ""
+    },
+    {
+     "time": "14:05",
+     "course": "Leicester",
+     "horse": "Bowmore",
+     "jockey": "David Bass",
+     "odds": "13/5",
+     "result_pos": null,
+     "result_txt": "",
+     "result_status": ""
+    },
+    {
+     "time": "15:05",
+     "course": "Catterick",
+     "horse": "Hay Max",
+     "jockey": "Daire McConville",
+     "odds": "9/2",
+     "result_pos": null,
+     "result_txt": "",
+     "result_status": ""
     }
    ]
   },
@@ -166,42 +156,46 @@
     "strike": 0.38,
     "strike_pct": 38.0
    },
-   "d30": {
-    "wins": 15,
-    "runs": 45,
-    "strike": 0.333,
-    "strike_pct": 33.3
-   },
-   "qualifies_14": true,
-   "qualifies_30": true,
    "runners": [
     {
      "time": "12:10",
      "course": "Catterick",
      "horse": "A Real Banter",
      "jockey": "Gavin Sheehan",
-     "odds": "4/9"
+     "odds": "4/9",
+     "result_pos": null,
+     "result_txt": "",
+     "result_status": ""
     },
     {
      "time": "12:35",
      "course": "Chepstow",
      "horse": "Marche d'Aligre",
      "jockey": "Isabelle Ryder",
-     "odds": "22/1"
+     "odds": "22/1",
+     "result_pos": null,
+     "result_txt": "",
+     "result_status": ""
     },
     {
      "time": "13:10",
      "course": "Chepstow",
      "horse": "Hardy Du Seuil",
      "jockey": "Isabelle Ryder",
-     "odds": "14/1"
+     "odds": "14/1",
+     "result_pos": null,
+     "result_txt": "",
+     "result_status": ""
     },
     {
      "time": "13:17",
      "course": "Catterick",
      "horse": "L'Amandine",
      "jockey": "Gavin Sheehan",
-     "odds": "2/9"
+     "odds": "2/9",
+     "result_pos": null,
+     "result_txt": "",
+     "result_status": ""
     }
    ]
   },
@@ -215,77 +209,16 @@
     "strike": 0.36,
     "strike_pct": 36.0
    },
-   "d30": {
-    "wins": 8,
-    "runs": 30,
-    "strike": 0.267,
-    "strike_pct": 26.7
-   },
-   "qualifies_14": true,
-   "qualifies_30": false,
    "runners": [
     {
      "time": "14:50",
      "course": "Southwell",
      "horse": "Afif",
      "jockey": "Tyler Heard",
-     "odds": "8/1"
-    }
-   ]
-  },
-  {
-   "name": "Richard Hobson",
-   "slug": "richard-hobson",
-   "hot14": {
-    "rank": 8,
-    "wins": 2,
-    "runs": 6,
-    "strike": 0.33,
-    "strike_pct": 33.0
-   },
-   "d30": {
-    "wins": 3,
-    "runs": 12,
-    "strike": 0.25,
-    "strike_pct": 25.0
-   },
-   "qualifies_14": true,
-   "qualifies_30": false,
-   "runners": [
-    {
-     "time": "15:35",
-     "course": "Chepstow",
-     "horse": "Fugitif",
-     "jockey": "Richard Upton",
-     "odds": "17/2"
-    }
-   ]
-  },
-  {
-   "name": "Jamie Insole",
-   "slug": "jamie-insole",
-   "hot14": {
-    "rank": 7,
-    "wins": 2,
-    "runs": 6,
-    "strike": 0.33,
-    "strike_pct": 33.0
-   },
-   "d30": {
-    "wins": 2,
-    "runs": 9,
-    "strike": 0.222,
-    "strike_pct": 22.2
-   },
-   "qualifies_14": true,
-   "qualifies_30": false,
-   "runners": [
-    {
-     "time": "16:00",
-     "course": "Southwell",
-     "horse": "Gilded Lily",
-     "jockey": "Billy Loughnane",
-     "odds": "9/2"
+     "odds": "8/1",
+     "result_pos": null,
+     "result_txt": "",
+     "result_status": ""
     }
    ]
   },
@@ -299,50 +232,72 @@
     "strike": 0.33,
     "strike_pct": 33.0
    },
-   "d30": {
-    "wins": 4,
-    "runs": 36,
-    "strike": 0.111,
-    "strike_pct": 11.1
-   },
-   "qualifies_14": true,
-   "qualifies_30": false,
    "runners": [
     {
      "time": "11:45",
      "course": "Leicester",
      "horse": "Hedgelayers Dream",
      "jockey": "Jack Andrews",
-     "odds": "349/1"
+     "odds": "349/1",
+     "result_pos": null,
+     "result_txt": "",
+     "result_status": ""
     },
     {
      "time": "14:05",
      "course": "Leicester",
      "horse": "Mr McWhinny",
      "jockey": "Jack Andrews",
-     "odds": "13/5"
+     "odds": "13/5",
+     "result_pos": null,
+     "result_txt": "",
+     "result_status": ""
     }
    ]
   },
   {
-   "name": "Connor King",
-   "slug": "connor-king",
-   "hot14": null,
-   "d30": {
+   "name": "Jamie Insole",
+   "slug": "jamie-insole",
+   "hot14": {
+    "rank": 7,
     "wins": 2,
-    "runs": 5,
-    "strike": 0.4,
-    "strike_pct": 40.0
+    "runs": 6,
+    "strike": 0.33,
+    "strike_pct": 33.0
    },
-   "qualifies_14": false,
-   "qualifies_30": true,
    "runners": [
     {
-     "time": "14:00",
-     "course": "Leopardstown",
-     "horse": "Oscars Brother",
-     "jockey": "Daniel King",
-     "odds": "18/1"
+     "time": "16:00",
+     "course": "Southwell",
+     "horse": "Gilded Lily",
+     "jockey": "Billy Loughnane",
+     "odds": "9/2",
+     "result_pos": null,
+     "result_txt": "",
+     "result_status": ""
+    }
+   ]
+  },
+  {
+   "name": "Richard Hobson",
+   "slug": "richard-hobson",
+   "hot14": {
+    "rank": 8,
+    "wins": 2,
+    "runs": 6,
+    "strike": 0.33,
+    "strike_pct": 33.0
+   },
+   "runners": [
+    {
+     "time": "15:35",
+     "course": "Chepstow",
+     "horse": "Fugitif",
+     "jockey": "Richard Upton",
+     "odds": "17/2",
+     "result_pos": null,
+     "result_txt": "",
+     "result_status": ""
     }
    ]
   }
@@ -363,15 +318,9 @@
     "strike": 0.33,
     "strike_pct": 33.0
    },
-   "d30": {
-    "wins": 4,
-    "runs": 36,
-    "strike": 0.111,
-    "strike_pct": 11.1
-   },
-   "qualifies_14": true,
-   "qualifies_30": false,
-   "basis": "hot14"
+   "result_pos": null,
+   "result_txt": "",
+   "result_status": ""
   },
   {
    "time": "12:10",
@@ -388,15 +337,9 @@
     "strike": 0.38,
     "strike_pct": 38.0
    },
-   "d30": {
-    "wins": 15,
-    "runs": 45,
-    "strike": 0.333,
-    "strike_pct": 33.3
-   },
-   "qualifies_14": true,
-   "qualifies_30": true,
-   "basis": "hot14"
+   "result_pos": null,
+   "result_txt": "",
+   "result_status": ""
   },
   {
    "time": "12:20",
@@ -413,15 +356,9 @@
     "strike": 0.5,
     "strike_pct": 50.0
    },
-   "d30": {
-    "wins": 12,
-    "runs": 27,
-    "strike": 0.444,
-    "strike_pct": 44.4
-   },
-   "qualifies_14": true,
-   "qualifies_30": true,
-   "basis": "hot14"
+   "result_pos": null,
+   "result_txt": "",
+   "result_status": ""
   },
   {
    "time": "12:35",
@@ -438,15 +375,9 @@
     "strike": 0.38,
     "strike_pct": 38.0
    },
-   "d30": {
-    "wins": 15,
-    "runs": 45,
-    "strike": 0.333,
-    "strike_pct": 33.3
-   },
-   "qualifies_14": true,
-   "qualifies_30": true,
-   "basis": "hot14"
+   "result_pos": null,
+   "result_txt": "",
+   "result_status": ""
   },
   {
    "time": "12:55",
@@ -463,15 +394,9 @@
     "strike": 0.5,
     "strike_pct": 50.0
    },
-   "d30": {
-    "wins": 12,
-    "runs": 27,
-    "strike": 0.444,
-    "strike_pct": 44.4
-   },
-   "qualifies_14": true,
-   "qualifies_30": true,
-   "basis": "hot14"
+   "result_pos": null,
+   "result_txt": "",
+   "result_status": ""
   },
   {
    "time": "13:10",
@@ -488,15 +413,9 @@
     "strike": 0.38,
     "strike_pct": 38.0
    },
-   "d30": {
-    "wins": 15,
-    "runs": 45,
-    "strike": 0.333,
-    "strike_pct": 33.3
-   },
-   "qualifies_14": true,
-   "qualifies_30": true,
-   "basis": "hot14"
+   "result_pos": null,
+   "result_txt": "",
+   "result_status": ""
   },
   {
    "time": "13:17",
@@ -513,15 +432,9 @@
     "strike": 0.38,
     "strike_pct": 38.0
    },
-   "d30": {
-    "wins": 15,
-    "runs": 45,
-    "strike": 0.333,
-    "strike_pct": 33.3
-   },
-   "qualifies_14": true,
-   "qualifies_30": true,
-   "basis": "hot14"
+   "result_pos": null,
+   "result_txt": "",
+   "result_status": ""
   },
   {
    "time": "13:38",
@@ -538,34 +451,9 @@
     "strike": 0.6,
     "strike_pct": 60.0
    },
-   "d30": {
-    "wins": 3,
-    "runs": 9,
-    "strike": 0.333,
-    "strike_pct": 33.3
-   },
-   "qualifies_14": true,
-   "qualifies_30": true,
-   "basis": "hot14"
-  },
-  {
-   "time": "14:00",
-   "course": "Leopardstown",
-   "horse": "Oscars Brother",
-   "jockey": "Daniel King",
-   "odds": "18/1",
-   "trainer": "Connor King",
-   "trainer_slug": "connor-king",
-   "hot14": null,
-   "d30": {
-    "wins": 2,
-    "runs": 5,
-    "strike": 0.4,
-    "strike_pct": 40.0
-   },
-   "qualifies_14": false,
-   "qualifies_30": true,
-   "basis": "d30"
+   "result_pos": null,
+   "result_txt": "",
+   "result_status": ""
   },
   {
    "time": "14:05",
@@ -582,15 +470,9 @@
     "strike": 0.5,
     "strike_pct": 50.0
    },
-   "d30": {
-    "wins": 12,
-    "runs": 27,
-    "strike": 0.444,
-    "strike_pct": 44.4
-   },
-   "qualifies_14": true,
-   "qualifies_30": true,
-   "basis": "hot14"
+   "result_pos": null,
+   "result_txt": "",
+   "result_status": ""
   },
   {
    "time": "14:05",
@@ -607,15 +489,9 @@
     "strike": 0.33,
     "strike_pct": 33.0
    },
-   "d30": {
-    "wins": 4,
-    "runs": 36,
-    "strike": 0.111,
-    "strike_pct": 11.1
-   },
-   "qualifies_14": true,
-   "qualifies_30": false,
-   "basis": "hot14"
+   "result_pos": null,
+   "result_txt": "",
+   "result_status": ""
   },
   {
    "time": "14:45",
@@ -632,15 +508,9 @@
     "strike": 1.0,
     "strike_pct": 100.0
    },
-   "d30": {
-    "wins": 2,
-    "runs": 2,
-    "strike": 1.0,
-    "strike_pct": 100.0
-   },
-   "qualifies_14": true,
-   "qualifies_30": false,
-   "basis": "hot14"
+   "result_pos": null,
+   "result_txt": "",
+   "result_status": ""
   },
   {
    "time": "14:50",
@@ -657,15 +527,9 @@
     "strike": 0.36,
     "strike_pct": 36.0
    },
-   "d30": {
-    "wins": 8,
-    "runs": 30,
-    "strike": 0.267,
-    "strike_pct": 26.7
-   },
-   "qualifies_14": true,
-   "qualifies_30": false,
-   "basis": "hot14"
+   "result_pos": null,
+   "result_txt": "",
+   "result_status": ""
   },
   {
    "time": "15:05",
@@ -682,15 +546,9 @@
     "strike": 0.5,
     "strike_pct": 50.0
    },
-   "d30": {
-    "wins": 12,
-    "runs": 27,
-    "strike": 0.444,
-    "strike_pct": 44.4
-   },
-   "qualifies_14": true,
-   "qualifies_30": true,
-   "basis": "hot14"
+   "result_pos": null,
+   "result_txt": "",
+   "result_status": ""
   },
   {
    "time": "15:35",
@@ -707,15 +565,9 @@
     "strike": 0.33,
     "strike_pct": 33.0
    },
-   "d30": {
-    "wins": 3,
-    "runs": 12,
-    "strike": 0.25,
-    "strike_pct": 25.0
-   },
-   "qualifies_14": true,
-   "qualifies_30": false,
-   "basis": "hot14"
+   "result_pos": null,
+   "result_txt": "",
+   "result_status": ""
   },
   {
    "time": "16:00",
@@ -732,15 +584,9 @@
     "strike": 0.33,
     "strike_pct": 33.0
    },
-   "d30": {
-    "wins": 2,
-    "runs": 9,
-    "strike": 0.222,
-    "strike_pct": 22.2
-   },
-   "qualifies_14": true,
-   "qualifies_30": false,
-   "basis": "hot14"
+   "result_pos": null,
+   "result_txt": "",
+   "result_status": ""
   },
   {
    "time": "16:00",
@@ -757,15 +603,9 @@
     "strike": 0.5,
     "strike_pct": 50.0
    },
-   "d30": {
-    "wins": 7,
-    "runs": 21,
-    "strike": 0.333,
-    "strike_pct": 33.3
-   },
-   "qualifies_14": true,
-   "qualifies_30": true,
-   "basis": "hot14"
+   "result_pos": null,
+   "result_txt": "",
+   "result_status": ""
   },
   {
    "time": "17:00",
@@ -782,153 +622,9 @@
     "strike": 0.6,
     "strike_pct": 60.0
    },
-   "d30": {
-    "wins": 3,
-    "runs": 9,
-    "strike": 0.333,
-    "strike_pct": 33.3
-   },
-   "qualifies_14": true,
-   "qualifies_30": true,
-   "basis": "hot14"
-  }
- ],
- "all_hot14": [
-  {
-   "rank": 1,
-   "name": "N Stokes",
-   "wins": 2,
-   "runs": 2,
-   "strike": 1.0,
-   "strike_pct": 100.0
-  },
-  {
-   "rank": 2,
-   "name": "D Donovan",
-   "wins": 3,
-   "runs": 5,
-   "strike": 0.6,
-   "strike_pct": 60.0
-  },
-  {
-   "rank": 3,
-   "name": "K R Burke",
-   "wins": 6,
-   "runs": 12,
-   "strike": 0.5,
-   "strike_pct": 50.0
-  },
-  {
-   "rank": 4,
-   "name": "Charlie Longsdon",
-   "wins": 5,
-   "runs": 10,
-   "strike": 0.5,
-   "strike_pct": 50.0
-  },
-  {
-   "rank": 5,
-   "name": "Jamie Snowden",
-   "wins": 6,
-   "runs": 16,
-   "strike": 0.38,
-   "strike_pct": 38.0
-  },
-  {
-   "rank": 6,
-   "name": "John & Thady Gosden",
-   "wins": 5,
-   "runs": 14,
-   "strike": 0.36,
-   "strike_pct": 36.0
-  },
-  {
-   "rank": 7,
-   "name": "Jamie Insole",
-   "wins": 2,
-   "runs": 6,
-   "strike": 0.33,
-   "strike_pct": 33.0
-  },
-  {
-   "rank": 8,
-   "name": "Richard Hobson",
-   "wins": 2,
-   "runs": 6,
-   "strike": 0.33,
-   "strike_pct": 33.0
-  },
-  {
-   "rank": 9,
-   "name": "T Ellis",
-   "wins": 4,
-   "runs": 12,
-   "strike": 0.33,
-   "strike_pct": 33.0
-  },
-  {
-   "rank": 10,
-   "name": "George Boughey",
-   "wins": 6,
-   "runs": 20,
-   "strike": 0.3,
-   "strike_pct": 30.0
-  },
-  {
-   "rank": 11,
-   "name": "Tim Easterby",
-   "wins": 2,
-   "runs": 7,
-   "strike": 0.29,
-   "strike_pct": 29.0
-  },
-  {
-   "rank": 12,
-   "name": "Patrick Morris",
-   "wins": 3,
-   "runs": 11,
-   "strike": 0.27,
-   "strike_pct": 27.0
-  },
-  {
-   "rank": 13,
-   "name": "Philip Hobbs & Johnson White",
-   "wins": 4,
-   "runs": 15,
-   "strike": 0.27,
-   "strike_pct": 27.0
-  },
-  {
-   "rank": 14,
-   "name": "Billy Aprahamian",
-   "wins": 2,
-   "runs": 8,
-   "strike": 0.25,
-   "strike_pct": 25.0
-  },
-  {
-   "rank": 15,
-   "name": "Robert Cowell",
-   "wins": 2,
-   "runs": 8,
-   "strike": 0.25,
-   "strike_pct": 25.0
-  },
-  {
-   "rank": 16,
-   "name": "John Mackie",
-   "wins": 3,
-   "runs": 12,
-   "strike": 0.25,
-   "strike_pct": 25.0
-  },
-  {
-   "rank": 17,
-   "name": "Nicky Richards",
-   "wins": 2,
-   "runs": 8,
-   "strike": 0.25,
-   "strike_pct": 25.0
+   "result_pos": null,
+   "result_txt": "",
+   "result_status": ""
   }
  ]
 }
