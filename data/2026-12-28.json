@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generated": "2026-12-28T16:20:02+00:00",
+ "generated": "2026-12-28T17:20:03+00:00",
  "snapshot_fetched_at": "2026-12-28T11:00:03",
  "source": "horseracing.net/stats + /trainers",
  "rules": {
@@ -14,8 +14,8 @@
   "trainers": 9,
   "picks": 17,
   "staked": 1.7,
-  "pending": 1,
-  "wins": 3,
+  "pending": 0,
+  "wins": 4,
   "places": 3,
   "losses": 10
  },
@@ -76,12 +76,12 @@
      "horse": "Senor Cortez",
      "jockey": "David Probert",
      "odds": "13/5",
-     "result_pos": null,
-     "result_txt": "",
+     "result_pos": 1,
+     "result_txt": "1st",
      "result_status": "",
      "stake": 0.1,
-     "pnl": null,
-     "result_class": ""
+     "pnl": 0.26,
+     "result_class": "WIN"
     }
    ]
   },
@@ -727,23 +727,23 @@
     "strike": 0.6,
     "strike_pct": 60.0
    },
-   "result_pos": null,
-   "result_txt": "",
+   "result_pos": 1,
+   "result_txt": "1st",
    "result_status": "",
    "stake": 0.1,
-   "pnl": null,
-   "result_class": ""
+   "pnl": 0.26,
+   "result_class": "WIN"
   }
  ],
  "bank": {
   "open": 10.0,
-  "now": 9.62,
-  "pl": -0.38,
+  "now": 9.88,
+  "pl": -0.12,
   "stake": 0.1,
   "staked": 1.7,
-  "pending": 1,
-  "settled": 16,
-  "wins": 3,
+  "pending": 0,
+  "settled": 17,
+  "wins": 4,
   "places": 3,
   "losses": 10,
   "start": "2026-12-28",
