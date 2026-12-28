@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generated": "2026-12-28T15:20:04+00:00",
+ "generated": "2026-12-28T15:40:02+00:00",
  "snapshot_fetched_at": "2026-12-28T11:00:03",
  "source": "horseracing.net/stats + /trainers",
  "rules": {
@@ -14,10 +14,10 @@
   "trainers": 9,
   "picks": 17,
   "staked": 1.7,
-  "pending": 5,
+  "pending": 4,
   "wins": 2,
   "places": 1,
-  "losses": 9
+  "losses": 10
  },
  "trainers": [
   {
@@ -167,12 +167,12 @@
      "horse": "Hay Max",
      "jockey": "Daire McConville",
      "odds": "9/2",
-     "result_pos": null,
-     "result_txt": "",
+     "result_pos": 4,
+     "result_txt": "4th",
      "result_status": "",
      "stake": 0.1,
-     "pnl": null,
-     "result_class": ""
+     "pnl": -0.1,
+     "result_class": "LOSE"
     }
    ]
   },
@@ -639,12 +639,12 @@
     "strike": 0.5,
     "strike_pct": 50.0
    },
-   "result_pos": null,
-   "result_txt": "",
+   "result_pos": 4,
+   "result_txt": "4th",
    "result_status": "",
    "stake": 0.1,
-   "pnl": null,
-   "result_class": ""
+   "pnl": -0.1,
+   "result_class": "LOSE"
   },
   {
    "time": "15:35",
@@ -737,15 +737,15 @@
  ],
  "bank": {
   "open": 10.0,
-  "now": 9.07,
-  "pl": -0.93,
+  "now": 8.97,
+  "pl": -1.03,
   "stake": 0.1,
   "staked": 1.7,
-  "pending": 5,
-  "settled": 12,
+  "pending": 4,
+  "settled": 13,
   "wins": 2,
   "places": 1,
-  "losses": 9,
+  "losses": 10,
   "start": "2026-12-28",
   "start_amt": 10.0
  }
