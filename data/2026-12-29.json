@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "generated": "2026-12-29T14:00:05+00:00",
+ "generated": "2026-12-29T14:20:04+00:00",
  "snapshot_fetched_at": "2026-12-29T05:00:02",
  "source": "horseracing.net/stats + /trainers",
  "rules": {
@@ -16,10 +16,10 @@
   "picks": 12,
   "staked": 1.2,
   "returned": 0.23,
-  "pending": 9,
+  "pending": 8,
   "wins": 1,
   "places": 0,
-  "losses": 2
+  "losses": 3
  },
  "trainers": [
   {
@@ -192,16 +192,16 @@
      "jockey": "Danny McMenamin",
      "odds": "9/2",
      "result_pos": null,
-     "result_txt": "",
-     "result_status": "",
-     "sp": "",
-     "pp_places": null,
-     "runners": null,
+     "result_txt": "U",
+     "result_status": "U",
+     "sp": "5/2",
+     "pp_places": 2,
+     "runners": 5,
      "stake": 0.1,
-     "pp_mult": null,
-     "return": null,
-     "pnl": null,
-     "result_class": ""
+     "pp_mult": 0.0,
+     "return": 0.0,
+     "pnl": -0.1,
+     "result_class": "LOSE"
     },
     {
      "time": "14:35",
@@ -402,16 +402,16 @@
     "strike_pct": 33.0
    },
    "result_pos": null,
-   "result_txt": "",
-   "result_status": "",
-   "sp": "",
-   "pp_places": null,
-   "runners": null,
+   "result_txt": "U",
+   "result_status": "U",
+   "sp": "5/2",
+   "pp_places": 2,
+   "runners": 5,
    "stake": 0.1,
-   "pp_mult": null,
-   "return": null,
-   "pnl": null,
-   "result_class": ""
+   "pp_mult": 0.0,
+   "return": 0.0,
+   "pnl": -0.1,
+   "result_class": "LOSE"
   },
   {
    "time": "14:22",
@@ -632,16 +632,16 @@
  ],
  "bank": {
   "open": 9.97,
-  "now": 9.9,
-  "pl": -0.07,
+  "now": 9.8,
+  "pl": -0.17,
   "stake": 0.1,
   "staked": 1.2,
   "returned": 0.23,
-  "pending": 9,
-  "settled": 3,
+  "pending": 8,
+  "settled": 4,
   "wins": 1,
   "places": 0,
-  "losses": 2,
+  "losses": 3,
   "start": "2026-12-28",
   "start_amt": 10.0,
   "rule": "1% of opening bank per horse \u00b7 Bet365 Position Payout (single stake) \u00b7 2nd ~40% \u00b7 3rd ~20% \u00b7 4th 15%"
