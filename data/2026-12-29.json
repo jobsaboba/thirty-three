@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "generated": "2026-12-29T14:20:04+00:00",
+ "generated": "2026-12-29T14:40:04+00:00",
  "snapshot_fetched_at": "2026-12-29T05:00:02",
  "source": "horseracing.net/stats + /trainers",
  "rules": {
@@ -16,10 +16,10 @@
   "picks": 12,
   "staked": 1.2,
   "returned": 0.23,
-  "pending": 8,
+  "pending": 7,
   "wins": 1,
   "places": 0,
-  "losses": 3
+  "losses": 4
  },
  "trainers": [
   {
@@ -88,17 +88,17 @@
      "horse": "Laurens Bay",
      "jockey": "Gavin Sheehan",
      "odds": "7/1",
-     "result_pos": null,
-     "result_txt": "",
+     "result_pos": 5,
+     "result_txt": "5th",
      "result_status": "",
-     "sp": "",
-     "pp_places": null,
-     "runners": null,
+     "sp": "5/2",
+     "pp_places": 2,
+     "runners": 5,
      "stake": 0.1,
-     "pp_mult": null,
-     "return": null,
-     "pnl": null,
-     "result_class": ""
+     "pp_mult": 0.0,
+     "return": 0.0,
+     "pnl": -0.1,
+     "result_class": "LOSE"
     },
     {
      "time": "14:57",
@@ -428,17 +428,17 @@
     "strike": 0.42,
     "strike_pct": 42.0
    },
-   "result_pos": null,
-   "result_txt": "",
+   "result_pos": 5,
+   "result_txt": "5th",
    "result_status": "",
-   "sp": "",
-   "pp_places": null,
-   "runners": null,
+   "sp": "5/2",
+   "pp_places": 2,
+   "runners": 5,
    "stake": 0.1,
-   "pp_mult": null,
-   "return": null,
-   "pnl": null,
-   "result_class": ""
+   "pp_mult": 0.0,
+   "return": 0.0,
+   "pnl": -0.1,
+   "result_class": "LOSE"
   },
   {
    "time": "14:35",
@@ -632,16 +632,16 @@
  ],
  "bank": {
   "open": 9.97,
-  "now": 9.8,
-  "pl": -0.17,
+  "now": 9.7,
+  "pl": -0.27,
   "stake": 0.1,
   "staked": 1.2,
   "returned": 0.23,
-  "pending": 8,
-  "settled": 4,
+  "pending": 7,
+  "settled": 5,
   "wins": 1,
   "places": 0,
-  "losses": 3,
+  "losses": 4,
   "start": "2026-12-28",
   "start_amt": 10.0,
   "rule": "1% of opening bank per horse \u00b7 Bet365 Position Payout (single stake) \u00b7 2nd ~40% \u00b7 3rd ~20% \u00b7 4th 15%"
