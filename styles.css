@@ -129,7 +129,11 @@ button,input{font:inherit}
 .pick-main{flex:1;min-width:0}
 .pick-horse{font-size:15.5px;font-weight:800;line-height:1.25}
 .pick-end{display:flex;flex-direction:column;align-items:center;gap:4px}
-.pick-end .odds,.pick-end .resbox{white-space:nowrap}
+.pick-end .odds,.pick-end .resbox,.pick-end .sp,.pick-end .pnl{white-space:nowrap}
+.sp{font-size:10px;font-weight:800;color:var(--muted)}
+.pnl{font-size:10.5px;font-weight:900;border-radius:7px;padding:1px 6px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--muted)}
+.pnl.up{color:var(--green,#4ade80);border-color:rgba(74,222,128,.36);background:rgba(74,222,128,.12)}
+.pnl.dn{color:#fecaca;border-color:rgba(248,113,113,.4);background:rgba(127,29,29,.35)}
 .odds{font-size:12px;font-weight:800;color:#fde68a;background:var(--gold-bg);border:1px solid var(--gold-line);border-radius:7px;padding:1px 6px}
 .pick-jockey{font-size:12px;color:var(--muted);margin-top:2px}
 .pick-trainer{font-size:12.5px;font-weight:700;color:var(--ink);margin-top:6px;display:flex;align-items:center;gap:5px;flex-wrap:wrap}

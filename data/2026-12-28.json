@@ -1,19 +1,21 @@
 {
  "date": "2026-12-28",
- "generated": "2026-12-28T17:20:03+00:00",
+ "generated": "2026-12-29T11:08:05+00:00",
  "snapshot_fetched_at": "2026-12-28T11:00:03",
  "source": "horseracing.net/stats + /trainers",
  "rules": {
   "hot_min_wins": 2,
   "hot_min_strike": 0.33,
   "days": 14,
-  "stake_pct": 0.01
+  "stake_pct": 0.01,
+  "payout": "Bet365 Position Payout (single stake)"
  },
  "counts": {
   "hot14_33": 9,
   "trainers": 9,
   "picks": 17,
   "staked": 1.7,
+  "returned": 1.67,
   "pending": 0,
   "wins": 4,
   "places": 3,
@@ -40,7 +42,12 @@
      "result_pos": 6,
      "result_txt": "6th",
      "result_status": "",
+     "sp": "10/3",
+     "pp_places": 3,
+     "runners": 15,
      "stake": 0.1,
+     "pp_mult": 0.0,
+     "return": 0.0,
      "pnl": -0.1,
      "result_class": "LOSE"
     }
@@ -66,7 +73,12 @@
      "result_pos": 13,
      "result_txt": "13th",
      "result_status": "",
+     "sp": "40/1",
+     "pp_places": 3,
+     "runners": 13,
      "stake": 0.1,
+     "pp_mult": 0.0,
+     "return": 0.0,
      "pnl": -0.1,
      "result_class": "LOSE"
     },
@@ -79,8 +91,13 @@
      "result_pos": 1,
      "result_txt": "1st",
      "result_status": "",
+     "sp": "5/2",
+     "pp_places": 2,
+     "runners": 5,
      "stake": 0.1,
-     "pnl": 0.26,
+     "pp_mult": 2.8,
+     "return": 0.28,
+     "pnl": 0.18,
      "result_class": "WIN"
     }
    ]
@@ -105,8 +122,13 @@
      "result_pos": 3,
      "result_txt": "3rd",
      "result_status": "",
+     "sp": "10/1",
+     "pp_places": 3,
+     "runners": 12,
      "stake": 0.1,
-     "pnl": -0.1,
+     "pp_mult": 1.64,
+     "return": 0.16,
+     "pnl": 0.06,
      "result_class": "PLACE"
     }
    ]
@@ -131,7 +153,12 @@
      "result_pos": 4,
      "result_txt": "4th",
      "result_status": "",
+     "sp": "5/1",
+     "pp_places": 3,
+     "runners": 13,
      "stake": 0.1,
+     "pp_mult": 0.0,
+     "return": 0.0,
      "pnl": -0.1,
      "result_class": "LOSE"
     },
@@ -144,7 +171,12 @@
      "result_pos": null,
      "result_txt": "UR",
      "result_status": "UR",
+     "sp": "11/8",
+     "pp_places": 2,
+     "runners": 6,
      "stake": 0.1,
+     "pp_mult": 0.0,
+     "return": 0.0,
      "pnl": -0.1,
      "result_class": "LOSE"
     },
@@ -157,7 +189,12 @@
      "result_pos": 4,
      "result_txt": "4th",
      "result_status": "",
+     "sp": "15/8",
+     "pp_places": 2,
+     "runners": 5,
      "stake": 0.1,
+     "pp_mult": 0.0,
+     "return": 0.0,
      "pnl": -0.1,
      "result_class": "LOSE"
     },
@@ -170,7 +207,12 @@
      "result_pos": 4,
      "result_txt": "4th",
      "result_status": "",
+     "sp": "13/2",
+     "pp_places": 3,
+     "runners": 10,
      "stake": 0.1,
+     "pp_mult": 0.0,
+     "return": 0.0,
      "pnl": -0.1,
      "result_class": "LOSE"
     }
@@ -196,8 +238,13 @@
      "result_pos": 1,
      "result_txt": "1st",
      "result_status": "",
+     "sp": "2/5",
+     "pp_places": 2,
+     "runners": 7,
      "stake": 0.1,
-     "pnl": 0.04,
+     "pp_mult": 1.12,
+     "return": 0.11,
+     "pnl": 0.01,
      "result_class": "WIN"
     },
     {
@@ -209,7 +256,12 @@
      "result_pos": 6,
      "result_txt": "6th",
      "result_status": "",
+     "sp": "9/1",
+     "pp_places": 4,
+     "runners": 18,
      "stake": 0.1,
+     "pp_mult": 0.0,
+     "return": 0.0,
      "pnl": -0.1,
      "result_class": "LOSE"
     },
@@ -222,7 +274,12 @@
      "result_pos": 5,
      "result_txt": "5th",
      "result_status": "",
+     "sp": "17/2",
+     "pp_places": 3,
+     "runners": 13,
      "stake": 0.1,
+     "pp_mult": 0.0,
+     "return": 0.0,
      "pnl": -0.1,
      "result_class": "LOSE"
     },
@@ -235,8 +292,13 @@
      "result_pos": 1,
      "result_txt": "1st",
      "result_status": "",
+     "sp": "2/13",
+     "pp_places": 2,
+     "runners": 6,
      "stake": 0.1,
-     "pnl": 0.02,
+     "pp_mult": 1.0,
+     "return": 0.1,
+     "pnl": 0.0,
      "result_class": "WIN"
     }
    ]
@@ -261,7 +323,12 @@
      "result_pos": 8,
      "result_txt": "8th",
      "result_status": "",
+     "sp": "11/1",
+     "pp_places": 3,
+     "runners": 9,
      "stake": 0.1,
+     "pp_mult": 0.0,
+     "return": 0.0,
      "pnl": -0.1,
      "result_class": "LOSE"
     }
@@ -287,7 +354,12 @@
      "result_pos": null,
      "result_txt": "U",
      "result_status": "U",
+     "sp": "150/1",
+     "pp_places": 3,
+     "runners": 12,
      "stake": 0.1,
+     "pp_mult": 0.0,
+     "return": 0.0,
      "pnl": -0.1,
      "result_class": "LOSE"
     },
@@ -300,8 +372,13 @@
      "result_pos": 2,
      "result_txt": "2nd",
      "result_status": "",
+     "sp": "5/2",
+     "pp_places": 2,
+     "runners": 5,
      "stake": 0.1,
-     "pnl": -0.1,
+     "pp_mult": 1.3,
+     "return": 0.13,
+     "pnl": 0.03,
      "result_class": "PLACE"
     }
    ]
@@ -326,8 +403,13 @@
      "result_pos": 2,
      "result_txt": "2nd",
      "result_status": "",
+     "sp": "11/4",
+     "pp_places": 3,
+     "runners": 12,
      "stake": 0.1,
-     "pnl": -0.1,
+     "pp_mult": 1.2769,
+     "return": 0.13,
+     "pnl": 0.03,
      "result_class": "PLACE"
     }
    ]
@@ -352,8 +434,13 @@
      "result_pos": 1,
      "result_txt": "1st",
      "result_status": "",
+     "sp": "17/2",
+     "pp_places": 2,
+     "runners": 6,
      "stake": 0.1,
-     "pnl": 0.85,
+     "pp_mult": 7.6,
+     "return": 0.76,
+     "pnl": 0.66,
      "result_class": "WIN"
     }
    ]
@@ -378,7 +465,12 @@
    "result_pos": null,
    "result_txt": "U",
    "result_status": "U",
+   "sp": "150/1",
+   "pp_places": 3,
+   "runners": 12,
    "stake": 0.1,
+   "pp_mult": 0.0,
+   "return": 0.0,
    "pnl": -0.1,
    "result_class": "LOSE"
   },
@@ -400,8 +492,13 @@
    "result_pos": 1,
    "result_txt": "1st",
    "result_status": "",
+   "sp": "2/5",
+   "pp_places": 2,
+   "runners": 7,
    "stake": 0.1,
-   "pnl": 0.04,
+   "pp_mult": 1.12,
+   "return": 0.11,
+   "pnl": 0.01,
    "result_class": "WIN"
   },
   {
@@ -422,7 +519,12 @@
    "result_pos": 4,
    "result_txt": "4th",
    "result_status": "",
+   "sp": "5/1",
+   "pp_places": 3,
+   "runners": 13,
    "stake": 0.1,
+   "pp_mult": 0.0,
+   "return": 0.0,
    "pnl": -0.1,
    "result_class": "LOSE"
   },
@@ -444,7 +546,12 @@
    "result_pos": 6,
    "result_txt": "6th",
    "result_status": "",
+   "sp": "9/1",
+   "pp_places": 4,
+   "runners": 18,
    "stake": 0.1,
+   "pp_mult": 0.0,
+   "return": 0.0,
    "pnl": -0.1,
    "result_class": "LOSE"
   },
@@ -466,7 +573,12 @@
    "result_pos": null,
    "result_txt": "UR",
    "result_status": "UR",
+   "sp": "11/8",
+   "pp_places": 2,
+   "runners": 6,
    "stake": 0.1,
+   "pp_mult": 0.0,
+   "return": 0.0,
    "pnl": -0.1,
    "result_class": "LOSE"
   },
@@ -488,7 +600,12 @@
    "result_pos": 5,
    "result_txt": "5th",
    "result_status": "",
+   "sp": "17/2",
+   "pp_places": 3,
+   "runners": 13,
    "stake": 0.1,
+   "pp_mult": 0.0,
+   "return": 0.0,
    "pnl": -0.1,
    "result_class": "LOSE"
   },
@@ -510,8 +627,13 @@
    "result_pos": 1,
    "result_txt": "1st",
    "result_status": "",
+   "sp": "2/13",
+   "pp_places": 2,
+   "runners": 6,
    "stake": 0.1,
-   "pnl": 0.02,
+   "pp_mult": 1.0,
+   "return": 0.1,
+   "pnl": 0.0,
    "result_class": "WIN"
   },
   {
@@ -532,7 +654,12 @@
    "result_pos": 13,
    "result_txt": "13th",
    "result_status": "",
+   "sp": "40/1",
+   "pp_places": 3,
+   "runners": 13,
    "stake": 0.1,
+   "pp_mult": 0.0,
+   "return": 0.0,
    "pnl": -0.1,
    "result_class": "LOSE"
   },
@@ -554,7 +681,12 @@
    "result_pos": 4,
    "result_txt": "4th",
    "result_status": "",
+   "sp": "15/8",
+   "pp_places": 2,
+   "runners": 5,
    "stake": 0.1,
+   "pp_mult": 0.0,
+   "return": 0.0,
    "pnl": -0.1,
    "result_class": "LOSE"
   },
@@ -576,8 +708,13 @@
    "result_pos": 2,
    "result_txt": "2nd",
    "result_status": "",
+   "sp": "5/2",
+   "pp_places": 2,
+   "runners": 5,
    "stake": 0.1,
-   "pnl": -0.1,
+   "pp_mult": 1.3,
+   "return": 0.13,
+   "pnl": 0.03,
    "result_class": "PLACE"
   },
   {
@@ -598,7 +735,12 @@
    "result_pos": 6,
    "result_txt": "6th",
    "result_status": "",
+   "sp": "10/3",
+   "pp_places": 3,
+   "runners": 15,
    "stake": 0.1,
+   "pp_mult": 0.0,
+   "return": 0.0,
    "pnl": -0.1,
    "result_class": "LOSE"
   },
@@ -620,7 +762,12 @@
    "result_pos": 8,
    "result_txt": "8th",
    "result_status": "",
+   "sp": "11/1",
+   "pp_places": 3,
+   "runners": 9,
    "stake": 0.1,
+   "pp_mult": 0.0,
+   "return": 0.0,
    "pnl": -0.1,
    "result_class": "LOSE"
   },
@@ -642,7 +789,12 @@
    "result_pos": 4,
    "result_txt": "4th",
    "result_status": "",
+   "sp": "13/2",
+   "pp_places": 3,
+   "runners": 10,
    "stake": 0.1,
+   "pp_mult": 0.0,
+   "return": 0.0,
    "pnl": -0.1,
    "result_class": "LOSE"
   },
@@ -664,8 +816,13 @@
    "result_pos": 1,
    "result_txt": "1st",
    "result_status": "",
+   "sp": "17/2",
+   "pp_places": 2,
+   "runners": 6,
    "stake": 0.1,
-   "pnl": 0.85,
+   "pp_mult": 7.6,
+   "return": 0.76,
+   "pnl": 0.66,
    "result_class": "WIN"
   },
   {
@@ -686,8 +843,13 @@
    "result_pos": 2,
    "result_txt": "2nd",
    "result_status": "",
+   "sp": "11/4",
+   "pp_places": 3,
+   "runners": 12,
    "stake": 0.1,
-   "pnl": -0.1,
+   "pp_mult": 1.2769,
+   "return": 0.13,
+   "pnl": 0.03,
    "result_class": "PLACE"
   },
   {
@@ -708,8 +870,13 @@
    "result_pos": 3,
    "result_txt": "3rd",
    "result_status": "",
+   "sp": "10/1",
+   "pp_places": 3,
+   "runners": 12,
    "stake": 0.1,
-   "pnl": -0.1,
+   "pp_mult": 1.64,
+   "return": 0.16,
+   "pnl": 0.06,
    "result_class": "PLACE"
   },
   {
@@ -730,23 +897,30 @@
    "result_pos": 1,
    "result_txt": "1st",
    "result_status": "",
+   "sp": "5/2",
+   "pp_places": 2,
+   "runners": 5,
    "stake": 0.1,
-   "pnl": 0.26,
+   "pp_mult": 2.8,
+   "return": 0.28,
+   "pnl": 0.18,
    "result_class": "WIN"
   }
  ],
  "bank": {
   "open": 10.0,
-  "now": 9.88,
-  "pl": -0.12,
+  "now": 9.97,
+  "pl": -0.03,
   "stake": 0.1,
   "staked": 1.7,
+  "returned": 1.67,
   "pending": 0,
   "settled": 17,
   "wins": 4,
   "places": 3,
   "losses": 10,
   "start": "2026-12-28",
-  "start_amt": 10.0
+  "start_amt": 10.0,
+  "rule": "1% of opening bank per horse \u00b7 Bet365 Position Payout (single stake) \u00b7 2nd ~40% \u00b7 3rd ~20% \u00b7 4th 15%"
  }
 }

@@ -10,11 +10,14 @@ according to the daily **horseracing.net** snapshots.
 - **Hot 33%** — trainers on horseracing.net's Hot Trainers table: **33%+ strike
   rate and at least 2 wins in the last 14 days**, plus their runners today.
 - **Rolling bank** — starts at **£10 on 28 Dec 2026**. Every priced runner is
-  staked **1% of that day's opening bank**, win-only; wins pay full fractional
-  odds, places and losers forfeit the stake. The bank rolls into the next day.
-  The bank panel shows the day's open → current bank, P/L, per-horse stake,
-  total staked, pending bets and the W/P/L tally. Horses without a parsable
-  price are listed but unstaked; non-runners are void.
+  staked **1% of that day's opening bank** as a single **Bet365 Position
+  Payout** bet (same model as Hard Luck / Sandstorm): 1st pays 80% of the win
+  total W (min 1.0), 2nd/3rd/4th pay the published PP place tables (~40% /
+  20% / 15% of PP1); paid places use the race's place terms. Settled at SP.
+  The bank rolls into the next day. The bank panel shows the day's open →
+  current bank, P/L, per-horse stake, total staked, returned, pending bets and
+  the W/P/L tally. Horses without a parsable price are listed but unstaked;
+  non-runners are void.
 
 ## Dates
 Daily snapshots are collected from **28 Dec 2026** onwards. The date strip and

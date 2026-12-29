@@ -80,7 +80,7 @@
   }
   function stakeBadge(item) {
     if (item && item.stake != null) {
-      return `<span class="stake" title="Stake = 1% of the day's opening bank">${fsMoney(Number(item.stake))}</span>`;
+      return `<span class="stake" title="Stake = 1% of the day's opening bank · single Bet365 Position Payout stake">${fsMoney(Number(item.stake))}</span>`;
     }
     if (item && item.odds) {
       return `<span class="stake none" title="No parsable price — not staked">no price</span>`;
@@ -152,7 +152,7 @@
 <section class="bankcard" aria-label="Rolling bank">
   <div class="bank-head">
     <div>
-      <div class="bank-label">Bank · 1% of opening bank per horse · win-only</div>
+      <div class="bank-label">Bank · 1% of opening bank per horse · Bet365 Position Payout</div>
       <div class="bank-amount">
         <span>${fsMoney(b.open)}</span><i>→</i><b>${fsMoney(b.now)}</b>
       </div>
@@ -161,7 +161,9 @@
   </div>
   <div class="bank-chips">
     ${chip(`1% = <b>${fsMoney(b.stake ?? b.open / 100)}</b> a horse`)}
+    ${chip(`single stake · 2nd ~40% · 3rd ~20%`)}
     ${chip(`staked ${fsMoney(b.staked || 0)}`)}
+    ${b.returned != null ? chip(`returned ${fsMoney(b.returned || 0)}`) : ""}
     ${chip(`<b>${b.wins || 0}W</b> · ${b.places || 0}P · ${b.losses || 0}L`)}
     ${b.pending ? chip(`${b.pending} pending`) : ""}
     ${chip(`since ${esc(b.start || "")} · started ${fsMoney(b.start_amt || 0)}`)}
@@ -175,13 +177,17 @@
       return `<div class="empty"><h2>No qualifying runners</h2><p>No runner today from a trainer with a 33%+ strike rate.</p></div>`;
     }
     const items = picks.map((p) => {
-      const odds = p.odds ? `<span class="odds">${esc(p.odds)}</span>` : "";
+      const odds = p.odds ? `<span class="odds" title="Snapshot odds">${esc(p.odds)}</span>` : "";
+      const sp = p.sp && p.sp !== p.odds ? `<span class="sp" title="Starting price">SP ${esc(p.sp)}</span>` : "";
+      const pnl = p.pnl != null
+        ? `<span class="pnl ${p.pnl > 0 ? "up" : p.pnl < 0 ? "dn" : ""}" title="Position Payout${p.pp_mult != null ? " · " + Number(p.pp_mult).toFixed(2) + "× stake" : ""}">${p.pnl > 0 ? "+" : ""}${fsMoney(p.pnl)}</span>`
+        : "";
       const jockey = p.jockey ? `<div class="pick-jockey">${esc(p.jockey)}</div>` : "";
       return `
 <li class="pick hot14">
   <div class="pick-side">
     <div class="pick-time"><b>${esc(p.time || "—")}</b><span>${esc(p.course || "")}</span></div>
-    <div class="pick-end">${odds}${resultBadge(p)}</div>
+    <div class="pick-end">${odds}${sp}${resultBadge(p)}${pnl}</div>
   </div>
   <div class="pick-main">
     <div class="pick-horse">${esc(p.horse)}</div>
