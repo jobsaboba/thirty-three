@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "generated": "2026-12-30T13:40:04+00:00",
+ "generated": "2026-12-30T14:20:02+00:00",
  "snapshot_fetched_at": "2026-12-30T05:00:01",
  "source": "horseracing.net/stats + /trainers",
  "rules": {
@@ -16,10 +16,10 @@
   "picks": 17,
   "staked": 1.76,
   "returned": 0.85,
-  "pending": 11,
+  "pending": 10,
   "wins": 1,
   "places": 1,
-  "losses": 3
+  "losses": 4
  },
  "trainers": [
   {
@@ -89,16 +89,16 @@
      "jockey": "Sean Bowen",
      "odds": "150/1",
      "result_pos": null,
-     "result_txt": "",
-     "result_status": "",
-     "sp": "",
-     "pp_places": null,
-     "runners": null,
+     "result_txt": "U",
+     "result_status": "U",
+     "sp": "80/1",
+     "pp_places": 2,
+     "runners": 6,
      "stake": 0.11,
-     "pp_mult": null,
-     "return": null,
-     "pnl": null,
-     "result_class": ""
+     "pp_mult": 0.0,
+     "return": 0.0,
+     "pnl": -0.11,
+     "result_class": "LOSE"
     },
     {
      "time": "14:18",
@@ -612,16 +612,16 @@
     "strike_pct": 39.0
    },
    "result_pos": null,
-   "result_txt": "",
-   "result_status": "",
-   "sp": "",
-   "pp_places": null,
-   "runners": null,
+   "result_txt": "U",
+   "result_status": "U",
+   "sp": "80/1",
+   "pp_places": 2,
+   "runners": 6,
    "stake": 0.11,
-   "pp_mult": null,
-   "return": null,
-   "pnl": null,
-   "result_class": ""
+   "pp_mult": 0.0,
+   "return": 0.0,
+   "pnl": -0.11,
+   "result_class": "LOSE"
   },
   {
    "time": "14:18",
@@ -896,16 +896,16 @@
  ],
  "bank": {
   "open": 10.7,
-  "now": 11.0,
-  "pl": 0.3,
+  "now": 10.89,
+  "pl": 0.19,
   "stake": 0.11,
   "staked": 1.76,
   "returned": 0.85,
-  "pending": 11,
-  "settled": 5,
+  "pending": 10,
+  "settled": 6,
   "wins": 1,
   "places": 1,
-  "losses": 3,
+  "losses": 4,
   "start": "2026-12-28",
   "start_amt": 10.0,
   "rule": "1% of opening bank per horse \u00b7 Bet365 Position Payout (single stake) \u00b7 2nd ~40% \u00b7 3rd ~20% \u00b7 4th 15%"
