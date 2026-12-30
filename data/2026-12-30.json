@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "generated": "2026-12-30T17:20:04+00:00",
+ "generated": "2026-12-30T17:40:04+00:00",
  "snapshot_fetched_at": "2026-12-30T05:00:01",
  "source": "horseracing.net/stats + /trainers",
  "rules": {
@@ -16,10 +16,10 @@
   "picks": 17,
   "staked": 1.76,
   "returned": 1.54,
-  "pending": 1,
+  "pending": 0,
   "wins": 2,
   "places": 3,
-  "losses": 10
+  "losses": 11
  },
  "trainers": [
   {
@@ -294,17 +294,17 @@
      "horse": "Saeculamation",
      "jockey": "Tyler Heard",
      "odds": "18/1",
-     "result_pos": null,
-     "result_txt": "",
+     "result_pos": 5,
+     "result_txt": "5th",
      "result_status": "",
-     "sp": "",
-     "pp_places": null,
-     "runners": null,
+     "sp": "16/1",
+     "pp_places": 3,
+     "runners": 10,
      "stake": 0.11,
-     "pp_mult": null,
-     "return": null,
-     "pnl": null,
-     "result_class": ""
+     "pp_mult": 0.0,
+     "return": 0.0,
+     "pnl": -0.11,
+     "result_class": "LOSE"
     }
    ]
   },
@@ -881,31 +881,31 @@
     "strike": 0.38,
     "strike_pct": 38.0
    },
-   "result_pos": null,
-   "result_txt": "",
+   "result_pos": 5,
+   "result_txt": "5th",
    "result_status": "",
-   "sp": "",
-   "pp_places": null,
-   "runners": null,
+   "sp": "16/1",
+   "pp_places": 3,
+   "runners": 10,
    "stake": 0.11,
-   "pp_mult": null,
-   "return": null,
-   "pnl": null,
-   "result_class": ""
+   "pp_mult": 0.0,
+   "return": 0.0,
+   "pnl": -0.11,
+   "result_class": "LOSE"
   }
  ],
  "bank": {
   "open": 10.7,
-  "now": 10.59,
-  "pl": -0.11,
+  "now": 10.48,
+  "pl": -0.22,
   "stake": 0.11,
   "staked": 1.76,
   "returned": 1.54,
-  "pending": 1,
-  "settled": 15,
+  "pending": 0,
+  "settled": 16,
   "wins": 2,
   "places": 3,
-  "losses": 10,
+  "losses": 11,
   "start": "2026-12-28",
   "start_amt": 10.0,
   "rule": "1% of opening bank per horse \u00b7 Bet365 Position Payout (single stake) \u00b7 2nd ~40% \u00b7 3rd ~20% \u00b7 4th 15%"
