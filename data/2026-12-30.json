@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "generated": "2026-12-30T13:20:04+00:00",
+ "generated": "2026-12-30T13:40:04+00:00",
  "snapshot_fetched_at": "2026-12-30T05:00:01",
  "source": "horseracing.net/stats + /trainers",
  "rules": {
@@ -16,10 +16,10 @@
   "picks": 17,
   "staked": 1.76,
   "returned": 0.85,
-  "pending": 12,
+  "pending": 11,
   "wins": 1,
   "places": 1,
-  "losses": 2
+  "losses": 3
  },
  "trainers": [
   {
@@ -191,17 +191,17 @@
      "horse": "Nichoir",
      "jockey": "Jonathan Burke",
      "odds": "66/1",
-     "result_pos": null,
-     "result_txt": "",
+     "result_pos": 3,
+     "result_txt": "3rd",
      "result_status": "",
-     "sp": "",
-     "pp_places": null,
-     "runners": null,
+     "sp": "33/1",
+     "pp_places": 2,
+     "runners": 5,
      "stake": 0.11,
-     "pp_mult": null,
-     "return": null,
-     "pnl": null,
-     "result_class": ""
+     "pp_mult": 0.0,
+     "return": 0.0,
+     "pnl": -0.11,
+     "result_class": "LOSE"
     },
     {
      "time": "14:53",
@@ -584,17 +584,17 @@
     "strike": 0.38,
     "strike_pct": 38.0
    },
-   "result_pos": null,
-   "result_txt": "",
+   "result_pos": 3,
+   "result_txt": "3rd",
    "result_status": "",
-   "sp": "",
-   "pp_places": null,
-   "runners": null,
+   "sp": "33/1",
+   "pp_places": 2,
+   "runners": 5,
    "stake": 0.11,
-   "pp_mult": null,
-   "return": null,
-   "pnl": null,
-   "result_class": ""
+   "pp_mult": 0.0,
+   "return": 0.0,
+   "pnl": -0.11,
+   "result_class": "LOSE"
   },
   {
    "time": "14:00",
@@ -896,16 +896,16 @@
  ],
  "bank": {
   "open": 10.7,
-  "now": 11.11,
-  "pl": 0.41,
+  "now": 11.0,
+  "pl": 0.3,
   "stake": 0.11,
   "staked": 1.76,
   "returned": 0.85,
-  "pending": 12,
-  "settled": 4,
+  "pending": 11,
+  "settled": 5,
   "wins": 1,
   "places": 1,
-  "losses": 2,
+  "losses": 3,
   "start": "2026-12-28",
   "start_amt": 10.0,
   "rule": "1% of opening bank per horse \u00b7 Bet365 Position Payout (single stake) \u00b7 2nd ~40% \u00b7 3rd ~20% \u00b7 4th 15%"
