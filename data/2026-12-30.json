@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "generated": "2026-12-30T16:40:05+00:00",
+ "generated": "2026-12-30T17:20:04+00:00",
  "snapshot_fetched_at": "2026-12-30T05:00:01",
  "source": "horseracing.net/stats + /trainers",
  "rules": {
@@ -16,10 +16,10 @@
   "picks": 17,
   "staked": 1.76,
   "returned": 1.54,
-  "pending": 2,
+  "pending": 1,
   "wins": 2,
   "places": 3,
-  "losses": 9
+  "losses": 10
  },
  "trainers": [
   {
@@ -276,17 +276,17 @@
      "horse": "Packetofbiscuits",
      "jockey": "Tyler Heard",
      "odds": "20/1",
-     "result_pos": null,
-     "result_txt": "",
+     "result_pos": 8,
+     "result_txt": "8th",
      "result_status": "",
-     "sp": "",
-     "pp_places": null,
-     "runners": null,
+     "sp": "12/1",
+     "pp_places": 3,
+     "runners": 12,
      "stake": 0.11,
-     "pp_mult": null,
-     "return": null,
-     "pnl": null,
-     "result_class": ""
+     "pp_mult": 0.0,
+     "return": 0.0,
+     "pnl": -0.11,
+     "result_class": "LOSE"
     },
     {
      "time": "17:25",
@@ -854,17 +854,17 @@
     "strike": 0.38,
     "strike_pct": 38.0
    },
-   "result_pos": null,
-   "result_txt": "",
+   "result_pos": 8,
+   "result_txt": "8th",
    "result_status": "",
-   "sp": "",
-   "pp_places": null,
-   "runners": null,
+   "sp": "12/1",
+   "pp_places": 3,
+   "runners": 12,
    "stake": 0.11,
-   "pp_mult": null,
-   "return": null,
-   "pnl": null,
-   "result_class": ""
+   "pp_mult": 0.0,
+   "return": 0.0,
+   "pnl": -0.11,
+   "result_class": "LOSE"
   },
   {
    "time": "17:25",
@@ -896,16 +896,16 @@
  ],
  "bank": {
   "open": 10.7,
-  "now": 10.7,
-  "pl": 0.0,
+  "now": 10.59,
+  "pl": -0.11,
   "stake": 0.11,
   "staked": 1.76,
   "returned": 1.54,
-  "pending": 2,
-  "settled": 14,
+  "pending": 1,
+  "settled": 15,
   "wins": 2,
   "places": 3,
-  "losses": 9,
+  "losses": 10,
   "start": "2026-12-28",
   "start_amt": 10.0,
   "rule": "1% of opening bank per horse \u00b7 Bet365 Position Payout (single stake) \u00b7 2nd ~40% \u00b7 3rd ~20% \u00b7 4th 15%"
