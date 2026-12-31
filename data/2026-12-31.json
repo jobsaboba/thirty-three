@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "generated": "2026-12-31T15:20:04+00:00",
+ "generated": "2026-12-31T15:40:04+00:00",
  "snapshot_fetched_at": "2026-12-31T05:00:02",
  "source": "horseracing.net/stats + /trainers",
  "rules": {
@@ -16,10 +16,10 @@
   "picks": 13,
   "staked": 1.2,
   "returned": 0.15,
-  "pending": 1,
+  "pending": 0,
   "wins": 1,
   "places": 0,
-  "losses": 10
+  "losses": 11
  },
  "trainers": [
   {
@@ -70,17 +70,17 @@
      "horse": "Colonnade",
      "jockey": "Billy Loughnane",
      "odds": "4/1",
-     "result_pos": null,
-     "result_txt": "",
+     "result_pos": 4,
+     "result_txt": "4th",
      "result_status": "",
-     "sp": "",
-     "pp_places": null,
-     "runners": null,
+     "sp": "11/4",
+     "pp_places": 2,
+     "runners": 7,
      "stake": 0.1,
-     "pp_mult": null,
-     "return": null,
-     "pnl": null,
-     "result_class": ""
+     "pp_mult": 0.0,
+     "return": 0.0,
+     "pnl": -0.1,
+     "result_class": "LOSE"
     }
    ]
   },
@@ -701,31 +701,31 @@
     "strike": 0.67,
     "strike_pct": 67.0
    },
-   "result_pos": null,
-   "result_txt": "",
+   "result_pos": 4,
+   "result_txt": "4th",
    "result_status": "",
-   "sp": "",
-   "pp_places": null,
-   "runners": null,
+   "sp": "11/4",
+   "pp_places": 2,
+   "runners": 7,
    "stake": 0.1,
-   "pp_mult": null,
-   "return": null,
-   "pnl": null,
-   "result_class": ""
+   "pp_mult": 0.0,
+   "return": 0.0,
+   "pnl": -0.1,
+   "result_class": "LOSE"
   }
  ],
  "bank": {
   "open": 10.48,
-  "now": 9.53,
-  "pl": -0.95,
+  "now": 9.43,
+  "pl": -1.05,
   "stake": 0.1,
   "staked": 1.2,
   "returned": 0.15,
-  "pending": 1,
-  "settled": 11,
+  "pending": 0,
+  "settled": 12,
   "wins": 1,
   "places": 0,
-  "losses": 10,
+  "losses": 11,
   "start": "2026-12-28",
   "start_amt": 10.0,
   "rule": "1% of opening bank per horse \u00b7 Bet365 Position Payout (single stake) \u00b7 2nd ~40% \u00b7 3rd ~20% \u00b7 4th 15%"
