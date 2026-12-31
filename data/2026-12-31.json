@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "generated": "2026-12-31T13:00:05+00:00",
+ "generated": "2026-12-31T14:20:04+00:00",
  "snapshot_fetched_at": "2026-12-31T05:00:02",
  "source": "horseracing.net/stats + /trainers",
  "rules": {
@@ -15,11 +15,11 @@
   "trainers": 8,
   "picks": 13,
   "staked": 1.3,
-  "returned": 0.0,
-  "pending": 5,
-  "wins": 0,
+  "returned": 0.15,
+  "pending": 3,
+  "wins": 1,
   "places": 0,
-  "losses": 8
+  "losses": 9
  },
  "trainers": [
   {
@@ -168,17 +168,17 @@
      "horse": "Heart Of Glass",
      "jockey": "Billy Loughnane",
      "odds": "13/10",
-     "result_pos": null,
-     "result_txt": "",
+     "result_pos": 1,
+     "result_txt": "1st",
      "result_status": "",
-     "sp": "",
-     "pp_places": null,
-     "runners": null,
+     "sp": "5/6",
+     "pp_places": 3,
+     "runners": 10,
      "stake": 0.1,
-     "pp_mult": null,
-     "return": null,
-     "pnl": null,
-     "result_class": ""
+     "pp_mult": 1.4667,
+     "return": 0.15,
+     "pnl": 0.05,
+     "result_class": "WIN"
     }
    ]
   },
@@ -346,17 +346,17 @@
      "horse": "Bizzo Flavin",
      "jockey": "Marco Ghiani",
      "odds": "5/1",
-     "result_pos": null,
-     "result_txt": "",
+     "result_pos": 5,
+     "result_txt": "5th",
      "result_status": "",
-     "sp": "",
-     "pp_places": null,
-     "runners": null,
+     "sp": "4/1",
+     "pp_places": 3,
+     "runners": 10,
      "stake": 0.1,
-     "pp_mult": null,
-     "return": null,
-     "pnl": null,
-     "result_class": ""
+     "pp_mult": 0.0,
+     "return": 0.0,
+     "pnl": -0.1,
+     "result_class": "LOSE"
     }
    ]
   }
@@ -593,17 +593,17 @@
     "strike": 0.33,
     "strike_pct": 33.0
    },
-   "result_pos": null,
-   "result_txt": "",
+   "result_pos": 5,
+   "result_txt": "5th",
    "result_status": "",
-   "sp": "",
-   "pp_places": null,
-   "runners": null,
+   "sp": "4/1",
+   "pp_places": 3,
+   "runners": 10,
    "stake": 0.1,
-   "pp_mult": null,
-   "return": null,
-   "pnl": null,
-   "result_class": ""
+   "pp_mult": 0.0,
+   "return": 0.0,
+   "pnl": -0.1,
+   "result_class": "LOSE"
   },
   {
    "time": "14:00",
@@ -620,17 +620,17 @@
     "strike": 0.5,
     "strike_pct": 50.0
    },
-   "result_pos": null,
-   "result_txt": "",
+   "result_pos": 1,
+   "result_txt": "1st",
    "result_status": "",
-   "sp": "",
-   "pp_places": null,
-   "runners": null,
+   "sp": "5/6",
+   "pp_places": 3,
+   "runners": 10,
    "stake": 0.1,
-   "pp_mult": null,
-   "return": null,
-   "pnl": null,
-   "result_class": ""
+   "pp_mult": 1.4667,
+   "return": 0.15,
+   "pnl": 0.05,
+   "result_class": "WIN"
   },
   {
    "time": "15:00",
@@ -716,16 +716,16 @@
  ],
  "bank": {
   "open": 10.48,
-  "now": 9.68,
-  "pl": -0.8,
+  "now": 9.63,
+  "pl": -0.85,
   "stake": 0.1,
   "staked": 1.3,
-  "returned": 0.0,
-  "pending": 5,
-  "settled": 8,
-  "wins": 0,
+  "returned": 0.15,
+  "pending": 3,
+  "settled": 10,
+  "wins": 1,
   "places": 0,
-  "losses": 8,
+  "losses": 9,
   "start": "2026-12-28",
   "start_amt": 10.0,
   "rule": "1% of opening bank per horse \u00b7 Bet365 Position Payout (single stake) \u00b7 2nd ~40% \u00b7 3rd ~20% \u00b7 4th 15%"
