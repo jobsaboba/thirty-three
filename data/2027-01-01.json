@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "generated": "2027-01-01T12:00:04+00:00",
+ "generated": "2027-01-01T13:00:05+00:00",
  "snapshot_fetched_at": "2027-01-01T05:00:01",
  "source": "horseracing.net/stats + /trainers",
  "rules": {
@@ -26,10 +26,10 @@
   "excluded_field": 7,
   "staked": 1.1,
   "returned": 0.0,
-  "pending": 9,
+  "pending": 8,
   "wins": 0,
   "places": 0,
-  "losses": 1
+  "losses": 2
  },
  "trainers": [
   {
@@ -137,17 +137,17 @@
      "odds": "4/1",
      "odds_dec": 5.0,
      "field_size": 8,
-     "result_pos": null,
-     "result_txt": "",
+     "result_pos": 6,
+     "result_txt": "6th",
      "result_status": "",
-     "sp": "",
-     "pp_places": null,
-     "runners": null,
+     "sp": "4/1",
+     "pp_places": 2,
+     "runners": 7,
      "stake": 0.11,
-     "pp_mult": null,
-     "return": null,
-     "pnl": null,
-     "result_class": ""
+     "pp_mult": 0.0,
+     "return": 0.0,
+     "pnl": -0.11,
+     "result_class": "LOSE"
     },
     {
      "time": "14:40",
@@ -358,17 +358,17 @@
     "strike": 0.39,
     "strike_pct": 39.0
    },
-   "result_pos": null,
-   "result_txt": "",
+   "result_pos": 6,
+   "result_txt": "6th",
    "result_status": "",
-   "sp": "",
-   "pp_places": null,
-   "runners": null,
+   "sp": "4/1",
+   "pp_places": 2,
+   "runners": 7,
    "stake": 0.11,
-   "pp_mult": null,
-   "return": null,
-   "pnl": null,
-   "result_class": ""
+   "pp_mult": 0.0,
+   "return": 0.0,
+   "pnl": -0.11,
+   "result_class": "LOSE"
   },
   {
    "time": "13:50",
@@ -605,16 +605,16 @@
  ],
  "bank": {
   "open": 10.96,
-  "now": 10.85,
-  "pl": -0.11,
+  "now": 10.74,
+  "pl": -0.22,
   "stake": 0.11,
   "staked": 1.1,
   "returned": 0.0,
-  "pending": 9,
-  "settled": 1,
+  "pending": 8,
+  "settled": 2,
   "wins": 0,
   "places": 0,
-  "losses": 1,
+  "losses": 2,
   "start": "2026-12-28",
   "start_amt": 10.0,
   "rule": "hot trainer + odds 2/1\u201325/1 + field 8\u201311 \u00b7 1% of opening bank per bet \u00b7 Bet365 Position Payout (single stake) \u00b7 2nd ~40% \u00b7 3rd ~20% \u00b7 4th 15%"
