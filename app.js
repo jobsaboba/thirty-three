@@ -152,7 +152,7 @@
 <section class="bankcard" aria-label="Rolling bank">
   <div class="bank-head">
     <div>
-      <div class="bank-label">Bank · 1% of opening bank per horse · Bet365 Position Payout</div>
+      <div class="bank-label">Filtered bank · 1% of opening bank per qualifying bet · Bet365 Position Payout</div>
       <div class="bank-amount">
         <span>${fsMoney(b.open)}</span><i>→</i><b>${fsMoney(b.now)}</b>
       </div>
@@ -160,7 +160,8 @@
     <span class="bank-pl ${cls}">${pl >= 0 ? "+" : ""}${fsMoney(pl)} ${state.date === todayISO() ? "today" : "day"}</span>
   </div>
   <div class="bank-chips">
-    ${chip(`1% = <b>${fsMoney(b.stake ?? b.open / 100)}</b> a horse`)}
+    ${chip(`1% = <b>${fsMoney(b.stake ?? b.open / 100)}</b> a bet`)}
+    ${chip(`odds 2.0–32.9 · field 8–11`)}
     ${chip(`single stake · 2nd ~40% · 3rd ~20%`)}
     ${chip(`staked ${fsMoney(b.staked || 0)}`)}
     ${b.returned != null ? chip(`returned ${fsMoney(b.returned || 0)}`) : ""}
@@ -174,10 +175,11 @@
   function renderPicks(day) {
     const picks = day.picks || [];
     if (!picks.length) {
-      return `<div class="empty"><h2>No qualifying runners</h2><p>No runner today from a trainer with a 33%+ strike rate.</p></div>`;
+      return `<div class="empty"><h2>No qualifying bets today</h2><p>No hot-trainer runner meets the filter: snapshot odds 2.0–32.9 and an 8–11 runner field.</p></div>`;
     }
     const items = picks.map((p) => {
       const odds = p.odds ? `<span class="odds" title="Snapshot odds">${esc(p.odds)}</span>` : "";
+      const field = p.field_size != null ? `<span class="field" title="Runners in this race at snapshot">${esc(p.field_size)} ran</span>` : "";
       const sp = p.sp && p.sp !== p.odds ? `<span class="sp" title="Starting price">SP ${esc(p.sp)}</span>` : "";
       const pnl = p.pnl != null
         ? `<span class="pnl ${p.pnl > 0 ? "up" : p.pnl < 0 ? "dn" : ""}" title="Position Payout${p.pp_mult != null ? " · " + Number(p.pp_mult).toFixed(2) + "× stake" : ""}">${p.pnl > 0 ? "+" : ""}${fsMoney(p.pnl)}</span>`
@@ -187,7 +189,7 @@
 <li class="pick hot14">
   <div class="pick-side">
     <div class="pick-time"><b>${esc(p.time || "—")}</b><span>${esc(p.course || "")}</span></div>
-    <div class="pick-end">${odds}${sp}${resultBadge(p)}${pnl}</div>
+    <div class="pick-end">${odds}${field}${sp}${resultBadge(p)}${pnl}</div>
   </div>
   <div class="pick-main">
     <div class="pick-horse">${esc(p.horse)}</div>
@@ -201,14 +203,14 @@
 
   function trainerRunners(trainer) {
     const runners = trainer.runners || [];
-    if (!runners.length) return `<p class="norunners">No runner today</p>`;
+    if (!runners.length) return `<p class="norunners">No qualifying bet today</p>`;
     const rows = runners.map((r) => `
 <li>
   <span class="rleft">
     <span class="rtime">${esc(r.time || "—")}</span>
     <span class="rcourse">${esc(r.course || "")}</span>
   </span>
-  <span class="rend">${r.odds ? `<span class="rodds">${esc(r.odds)}</span>` : ""}${resultBadge(r)}${r.stake != null ? `<span class="rstake">${fsMoney(Number(r.stake))}</span>` : ""}</span>
+  <span class="rend">${r.odds ? `<span class="rodds">${esc(r.odds)}</span>` : ""}${r.field_size != null ? `<span class="rfield">${esc(r.field_size)} ran</span>` : ""}${resultBadge(r)}${r.stake != null ? `<span class="rstake">${fsMoney(Number(r.stake))}</span>` : ""}</span>
   <span class="rmid">
     <span class="rhorse">${esc(r.horse)}</span>
     <span class="rjockey">${esc(r.jockey || "")}</span>
@@ -220,7 +222,7 @@
   function renderHotTrainers(day) {
     const trainers = (day.trainers || []).filter((t) => t.hot14);
     if (!trainers.length) {
-      return `<div class="empty"><h2>No trainers</h2><p>No trainers at 33%+ over the last 14 days for this snapshot.</p></div>`;
+      return `<div class="empty"><h2>No qualifying trainers</h2><p>No hot trainer has a runner meeting the odds and field filter today.</p></div>`;
     }
     const cards = trainers.map((t) => {
       const h = t.hot14;
@@ -249,7 +251,7 @@
     const picksLabel = state.date === todayISO() ? "Today's picks" : "Picks";
     const tabs = [
       { id: "picks", label: picksLabel, n: c.picks || 0 },
-      { id: "hot", label: "Hot 33%", n: c.hot14_33 || 0 },
+      { id: "hot", label: "Hot 33%", n: c.hot14_33_with_bets ?? (day.trainers || []).length },
     ];
     const seg = tabs.map((t) =>
       `<button type="button" class="${state.tab === t.id ? "on" : ""}" data-tab="${t.id}">${esc(t.label)}<b>${t.n}</b></button>`
@@ -305,12 +307,20 @@
       return;
     }
     const c = day.counts || {};
+    const withBets = c.hot14_33_with_bets ?? (day.trainers || []).length;
+    const excluded = (Number(c.excluded_odds) || 0) + (Number(c.excluded_field) || 0);
+    const totalRunners = c.runners_total != null ? Number(c.runners_total) : null;
     els.app.innerHTML = `
 <section class="summary">
   <div class="day-title">${esc(longDate(day.date))}</div>
   <div class="chips">
-    <span class="chip hot"><b>${esc(c.hot14_33 || 0)}</b> trainers 33%+ · 2+ wins (14d)</span>
-    <span class="chip gold"><b>${esc(c.picks || 0)}</b> runner${c.picks === 1 ? "" : "s"}</span>
+    <span class="chip hot"><b>${esc(c.hot14_33 || 0)}</b> hot trainers 33%+ (14d)</span>
+    <span class="chip gold"><b>${esc(c.picks || 0)}</b> qualifying bet${c.picks === 1 ? "" : "s"}</span>
+    <span class="chip"><b>${esc(withBets)}</b> trainer${withBets === 1 ? "" : "s"} with a bet</span>
+  </div>
+  <div class="rule-strip">
+    <b>Only filtered bets shown:</b> snapshot odds 2.0–32.9 (no odds-on, no 33/1+) · field 8–11 runners · hot trainer 33%+ with 2+ wins in 14 days.
+    ${totalRunners != null && excluded > 0 ? ` <span>${excluded} of ${totalRunners} hot-trainer runner${totalRunners === 1 ? "" : "s"} filtered out today.</span>` : ""}
   </div>
 </section>
 ${renderBank(day)}

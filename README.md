@@ -1,37 +1,58 @@
-# 33% — Hot Trainers
+# 33% — Filtered Hot Trainers
 
-A simple daily PWA showing every runner whose trainer has a **33%+ strike rate**
-according to the daily **horseracing.net** snapshots.
+A daily PWA showing **only the filtered hot-trainer bets** from the
+**horseracing.net** daily snapshots.
+
+## The filter
+A runner is shown and staked only when all three apply:
+
+1. **Hot trainer:** 33%+ strike rate and at least 2 wins in the last 14 days.
+2. **Odds:** snapshot odds from **2.0 to 32.9** (no odds-on / under Evs, and no
+   33/1 or bigger).
+3. **Field size:** **8–11 runners** (active runners from the racecard, after
+   non-runners).
+
+This is the rule that tested positively over 2017–2026 in the 10-year
+reconstruction (`../racing-scripts/T33_BACKTEST.md`): +9.9% PP ROI over 14,018
+bets, positive in all 10 years. Newspaper tips were tested separately and do
+not improve ROI (`T33_TIPS.md`).
 
 ## What it shows
-- **Today's picks** — every runner today from a qualifying trainer, sorted by
-  time, with horse, time, course, jockey, odds and a result box (1st, 2nd, 3rd
-  … or NR / PU / F) once the race has settled.
-- **Hot 33%** — trainers on horseracing.net's Hot Trainers table: **33%+ strike
-  rate and at least 2 wins in the last 14 days**, plus their runners today.
-- **Rolling bank** — starts at **£10 on 28 Dec 2026**. Every priced runner is
-  staked **1% of that day's opening bank** as a single **Bet365 Position
-  Payout** bet (same model as Hard Luck / Sandstorm): 1st pays 80% of the win
-  total W (min 1.0), 2nd/3rd/4th pay the published PP place tables (~40% /
-  20% / 15% of PP1); paid places use the race's place terms. Settled at SP.
-  The bank rolls into the next day. The bank panel shows the day's open →
-  current bank, P/L, per-horse stake, total staked, returned, pending bets and
-  the W/P/L tally. Horses without a parsable price are listed but unstaked;
-  non-runners are void.
+- **Today's picks** — only qualifying bets, sorted by time, with horse, time,
+  course, jockey, snapshot odds, field size and result box once settled.
+- **Hot 33%** — only hot trainers with a qualifying bet, showing only their
+  qualifying runners.
+- **Filtered rolling bank** — starts at **£10 on 28 Dec 2026** and is rebuilt
+  from the filtered picks only. Every qualifying bet is staked **1% of that
+  day's opening bank** as a single **Bet365 Position Payout** bet (same model
+  as Hard Luck / Sandstorm): 1st pays 80% of the win total W (min 1.0),
+  2nd/3rd/4th pay the published PP place tables (~40% / 20% / 15% of PP1);
+  paid places use the race's place terms. Settled at SP; non-runners void;
+  the bank rolls into the next day.
+- The summary shows how many hot-trainer runners were filtered out (odds or
+  field) each day. Store days without a qualifier show "No qualifying bets
+  today".
 
 ## Dates
 Daily snapshots are collected from **28 Dec 2026** onwards. The date strip and
-calendar picker let you go back through every stored day.
+calendar picker let you go back through every stored day. The bank history for
+28–31 Dec 2026 was rebuilt under the filter using stored field sizes from the
+full results archive.
 
 ## Data + publishing
 - Standalone database: `/media/dave/WII/all-info-videos/database/hrnet_stats.sqlite`
-- Daily snapshot: `/home/dave/awimprovers/stats_history.py` (`hrnet-stats.sh`, 05:00 UK daily)
+  (includes `race_fields` for the field-size filter).
+- Daily snapshot: `/home/dave/awimprovers/stats_history.py` (`hrnet-stats.sh`, 05:00 UK daily).
 - This site's JSON: `/home/dave/awimprovers/publish_thirtythree.py`
-  (run after each snapshot; writes `data/<date>.json` + `data/index.json` and
-  commits/pushes this repo to GitHub Pages).
+  (run after each snapshot; writes `data/<date>.json` + `data/index.json`,
+  commits/pushes this repo to GitHub Pages). On the day's first publish it
+  fetches active field sizes for hot-trainer races from
+  `https://www.horseracing.net/racecards` and stores them in `race_fields`.
 - Results: `/home/dave/awimprovers/settle_thirtythree.py` (`thirtythree-results.sh`,
   every 20 min 11:00–23:40 UK) fetches finishing positions from Sporting Life
   full results into `race_results` and republishes the day's JSON.
 - Raw HTML archive: `/media/dave/WII/all-info-videos/database/hrnet_raw/<date>/`
+- 10-year evidence & tipster cross-reference:
+  `/home/dave/racing-scripts/T33_BACKTEST.md` and `T33_TIPS.md`.
 
 Installable PWA — "33%" icon. This is a shortlist aid, not a tip.

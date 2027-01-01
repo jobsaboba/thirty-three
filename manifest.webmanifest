@@ -1,7 +1,7 @@
 {
   "name": "33%",
   "short_name": "33%",
-  "description": "Every runner today from trainers with a 33%+ strike rate — daily horseracing.net snapshots.",
+  "description": "Hot-trainer runners filtered to snapshot odds 2.0–32.9 and an 8–11 runner field — daily horseracing.net snapshots.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
