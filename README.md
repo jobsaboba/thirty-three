@@ -39,6 +39,16 @@ calendar picker let you go back through every stored day. The bank history for
 28–31 Dec 2026 was rebuilt under the filter using stored field sizes from the
 full results archive.
 
+## Runner source + cross-check
+From **3 Jan 2027**, runners, trainers, jockeys, field sizes and odds are taken
+from the **official Sporting Life racecard snapshot** (frozen each morning).
+horseracing.net is used only for the 14-day hot-trainer stats (33%+, 2+ wins).
+Trainer-name aliases (e.g. George Boughey → G Boughey) are learned by matching
+the trainer's listed runners to the official cards, so every runner of a hot
+trainer is found — including the winner after horseracing.net drops them from
+its live page. Any runner missing from horseracing.net is added from the
+official card and flagged in the app.
+
 ## Data + publishing
 - Standalone database: `/media/dave/WII/all-info-videos/database/hrnet_stats.sqlite`
   (includes `race_fields` for the field-size filter).

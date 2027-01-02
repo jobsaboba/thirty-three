@@ -498,6 +498,9 @@
   <div class="rule-strip">
     <b>Only filtered bets shown:</b> snapshot odds 2.0–32.9 (no odds-on, no 33/1+) · hot trainer 33%+ with 2+ wins in 14 days.
     ${totalRunners != null && excluded > 0 ? ` <span>${excluded} of ${totalRunners} hot-trainer runner${totalRunners === 1 ? "" : "s"} filtered out today.</span>` : ""}
+    <div class="src-note">${day.source_check && day.source_check.runner_source === "official_racecards"
+      ? "Runners &amp; odds: official Sporting Life racecard snapshot · Hot-trainer stats: horseracing.net"
+      : "Runners &amp; odds: horseracing.net snapshot · Hot-trainer stats: horseracing.net"}${Number(c.added_from_racecard) > 0 ? ` · <b>${Number(c.added_from_racecard)} added from official racecard</b> (missing from horseracing.net)` : ""}</div>
   </div>
 </section>
 ${renderBank(day)}
