@@ -388,18 +388,52 @@
     return cards;
   }
 
+  function renderExcluded(day) {
+    const items = day.excluded || [];
+    if (!items.length) {
+      return `<div class="empty"><h2>Nothing filtered out</h2><p>Every hot-trainer runner met the snapshot odds and field-size rules.</p></div>`;
+    }
+    const rows = items.map((e) => {
+      const reasons = (e.exclude_reasons || []).map((r) => {
+        if (r === "odds") return `odds ${esc(e.odds || "—")} (need 2.0–32.9)`;
+        if (r === "field") return `field ${e.field_size == null ? "?" : esc(e.field_size)} (need 8–11)`;
+        return esc(r);
+      }).join(" · ");
+      const odds = e.odds ? `<span class="odds" title="Snapshot odds">${esc(e.odds)}</span>` : "";
+      const field = e.field_size != null ? `<span class="field" title="Runners at snapshot">${esc(e.field_size)} ran</span>` : "";
+      const jockey = e.jockey ? `<div class="pick-jockey">${esc(e.jockey)}</div>` : "";
+      return `
+<li class="pick excluded">
+  <div class="pick-side">
+    <div class="pick-time"><b>${esc(e.time || "—")}</b><span>${esc(e.course || "")}</span></div>
+    <div class="pick-end">${odds}${field}${resultBadge(e)}</div>
+  </div>
+  <div class="pick-main">
+    <div class="pick-horse">${esc(e.horse)}</div>
+    ${jockey}
+    <div class="pick-trainer">${esc(e.trainer)} ${trainerBadges(e)} <span class="badge bex" title="Filtered out — not staked">Filtered out: ${reasons}</span></div>
+  </div>
+</li>`;
+    }).join("");
+    return `<div class="rule-strip" style="margin-bottom:10px"><b>Filtered out — not staked.</b> Hot-trainer runners excluded by the odds or field-size rule are shown here so nothing is hidden.</div><ol class="pick-list">${rows}</ol>`;
+  }
+
   function renderContent(day) {
     if (!day) return "";
     const c = day.counts || {};
     const picksLabel = state.date === todayISO() ? "Today's picks" : "Picks";
+    const excludedCount = c.excluded != null ? c.excluded : ((Number(c.excluded_odds) || 0) + (Number(c.excluded_field) || 0));
     const tabs = [
       { id: "picks", label: picksLabel, n: c.picks || 0 },
       { id: "hot", label: "Hot 33%", n: c.hot14_33_with_bets ?? (day.trainers || []).length },
+      { id: "excluded", label: "Filtered out", n: excludedCount },
     ];
     const seg = tabs.map((t) =>
       `<button type="button" class="${state.tab === t.id ? "on" : ""}" data-tab="${t.id}">${esc(t.label)}<b>${t.n}</b></button>`
     ).join("");
-    let body = state.tab === "hot" ? renderHotTrainers(day) : renderPicks(day);
+    let body = state.tab === "hot" ? renderHotTrainers(day)
+      : state.tab === "excluded" ? renderExcluded(day)
+      : renderPicks(day);
     return `<div class="seg" role="tablist">${seg}</div>${body}`;
   }
 
@@ -451,7 +485,8 @@
     }
     const c = day.counts || {};
     const withBets = c.hot14_33_with_bets ?? (day.trainers || []).length;
-    const excluded = (Number(c.excluded_odds) || 0) + (Number(c.excluded_field) || 0);
+    const excluded = c.excluded != null ? Number(c.excluded)
+      : ((Number(c.excluded_odds) || 0) + (Number(c.excluded_field) || 0));
     const totalRunners = c.runners_total != null ? Number(c.runners_total) : null;
     els.app.innerHTML = `
 <section class="summary">

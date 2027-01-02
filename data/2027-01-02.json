@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "generated": "2027-01-02T12:40:04+00:00",
+ "generated": "2027-01-02T13:25:01+00:00",
  "snapshot_fetched_at": "2027-01-02T05:00:03",
  "source": "horseracing.net/stats + /trainers",
  "rules": {
@@ -22,6 +22,7 @@
   "trainers": 6,
   "picks": 9,
   "runners_total": 17,
+  "excluded": 8,
   "excluded_odds": 3,
   "excluded_field": 5,
   "staked": 0.99,
@@ -552,6 +553,225 @@
    "return": null,
    "pnl": null,
    "result_class": ""
+  }
+ ],
+ "excluded": [
+  {
+   "time": "13:05",
+   "course": "Lingfield",
+   "horse": "Arthur Carrot",
+   "jockey": "Isobelle Chalmers",
+   "odds": "15/1",
+   "odds_dec": 16.0,
+   "field_size": 5,
+   "trainer": "George Boughey",
+   "trainer_slug": "george-boughey",
+   "hot14": {
+    "rank": 8,
+    "wins": 6,
+    "runs": 18,
+    "strike": 0.33,
+    "strike_pct": 33.0
+   },
+   "exclude_reasons": [
+    "field"
+   ],
+   "result_pos": 1,
+   "result_txt": "1st",
+   "result_status": "",
+   "sp": "17/2",
+   "pp_places": 2,
+   "runners": 5
+  },
+  {
+   "time": "13:05",
+   "course": "Lingfield",
+   "horse": "Dowman",
+   "jockey": "Billy Loughnane",
+   "odds": "18/5",
+   "odds_dec": 4.6,
+   "field_size": 5,
+   "trainer": "George Boughey",
+   "trainer_slug": "george-boughey",
+   "hot14": {
+    "rank": 8,
+    "wins": 6,
+    "runs": 18,
+    "strike": 0.33,
+    "strike_pct": 33.0
+   },
+   "exclude_reasons": [
+    "field"
+   ],
+   "result_pos": 5,
+   "result_txt": "5th",
+   "result_status": "",
+   "sp": "6/1",
+   "pp_places": 2,
+   "runners": 5
+  },
+  {
+   "time": "13:40",
+   "course": "Lingfield",
+   "horse": "Hucklesbrook",
+   "jockey": "Jack Nicholls",
+   "odds": "7/1",
+   "odds_dec": 8.0,
+   "field_size": 12,
+   "trainer": "Roger Teal",
+   "trainer_slug": "roger-teal",
+   "hot14": {
+    "rank": 6,
+    "wins": 2,
+    "runs": 6,
+    "strike": 0.33,
+    "strike_pct": 33.0
+   },
+   "exclude_reasons": [
+    "field"
+   ],
+   "result_pos": null,
+   "result_txt": "",
+   "result_status": "",
+   "sp": "",
+   "pp_places": null,
+   "runners": null
+  },
+  {
+   "time": "13:40",
+   "course": "Lingfield",
+   "horse": "Uncle Don",
+   "jockey": "Sean D Bowen",
+   "odds": "7/1",
+   "odds_dec": 8.0,
+   "field_size": 12,
+   "trainer": "Robert Cowell",
+   "trainer_slug": "robert-cowell",
+   "hot14": {
+    "rank": 1,
+    "wins": 5,
+    "runs": 8,
+    "strike": 0.63,
+    "strike_pct": 63.0
+   },
+   "exclude_reasons": [
+    "field"
+   ],
+   "result_pos": null,
+   "result_txt": "",
+   "result_status": "",
+   "sp": "",
+   "pp_places": null,
+   "runners": null
+  },
+  {
+   "time": "14:10",
+   "course": "Cork",
+   "horse": "Western Walk",
+   "jockey": "Alan O'Sullivan",
+   "odds": "49/1",
+   "odds_dec": 50.0,
+   "field_size": 10,
+   "trainer": "Jonathan Sweeney",
+   "trainer_slug": "jonathan-sweeney",
+   "hot14": {
+    "rank": 7,
+    "wins": 2,
+    "runs": 6,
+    "strike": 0.33,
+    "strike_pct": 33.0
+   },
+   "exclude_reasons": [
+    "odds"
+   ],
+   "result_pos": null,
+   "result_txt": "",
+   "result_status": "",
+   "sp": "",
+   "pp_places": null,
+   "runners": null
+  },
+  {
+   "time": "15:05",
+   "course": "Wolverhampton",
+   "horse": "Star Of Malibu",
+   "jockey": "Grace McEntee",
+   "odds": "41/1",
+   "odds_dec": 42.0,
+   "field_size": 11,
+   "trainer": "George Boughey",
+   "trainer_slug": "george-boughey",
+   "hot14": {
+    "rank": 8,
+    "wins": 6,
+    "runs": 18,
+    "strike": 0.33,
+    "strike_pct": 33.0
+   },
+   "exclude_reasons": [
+    "odds"
+   ],
+   "result_pos": null,
+   "result_txt": "",
+   "result_status": "",
+   "sp": "",
+   "pp_places": null,
+   "runners": null
+  },
+  {
+   "time": "15:54",
+   "course": "Cork",
+   "horse": "Polly Piper",
+   "jockey": "Non Runner",
+   "odds": "NR",
+   "odds_dec": null,
+   "field_size": 12,
+   "trainer": "Jonathan Sweeney",
+   "trainer_slug": "jonathan-sweeney",
+   "hot14": {
+    "rank": 7,
+    "wins": 2,
+    "runs": 6,
+    "strike": 0.33,
+    "strike_pct": 33.0
+   },
+   "exclude_reasons": [
+    "odds",
+    "field"
+   ],
+   "result_pos": null,
+   "result_txt": "",
+   "result_status": "",
+   "sp": "",
+   "pp_places": null,
+   "runners": null
+  },
+  {
+   "time": "19:30",
+   "course": "Southwell",
+   "horse": "Duchess Of Immatin",
+   "jockey": "Jack Callan",
+   "odds": "3/1",
+   "odds_dec": 4.0,
+   "field_size": 6,
+   "trainer": "George Boughey",
+   "trainer_slug": "george-boughey",
+   "hot14": {
+    "rank": 8,
+    "wins": 6,
+    "runs": 18,
+    "strike": 0.33,
+    "strike_pct": 33.0
+   },
+   "exclude_reasons": [
+    "field"
+   ],
+   "result_pos": null,
+   "result_txt": "",
+   "result_status": "",
+   "sp": "",
+   "pp_places": null,
+   "runners": null
   }
  ],
  "bank": {
