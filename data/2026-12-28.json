@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generated": "2027-01-02T13:29:00+00:00",
+ "generated": "2027-01-02T14:00:04+00:00",
  "snapshot_fetched_at": "2026-12-28T11:00:03",
  "source": "horseracing.net/stats + /trainers",
  "rules": {
@@ -23,6 +23,7 @@
   "excluded": 3,
   "excluded_odds": 3,
   "excluded_field": 0,
+  "added_from_racecard": 0,
   "staked": 1.4,
   "returned": 1.46,
   "pending": 0,
@@ -920,6 +921,10 @@
    "runners": 6
   }
  ],
+ "source_check": {
+  "runner_source": "horseracing.net",
+  "added_from_racecard": 0
+ },
  "bank": {
   "open": 10.0,
   "now": 10.06,
