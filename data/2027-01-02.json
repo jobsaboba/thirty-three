@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "generated": "2027-01-02T15:40:05+00:00",
+ "generated": "2027-01-02T16:20:06+00:00",
  "snapshot_fetched_at": "2027-01-02T05:00:03",
  "source": "horseracing.net/stats + /trainers",
  "rules": {
@@ -26,10 +26,10 @@
   "added_from_racecard": 0,
   "staked": 1.4,
   "returned": 1.73,
-  "pending": 3,
+  "pending": 2,
   "wins": 2,
   "places": 1,
-  "losses": 8
+  "losses": 9
  },
  "trainers": [
   {
@@ -117,17 +117,17 @@
      "odds": "14/1",
      "odds_dec": 15.0,
      "field_size": 10,
-     "result_pos": null,
-     "result_txt": "",
+     "result_pos": 4,
+     "result_txt": "4th",
      "result_status": "",
-     "sp": "",
-     "pp_places": null,
-     "runners": null,
+     "sp": "10/1",
+     "pp_places": 3,
+     "runners": 10,
      "stake": 0.1,
-     "pp_mult": null,
-     "return": null,
-     "pnl": null,
-     "result_class": ""
+     "pp_mult": 0.0,
+     "return": 0.0,
+     "pnl": -0.1,
+     "result_class": "LOSE"
     }
    ]
   },
@@ -741,17 +741,17 @@
     "strike": 0.4,
     "strike_pct": 40.0
    },
-   "result_pos": null,
-   "result_txt": "",
+   "result_pos": 4,
+   "result_txt": "4th",
    "result_status": "",
-   "sp": "",
-   "pp_places": null,
-   "runners": null,
+   "sp": "10/1",
+   "pp_places": 3,
+   "runners": 10,
    "stake": 0.1,
-   "pp_mult": null,
-   "return": null,
-   "pnl": null,
-   "result_class": ""
+   "pp_mult": 0.0,
+   "return": 0.0,
+   "pnl": -0.1,
+   "result_class": "LOSE"
   },
   {
    "time": "18:30",
@@ -888,11 +888,11 @@
     "odds"
    ],
    "result_pos": null,
-   "result_txt": "",
-   "result_status": "",
-   "sp": "",
-   "pp_places": null,
-   "runners": null
+   "result_txt": "NR",
+   "result_status": "NR",
+   "sp": "5/2",
+   "pp_places": 3,
+   "runners": 10
   }
  ],
  "source_check": {
@@ -901,16 +901,16 @@
  },
  "bank": {
   "open": 9.85,
-  "now": 10.48,
-  "pl": 0.63,
+  "now": 10.38,
+  "pl": 0.53,
   "stake": 0.1,
   "staked": 1.4,
   "returned": 1.73,
-  "pending": 3,
-  "settled": 11,
+  "pending": 2,
+  "settled": 12,
   "wins": 2,
   "places": 1,
-  "losses": 8,
+  "losses": 9,
   "start": "2026-12-28",
   "start_amt": 10.0,
   "rule": "hot trainer + odds 2/1\u201325/1 \u00b7 1% of opening bank per bet \u00b7 Bet365 Position Payout (single stake) \u00b7 2nd ~40% \u00b7 3rd ~20% \u00b7 4th 15%"
