@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "generated": "2027-01-02T05:00:13+00:00",
+ "generated": "2027-01-02T12:40:04+00:00",
  "snapshot_fetched_at": "2027-01-02T05:00:03",
  "source": "horseracing.net/stats + /trainers",
  "rules": {
@@ -26,10 +26,10 @@
   "excluded_field": 5,
   "staked": 0.99,
   "returned": 0.0,
-  "pending": 9,
+  "pending": 8,
   "wins": 0,
   "places": 0,
-  "losses": 0
+  "losses": 1
  },
  "trainers": [
   {
@@ -276,17 +276,17 @@
      "odds": "17/5",
      "odds_dec": 4.4,
      "field_size": 11,
-     "result_pos": null,
-     "result_txt": "",
+     "result_pos": 10,
+     "result_txt": "10th",
      "result_status": "",
-     "sp": "",
-     "pp_places": null,
-     "runners": null,
+     "sp": "3/1",
+     "pp_places": 3,
+     "runners": 11,
      "stake": 0.11,
-     "pp_mult": null,
-     "return": null,
-     "pnl": null,
-     "result_class": ""
+     "pp_mult": 0.0,
+     "return": 0.0,
+     "pnl": -0.11,
+     "result_class": "LOSE"
     }
    ]
   }
@@ -309,17 +309,17 @@
     "strike": 0.33,
     "strike_pct": 33.0
    },
-   "result_pos": null,
-   "result_txt": "",
+   "result_pos": 10,
+   "result_txt": "10th",
    "result_status": "",
-   "sp": "",
-   "pp_places": null,
-   "runners": null,
+   "sp": "3/1",
+   "pp_places": 3,
+   "runners": 11,
    "stake": 0.11,
-   "pp_mult": null,
-   "return": null,
-   "pnl": null,
-   "result_class": ""
+   "pp_mult": 0.0,
+   "return": 0.0,
+   "pnl": -0.11,
+   "result_class": "LOSE"
   },
   {
    "time": "14:15",
@@ -556,16 +556,16 @@
  ],
  "bank": {
   "open": 10.99,
-  "now": 10.99,
-  "pl": 0.0,
+  "now": 10.88,
+  "pl": -0.11,
   "stake": 0.11,
   "staked": 0.99,
   "returned": 0.0,
-  "pending": 9,
-  "settled": 0,
+  "pending": 8,
+  "settled": 1,
   "wins": 0,
   "places": 0,
-  "losses": 0,
+  "losses": 1,
   "start": "2026-12-28",
   "start_amt": 10.0,
   "rule": "hot trainer + odds 2/1\u201325/1 + field 8\u201311 \u00b7 1% of opening bank per bet \u00b7 Bet365 Position Payout (single stake) \u00b7 2nd ~40% \u00b7 3rd ~20% \u00b7 4th 15%"
