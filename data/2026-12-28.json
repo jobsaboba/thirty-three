@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generated": "2027-01-02T13:25:01+00:00",
+ "generated": "2027-01-02T13:29:00+00:00",
  "snapshot_fetched_at": "2026-12-28T11:00:03",
  "source": "horseracing.net/stats + /trainers",
  "rules": {
@@ -10,29 +10,146 @@
   "odds_min": 2.0,
   "odds_max": 33.0,
   "odds_source": "horseracing.net snapshot",
-  "field_min": 8,
-  "field_max": 11,
-  "filter": "hot trainer + odds 2/1-25/1 (2.0-32.9) + 8-11 runners",
+  "filter": "hot trainer + odds 2/1-25/1 (2.0-32.9)",
   "stake_pct": 0.01,
   "payout": "Bet365 Position Payout (single stake)"
  },
  "counts": {
   "hot14_33": 9,
-  "hot14_33_with_bets": 2,
-  "trainers": 2,
-  "picks": 2,
+  "hot14_33_with_bets": 9,
+  "trainers": 9,
+  "picks": 14,
   "runners_total": 17,
-  "excluded": 15,
+  "excluded": 3,
   "excluded_odds": 3,
-  "excluded_field": 12,
-  "staked": 0.2,
-  "returned": 0.0,
+  "excluded_field": 0,
+  "staked": 1.4,
+  "returned": 1.46,
   "pending": 0,
-  "wins": 0,
-  "places": 0,
-  "losses": 2
+  "wins": 2,
+  "places": 3,
+  "losses": 9
  },
  "trainers": [
+  {
+   "name": "N Stokes",
+   "slug": "n-stokes",
+   "hot14": {
+    "rank": 1,
+    "wins": 2,
+    "runs": 2,
+    "strike": 1.0,
+    "strike_pct": 100.0
+   },
+   "runners": [
+    {
+     "time": "14:45",
+     "course": "Limerick",
+     "horse": "Fenway Park",
+     "jockey": "Ms J I Stokes",
+     "odds": "11/2",
+     "odds_dec": 6.5,
+     "field_size": 15,
+     "result_pos": 6,
+     "result_txt": "6th",
+     "result_status": "",
+     "sp": "10/3",
+     "pp_places": 3,
+     "runners": 15,
+     "stake": 0.1,
+     "pp_mult": 0.0,
+     "return": 0.0,
+     "pnl": -0.1,
+     "result_class": "LOSE"
+    }
+   ]
+  },
+  {
+   "name": "D Donovan",
+   "slug": "d-donovan",
+   "hot14": {
+    "rank": 2,
+    "wins": 3,
+    "runs": 5,
+    "strike": 0.6,
+    "strike_pct": 60.0
+   },
+   "runners": [
+    {
+     "time": "13:38",
+     "course": "Southwell",
+     "horse": "Jack Andrea",
+     "jockey": "David Probert",
+     "odds": "31/1",
+     "odds_dec": 32.0,
+     "field_size": 13,
+     "result_pos": 13,
+     "result_txt": "13th",
+     "result_status": "",
+     "sp": "40/1",
+     "pp_places": 3,
+     "runners": 13,
+     "stake": 0.1,
+     "pp_mult": 0.0,
+     "return": 0.0,
+     "pnl": -0.1,
+     "result_class": "LOSE"
+    },
+    {
+     "time": "17:00",
+     "course": "Southwell",
+     "horse": "Senor Cortez",
+     "jockey": "David Probert",
+     "odds": "13/5",
+     "odds_dec": 3.6,
+     "field_size": 5,
+     "result_pos": 1,
+     "result_txt": "1st",
+     "result_status": "",
+     "sp": "5/2",
+     "pp_places": 2,
+     "runners": 5,
+     "stake": 0.1,
+     "pp_mult": 2.8,
+     "return": 0.28,
+     "pnl": 0.18,
+     "result_class": "WIN"
+    }
+   ]
+  },
+  {
+   "name": "K R Burke",
+   "slug": "k-r-burke",
+   "hot14": {
+    "rank": 3,
+    "wins": 6,
+    "runs": 12,
+    "strike": 0.5,
+    "strike_pct": 50.0
+   },
+   "runners": [
+    {
+     "time": "16:00",
+     "course": "Southwell",
+     "horse": "Miss Mmmmm",
+     "jockey": "Jack Nicholls",
+     "odds": "12/1",
+     "odds_dec": 13.0,
+     "field_size": 12,
+     "result_pos": 3,
+     "result_txt": "3rd",
+     "result_status": "",
+     "sp": "10/1",
+     "pp_places": 3,
+     "runners": 12,
+     "stake": 0.1,
+     "pp_mult": 1.64,
+     "return": 0.16,
+     "pnl": 0.06,
+     "result_class": "PLACE"
+    }
+   ]
+  },
   {
    "name": "Charlie Longsdon",
    "slug": "charlie-longsdon",
@@ -44,6 +161,66 @@
     "strike_pct": 50.0
    },
    "runners": [
+    {
+     "time": "12:20",
+     "course": "Leicester",
+     "horse": "Ocean Master",
+     "jockey": "David Bass",
+     "odds": "11/1",
+     "odds_dec": 12.0,
+     "field_size": 13,
+     "result_pos": 4,
+     "result_txt": "4th",
+     "result_status": "",
+     "sp": "5/1",
+     "pp_places": 3,
+     "runners": 13,
+     "stake": 0.1,
+     "pp_mult": 0.0,
+     "return": 0.0,
+     "pnl": -0.1,
+     "result_class": "LOSE"
+    },
+    {
+     "time": "12:55",
+     "course": "Leicester",
+     "horse": "Ade Boy",
+     "jockey": "Ben Jones",
+     "odds": "5/4",
+     "odds_dec": 2.25,
+     "field_size": 6,
+     "result_pos": null,
+     "result_txt": "UR",
+     "result_status": "UR",
+     "sp": "11/8",
+     "pp_places": 2,
+     "runners": 6,
+     "stake": 0.1,
+     "pp_mult": 0.0,
+     "return": 0.0,
+     "pnl": -0.1,
+     "result_class": "LOSE"
+    },
+    {
+     "time": "14:05",
+     "course": "Leicester",
+     "horse": "Bowmore",
+     "jockey": "David Bass",
+     "odds": "13/5",
+     "odds_dec": 3.6,
+     "field_size": 5,
+     "result_pos": 4,
+     "result_txt": "4th",
+     "result_status": "",
+     "sp": "15/8",
+     "pp_places": 2,
+     "runners": 5,
+     "stake": 0.1,
+     "pp_mult": 0.0,
+     "return": 0.0,
+     "pnl": -0.1,
+     "result_class": "LOSE"
+    },
     {
      "time": "15:05",
      "course": "Catterick",
@@ -58,6 +235,59 @@
      "sp": "13/2",
      "pp_places": 3,
      "runners": 10,
+     "stake": 0.1,
+     "pp_mult": 0.0,
+     "return": 0.0,
+     "pnl": -0.1,
+     "result_class": "LOSE"
+    }
+   ]
+  },
+  {
+   "name": "Jamie Snowden",
+   "slug": "jamie-snowden",
+   "hot14": {
+    "rank": 5,
+    "wins": 6,
+    "runs": 16,
+    "strike": 0.38,
+    "strike_pct": 38.0
+   },
+   "runners": [
+    {
+     "time": "12:35",
+     "course": "Chepstow",
+     "horse": "Marche d'Aligre",
+     "jockey": "Isabelle Ryder",
+     "odds": "22/1",
+     "odds_dec": 23.0,
+     "field_size": 18,
+     "result_pos": 6,
+     "result_txt": "6th",
+     "result_status": "",
+     "sp": "9/1",
+     "pp_places": 4,
+     "runners": 18,
+     "stake": 0.1,
+     "pp_mult": 0.0,
+     "return": 0.0,
+     "pnl": -0.1,
+     "result_class": "LOSE"
+    },
+    {
+     "time": "13:10",
+     "course": "Chepstow",
+     "horse": "Hardy Du Seuil",
+     "jockey": "Isabelle Ryder",
+     "odds": "14/1",
+     "odds_dec": 15.0,
+     "field_size": 13,
+     "result_pos": 5,
+     "result_txt": "5th",
+     "result_status": "",
+     "sp": "17/2",
+     "pp_places": 3,
+     "runners": 13,
      "stake": 0.1,
      "pp_mult": 0.0,
      "return": 0.0,
@@ -98,9 +328,340 @@
      "result_class": "LOSE"
     }
    ]
+  },
+  {
+   "name": "T Ellis",
+   "slug": "t-ellis",
+   "hot14": {
+    "rank": 9,
+    "wins": 4,
+    "runs": 12,
+    "strike": 0.33,
+    "strike_pct": 33.0
+   },
+   "runners": [
+    {
+     "time": "14:05",
+     "course": "Leicester",
+     "horse": "Mr McWhinny",
+     "jockey": "Jack Andrews",
+     "odds": "13/5",
+     "odds_dec": 3.6,
+     "field_size": 5,
+     "result_pos": 2,
+     "result_txt": "2nd",
+     "result_status": "",
+     "sp": "5/2",
+     "pp_places": 2,
+     "runners": 5,
+     "stake": 0.1,
+     "pp_mult": 1.3,
+     "return": 0.13,
+     "pnl": 0.03,
+     "result_class": "PLACE"
+    }
+   ]
+  },
+  {
+   "name": "Jamie Insole",
+   "slug": "jamie-insole",
+   "hot14": {
+    "rank": 7,
+    "wins": 2,
+    "runs": 6,
+    "strike": 0.33,
+    "strike_pct": 33.0
+   },
+   "runners": [
+    {
+     "time": "16:00",
+     "course": "Southwell",
+     "horse": "Gilded Lily",
+     "jockey": "Billy Loughnane",
+     "odds": "9/2",
+     "odds_dec": 5.5,
+     "field_size": 12,
+     "result_pos": 2,
+     "result_txt": "2nd",
+     "result_status": "",
+     "sp": "11/4",
+     "pp_places": 3,
+     "runners": 12,
+     "stake": 0.1,
+     "pp_mult": 1.2769,
+     "return": 0.13,
+     "pnl": 0.03,
+     "result_class": "PLACE"
+    }
+   ]
+  },
+  {
+   "name": "Richard Hobson",
+   "slug": "richard-hobson",
+   "hot14": {
+    "rank": 8,
+    "wins": 2,
+    "runs": 6,
+    "strike": 0.33,
+    "strike_pct": 33.0
+   },
+   "runners": [
+    {
+     "time": "15:35",
+     "course": "Chepstow",
+     "horse": "Fugitif",
+     "jockey": "Richard Upton",
+     "odds": "17/2",
+     "odds_dec": 9.5,
+     "field_size": 6,
+     "result_pos": 1,
+     "result_txt": "1st",
+     "result_status": "",
+     "sp": "17/2",
+     "pp_places": 2,
+     "runners": 6,
+     "stake": 0.1,
+     "pp_mult": 7.6,
+     "return": 0.76,
+     "pnl": 0.66,
+     "result_class": "WIN"
+    }
+   ]
   }
  ],
  "picks": [
+  {
+   "time": "12:20",
+   "course": "Leicester",
+   "horse": "Ocean Master",
+   "jockey": "David Bass",
+   "odds": "11/1",
+   "odds_dec": 12.0,
+   "field_size": 13,
+   "trainer": "Charlie Longsdon",
+   "trainer_slug": "charlie-longsdon",
+   "hot14": {
+    "rank": 4,
+    "wins": 5,
+    "runs": 10,
+    "strike": 0.5,
+    "strike_pct": 50.0
+   },
+   "result_pos": 4,
+   "result_txt": "4th",
+   "result_status": "",
+   "sp": "5/1",
+   "pp_places": 3,
+   "runners": 13,
+   "stake": 0.1,
+   "pp_mult": 0.0,
+   "return": 0.0,
+   "pnl": -0.1,
+   "result_class": "LOSE"
+  },
+  {
+   "time": "12:35",
+   "course": "Chepstow",
+   "horse": "Marche d'Aligre",
+   "jockey": "Isabelle Ryder",
+   "odds": "22/1",
+   "odds_dec": 23.0,
+   "field_size": 18,
+   "trainer": "Jamie Snowden",
+   "trainer_slug": "jamie-snowden",
+   "hot14": {
+    "rank": 5,
+    "wins": 6,
+    "runs": 16,
+    "strike": 0.38,
+    "strike_pct": 38.0
+   },
+   "result_pos": 6,
+   "result_txt": "6th",
+   "result_status": "",
+   "sp": "9/1",
+   "pp_places": 4,
+   "runners": 18,
+   "stake": 0.1,
+   "pp_mult": 0.0,
+   "return": 0.0,
+   "pnl": -0.1,
+   "result_class": "LOSE"
+  },
+  {
+   "time": "12:55",
+   "course": "Leicester",
+   "horse": "Ade Boy",
+   "jockey": "Ben Jones",
+   "odds": "5/4",
+   "odds_dec": 2.25,
+   "field_size": 6,
+   "trainer": "Charlie Longsdon",
+   "trainer_slug": "charlie-longsdon",
+   "hot14": {
+    "rank": 4,
+    "wins": 5,
+    "runs": 10,
+    "strike": 0.5,
+    "strike_pct": 50.0
+   },
+   "result_pos": null,
+   "result_txt": "UR",
+   "result_status": "UR",
+   "sp": "11/8",
+   "pp_places": 2,
+   "runners": 6,
+   "stake": 0.1,
+   "pp_mult": 0.0,
+   "return": 0.0,
+   "pnl": -0.1,
+   "result_class": "LOSE"
+  },
+  {
+   "time": "13:10",
+   "course": "Chepstow",
+   "horse": "Hardy Du Seuil",
+   "jockey": "Isabelle Ryder",
+   "odds": "14/1",
+   "odds_dec": 15.0,
+   "field_size": 13,
+   "trainer": "Jamie Snowden",
+   "trainer_slug": "jamie-snowden",
+   "hot14": {
+    "rank": 5,
+    "wins": 6,
+    "runs": 16,
+    "strike": 0.38,
+    "strike_pct": 38.0
+   },
+   "result_pos": 5,
+   "result_txt": "5th",
+   "result_status": "",
+   "sp": "17/2",
+   "pp_places": 3,
+   "runners": 13,
+   "stake": 0.1,
+   "pp_mult": 0.0,
+   "return": 0.0,
+   "pnl": -0.1,
+   "result_class": "LOSE"
+  },
+  {
+   "time": "13:38",
+   "course": "Southwell",
+   "horse": "Jack Andrea",
+   "jockey": "David Probert",
+   "odds": "31/1",
+   "odds_dec": 32.0,
+   "field_size": 13,
+   "trainer": "D Donovan",
+   "trainer_slug": "d-donovan",
+   "hot14": {
+    "rank": 2,
+    "wins": 3,
+    "runs": 5,
+    "strike": 0.6,
+    "strike_pct": 60.0
+   },
+   "result_pos": 13,
+   "result_txt": "13th",
+   "result_status": "",
+   "sp": "40/1",
+   "pp_places": 3,
+   "runners": 13,
+   "stake": 0.1,
+   "pp_mult": 0.0,
+   "return": 0.0,
+   "pnl": -0.1,
+   "result_class": "LOSE"
+  },
+  {
+   "time": "14:05",
+   "course": "Leicester",
+   "horse": "Bowmore",
+   "jockey": "David Bass",
+   "odds": "13/5",
+   "odds_dec": 3.6,
+   "field_size": 5,
+   "trainer": "Charlie Longsdon",
+   "trainer_slug": "charlie-longsdon",
+   "hot14": {
+    "rank": 4,
+    "wins": 5,
+    "runs": 10,
+    "strike": 0.5,
+    "strike_pct": 50.0
+   },
+   "result_pos": 4,
+   "result_txt": "4th",
+   "result_status": "",
+   "sp": "15/8",
+   "pp_places": 2,
+   "runners": 5,
+   "stake": 0.1,
+   "pp_mult": 0.0,
+   "return": 0.0,
+   "pnl": -0.1,
+   "result_class": "LOSE"
+  },
+  {
+   "time": "14:05",
+   "course": "Leicester",
+   "horse": "Mr McWhinny",
+   "jockey": "Jack Andrews",
+   "odds": "13/5",
+   "odds_dec": 3.6,
+   "field_size": 5,
+   "trainer": "T Ellis",
+   "trainer_slug": "t-ellis",
+   "hot14": {
+    "rank": 9,
+    "wins": 4,
+    "runs": 12,
+    "strike": 0.33,
+    "strike_pct": 33.0
+   },
+   "result_pos": 2,
+   "result_txt": "2nd",
+   "result_status": "",
+   "sp": "5/2",
+   "pp_places": 2,
+   "runners": 5,
+   "stake": 0.1,
+   "pp_mult": 1.3,
+   "return": 0.13,
+   "pnl": 0.03,
+   "result_class": "PLACE"
+  },
+  {
+   "time": "14:45",
+   "course": "Limerick",
+   "horse": "Fenway Park",
+   "jockey": "Ms J I Stokes",
+   "odds": "11/2",
+   "odds_dec": 6.5,
+   "field_size": 15,
+   "trainer": "N Stokes",
+   "trainer_slug": "n-stokes",
+   "hot14": {
+    "rank": 1,
+    "wins": 2,
+    "runs": 2,
+    "strike": 1.0,
+    "strike_pct": 100.0
+   },
+   "result_pos": 6,
+   "result_txt": "6th",
+   "result_status": "",
+   "sp": "10/3",
+   "pp_places": 3,
+   "runners": 15,
+   "stake": 0.1,
+   "pp_mult": 0.0,
+   "return": 0.0,
+   "pnl": -0.1,
+   "result_class": "LOSE"
+  },
   {
    "time": "14:50",
    "course": "Southwell",
@@ -158,6 +719,122 @@
    "return": 0.0,
    "pnl": -0.1,
    "result_class": "LOSE"
+  },
+  {
+   "time": "15:35",
+   "course": "Chepstow",
+   "horse": "Fugitif",
+   "jockey": "Richard Upton",
+   "odds": "17/2",
+   "odds_dec": 9.5,
+   "field_size": 6,
+   "trainer": "Richard Hobson",
+   "trainer_slug": "richard-hobson",
+   "hot14": {
+    "rank": 8,
+    "wins": 2,
+    "runs": 6,
+    "strike": 0.33,
+    "strike_pct": 33.0
+   },
+   "result_pos": 1,
+   "result_txt": "1st",
+   "result_status": "",
+   "sp": "17/2",
+   "pp_places": 2,
+   "runners": 6,
+   "stake": 0.1,
+   "pp_mult": 7.6,
+   "return": 0.76,
+   "pnl": 0.66,
+   "result_class": "WIN"
+  },
+  {
+   "time": "16:00",
+   "course": "Southwell",
+   "horse": "Gilded Lily",
+   "jockey": "Billy Loughnane",
+   "odds": "9/2",
+   "odds_dec": 5.5,
+   "field_size": 12,
+   "trainer": "Jamie Insole",
+   "trainer_slug": "jamie-insole",
+   "hot14": {
+    "rank": 7,
+    "wins": 2,
+    "runs": 6,
+    "strike": 0.33,
+    "strike_pct": 33.0
+   },
+   "result_pos": 2,
+   "result_txt": "2nd",
+   "result_status": "",
+   "sp": "11/4",
+   "pp_places": 3,
+   "runners": 12,
+   "stake": 0.1,
+   "pp_mult": 1.2769,
+   "return": 0.13,
+   "pnl": 0.03,
+   "result_class": "PLACE"
+  },
+  {
+   "time": "16:00",
+   "course": "Southwell",
+   "horse": "Miss Mmmmm",
+   "jockey": "Jack Nicholls",
+   "odds": "12/1",
+   "odds_dec": 13.0,
+   "field_size": 12,
+   "trainer": "K R Burke",
+   "trainer_slug": "k-r-burke",
+   "hot14": {
+    "rank": 3,
+    "wins": 6,
+    "runs": 12,
+    "strike": 0.5,
+    "strike_pct": 50.0
+   },
+   "result_pos": 3,
+   "result_txt": "3rd",
+   "result_status": "",
+   "sp": "10/1",
+   "pp_places": 3,
+   "runners": 12,
+   "stake": 0.1,
+   "pp_mult": 1.64,
+   "return": 0.16,
+   "pnl": 0.06,
+   "result_class": "PLACE"
+  },
+  {
+   "time": "17:00",
+   "course": "Southwell",
+   "horse": "Senor Cortez",
+   "jockey": "David Probert",
+   "odds": "13/5",
+   "odds_dec": 3.6,
+   "field_size": 5,
+   "trainer": "D Donovan",
+   "trainer_slug": "d-donovan",
+   "hot14": {
+    "rank": 2,
+    "wins": 3,
+    "runs": 5,
+    "strike": 0.6,
+    "strike_pct": 60.0
+   },
+   "result_pos": 1,
+   "result_txt": "1st",
+   "result_status": "",
+   "sp": "5/2",
+   "pp_places": 2,
+   "runners": 5,
+   "stake": 0.1,
+   "pp_mult": 2.8,
+   "return": 0.28,
+   "pnl": 0.18,
+   "result_class": "WIN"
   }
  ],
  "excluded": [
@@ -179,8 +856,7 @@
     "strike_pct": 33.0
    },
    "exclude_reasons": [
-    "odds",
-    "field"
+    "odds"
    ],
    "result_pos": null,
    "result_txt": "U",
@@ -207,8 +883,7 @@
     "strike_pct": 38.0
    },
    "exclude_reasons": [
-    "odds",
-    "field"
+    "odds"
    ],
    "result_pos": 1,
    "result_txt": "1st",
@@ -216,114 +891,6 @@
    "sp": "2/5",
    "pp_places": 2,
    "runners": 7
-  },
-  {
-   "time": "12:20",
-   "course": "Leicester",
-   "horse": "Ocean Master",
-   "jockey": "David Bass",
-   "odds": "11/1",
-   "odds_dec": 12.0,
-   "field_size": 13,
-   "trainer": "Charlie Longsdon",
-   "trainer_slug": "charlie-longsdon",
-   "hot14": {
-    "rank": 4,
-    "wins": 5,
-    "runs": 10,
-    "strike": 0.5,
-    "strike_pct": 50.0
-   },
-   "exclude_reasons": [
-    "field"
-   ],
-   "result_pos": 4,
-   "result_txt": "4th",
-   "result_status": "",
-   "sp": "5/1",
-   "pp_places": 3,
-   "runners": 13
-  },
-  {
-   "time": "12:35",
-   "course": "Chepstow",
-   "horse": "Marche d'Aligre",
-   "jockey": "Isabelle Ryder",
-   "odds": "22/1",
-   "odds_dec": 23.0,
-   "field_size": 18,
-   "trainer": "Jamie Snowden",
-   "trainer_slug": "jamie-snowden",
-   "hot14": {
-    "rank": 5,
-    "wins": 6,
-    "runs": 16,
-    "strike": 0.38,
-    "strike_pct": 38.0
-   },
-   "exclude_reasons": [
-    "field"
-   ],
-   "result_pos": 6,
-   "result_txt": "6th",
-   "result_status": "",
-   "sp": "9/1",
-   "pp_places": 4,
-   "runners": 18
-  },
-  {
-   "time": "12:55",
-   "course": "Leicester",
-   "horse": "Ade Boy",
-   "jockey": "Ben Jones",
-   "odds": "5/4",
-   "odds_dec": 2.25,
-   "field_size": 6,
-   "trainer": "Charlie Longsdon",
-   "trainer_slug": "charlie-longsdon",
-   "hot14": {
-    "rank": 4,
-    "wins": 5,
-    "runs": 10,
-    "strike": 0.5,
-    "strike_pct": 50.0
-   },
-   "exclude_reasons": [
-    "field"
-   ],
-   "result_pos": null,
-   "result_txt": "UR",
-   "result_status": "UR",
-   "sp": "11/8",
-   "pp_places": 2,
-   "runners": 6
-  },
-  {
-   "time": "13:10",
-   "course": "Chepstow",
-   "horse": "Hardy Du Seuil",
-   "jockey": "Isabelle Ryder",
-   "odds": "14/1",
-   "odds_dec": 15.0,
-   "field_size": 13,
-   "trainer": "Jamie Snowden",
-   "trainer_slug": "jamie-snowden",
-   "hot14": {
-    "rank": 5,
-    "wins": 6,
-    "runs": 16,
-    "strike": 0.38,
-    "strike_pct": 38.0
-   },
-   "exclude_reasons": [
-    "field"
-   ],
-   "result_pos": 5,
-   "result_txt": "5th",
-   "result_status": "",
-   "sp": "17/2",
-   "pp_places": 3,
-   "runners": 13
   },
   {
    "time": "13:17",
@@ -343,8 +910,7 @@
     "strike_pct": 38.0
    },
    "exclude_reasons": [
-    "odds",
-    "field"
+    "odds"
    ],
    "result_pos": 1,
    "result_txt": "1st",
@@ -352,238 +918,22 @@
    "sp": "2/13",
    "pp_places": 2,
    "runners": 6
-  },
-  {
-   "time": "13:38",
-   "course": "Southwell",
-   "horse": "Jack Andrea",
-   "jockey": "David Probert",
-   "odds": "31/1",
-   "odds_dec": 32.0,
-   "field_size": 13,
-   "trainer": "D Donovan",
-   "trainer_slug": "d-donovan",
-   "hot14": {
-    "rank": 2,
-    "wins": 3,
-    "runs": 5,
-    "strike": 0.6,
-    "strike_pct": 60.0
-   },
-   "exclude_reasons": [
-    "field"
-   ],
-   "result_pos": 13,
-   "result_txt": "13th",
-   "result_status": "",
-   "sp": "40/1",
-   "pp_places": 3,
-   "runners": 13
-  },
-  {
-   "time": "14:05",
-   "course": "Leicester",
-   "horse": "Bowmore",
-   "jockey": "David Bass",
-   "odds": "13/5",
-   "odds_dec": 3.6,
-   "field_size": 5,
-   "trainer": "Charlie Longsdon",
-   "trainer_slug": "charlie-longsdon",
-   "hot14": {
-    "rank": 4,
-    "wins": 5,
-    "runs": 10,
-    "strike": 0.5,
-    "strike_pct": 50.0
-   },
-   "exclude_reasons": [
-    "field"
-   ],
-   "result_pos": 4,
-   "result_txt": "4th",
-   "result_status": "",
-   "sp": "15/8",
-   "pp_places": 2,
-   "runners": 5
-  },
-  {
-   "time": "14:05",
-   "course": "Leicester",
-   "horse": "Mr McWhinny",
-   "jockey": "Jack Andrews",
-   "odds": "13/5",
-   "odds_dec": 3.6,
-   "field_size": 5,
-   "trainer": "T Ellis",
-   "trainer_slug": "t-ellis",
-   "hot14": {
-    "rank": 9,
-    "wins": 4,
-    "runs": 12,
-    "strike": 0.33,
-    "strike_pct": 33.0
-   },
-   "exclude_reasons": [
-    "field"
-   ],
-   "result_pos": 2,
-   "result_txt": "2nd",
-   "result_status": "",
-   "sp": "5/2",
-   "pp_places": 2,
-   "runners": 5
-  },
-  {
-   "time": "14:45",
-   "course": "Limerick",
-   "horse": "Fenway Park",
-   "jockey": "Ms J I Stokes",
-   "odds": "11/2",
-   "odds_dec": 6.5,
-   "field_size": 15,
-   "trainer": "N Stokes",
-   "trainer_slug": "n-stokes",
-   "hot14": {
-    "rank": 1,
-    "wins": 2,
-    "runs": 2,
-    "strike": 1.0,
-    "strike_pct": 100.0
-   },
-   "exclude_reasons": [
-    "field"
-   ],
-   "result_pos": 6,
-   "result_txt": "6th",
-   "result_status": "",
-   "sp": "10/3",
-   "pp_places": 3,
-   "runners": 15
-  },
-  {
-   "time": "15:35",
-   "course": "Chepstow",
-   "horse": "Fugitif",
-   "jockey": "Richard Upton",
-   "odds": "17/2",
-   "odds_dec": 9.5,
-   "field_size": 6,
-   "trainer": "Richard Hobson",
-   "trainer_slug": "richard-hobson",
-   "hot14": {
-    "rank": 8,
-    "wins": 2,
-    "runs": 6,
-    "strike": 0.33,
-    "strike_pct": 33.0
-   },
-   "exclude_reasons": [
-    "field"
-   ],
-   "result_pos": 1,
-   "result_txt": "1st",
-   "result_status": "",
-   "sp": "17/2",
-   "pp_places": 2,
-   "runners": 6
-  },
-  {
-   "time": "16:00",
-   "course": "Southwell",
-   "horse": "Gilded Lily",
-   "jockey": "Billy Loughnane",
-   "odds": "9/2",
-   "odds_dec": 5.5,
-   "field_size": 12,
-   "trainer": "Jamie Insole",
-   "trainer_slug": "jamie-insole",
-   "hot14": {
-    "rank": 7,
-    "wins": 2,
-    "runs": 6,
-    "strike": 0.33,
-    "strike_pct": 33.0
-   },
-   "exclude_reasons": [
-    "field"
-   ],
-   "result_pos": 2,
-   "result_txt": "2nd",
-   "result_status": "",
-   "sp": "11/4",
-   "pp_places": 3,
-   "runners": 12
-  },
-  {
-   "time": "16:00",
-   "course": "Southwell",
-   "horse": "Miss Mmmmm",
-   "jockey": "Jack Nicholls",
-   "odds": "12/1",
-   "odds_dec": 13.0,
-   "field_size": 12,
-   "trainer": "K R Burke",
-   "trainer_slug": "k-r-burke",
-   "hot14": {
-    "rank": 3,
-    "wins": 6,
-    "runs": 12,
-    "strike": 0.5,
-    "strike_pct": 50.0
-   },
-   "exclude_reasons": [
-    "field"
-   ],
-   "result_pos": 3,
-   "result_txt": "3rd",
-   "result_status": "",
-   "sp": "10/1",
-   "pp_places": 3,
-   "runners": 12
-  },
-  {
-   "time": "17:00",
-   "course": "Southwell",
-   "horse": "Senor Cortez",
-   "jockey": "David Probert",
-   "odds": "13/5",
-   "odds_dec": 3.6,
-   "field_size": 5,
-   "trainer": "D Donovan",
-   "trainer_slug": "d-donovan",
-   "hot14": {
-    "rank": 2,
-    "wins": 3,
-    "runs": 5,
-    "strike": 0.6,
-    "strike_pct": 60.0
-   },
-   "exclude_reasons": [
-    "field"
-   ],
-   "result_pos": 1,
-   "result_txt": "1st",
-   "result_status": "",
-   "sp": "5/2",
-   "pp_places": 2,
-   "runners": 5
   }
  ],
  "bank": {
   "open": 10.0,
-  "now": 9.8,
-  "pl": -0.2,
+  "now": 10.06,
+  "pl": 0.06,
   "stake": 0.1,
-  "staked": 0.2,
-  "returned": 0.0,
+  "staked": 1.4,
+  "returned": 1.46,
   "pending": 0,
-  "settled": 2,
-  "wins": 0,
-  "places": 0,
-  "losses": 2,
+  "settled": 14,
+  "wins": 2,
+  "places": 3,
+  "losses": 9,
   "start": "2026-12-28",
   "start_amt": 10.0,
-  "rule": "hot trainer + odds 2/1\u201325/1 + field 8\u201311 \u00b7 1% of opening bank per bet \u00b7 Bet365 Position Payout (single stake) \u00b7 2nd ~40% \u00b7 3rd ~20% \u00b7 4th 15%"
+  "rule": "hot trainer + odds 2/1\u201325/1 \u00b7 1% of opening bank per bet \u00b7 Bet365 Position Payout (single stake) \u00b7 2nd ~40% \u00b7 3rd ~20% \u00b7 4th 15%"
  }
 }

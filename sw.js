@@ -1,10 +1,10 @@
 /* 33% — app shell + network-first data with offline fallback */
-const CACHE = "tt-v31";
+const CACHE = "tt-v32";
 const SHELL = [
   "./",
   "./index.html",
-  "./styles.css?v=29",
-  "./app.js?v=29",
+  "./styles.css?v=30",
+  "./app.js?v=30",
   "./manifest.webmanifest",
   "./icons/icon-192-v2.png",
   "./icons/icon-512-v2.png",

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "generated": "2027-01-02T13:25:01+00:00",
+ "generated": "2027-01-02T13:29:00+00:00",
  "snapshot_fetched_at": "2026-12-29T05:00:02",
  "source": "horseracing.net/stats + /trainers",
  "rules": {
@@ -10,29 +10,60 @@
   "odds_min": 2.0,
   "odds_max": 33.0,
   "odds_source": "horseracing.net snapshot",
-  "field_min": 8,
-  "field_max": 11,
-  "filter": "hot trainer + odds 2/1-25/1 (2.0-32.9) + 8-11 runners",
+  "filter": "hot trainer + odds 2/1-25/1 (2.0-32.9)",
   "stake_pct": 0.01,
   "payout": "Bet365 Position Payout (single stake)"
  },
  "counts": {
   "hot14_33": 5,
-  "hot14_33_with_bets": 2,
-  "trainers": 2,
-  "picks": 3,
+  "hot14_33_with_bets": 5,
+  "trainers": 5,
+  "picks": 12,
   "runners_total": 12,
-  "excluded": 9,
+  "excluded": 0,
   "excluded_odds": 0,
-  "excluded_field": 9,
-  "staked": 0.3,
-  "returned": 1.04,
+  "excluded_field": 0,
+  "staked": 1.2,
+  "returned": 1.93,
   "pending": 0,
-  "wins": 1,
-  "places": 0,
-  "losses": 2
+  "wins": 3,
+  "places": 2,
+  "losses": 7
  },
  "trainers": [
+  {
+   "name": "Richard Hobson",
+   "slug": "richard-hobson",
+   "hot14": {
+    "rank": 1,
+    "wins": 3,
+    "runs": 7,
+    "strike": 0.43,
+    "strike_pct": 43.0
+   },
+   "runners": [
+    {
+     "time": "15:10",
+     "course": "Doncaster",
+     "horse": "Docpickedme",
+     "jockey": "Charlie Maggs",
+     "odds": "10/3",
+     "odds_dec": 4.3333,
+     "field_size": 5,
+     "result_pos": 2,
+     "result_txt": "2nd",
+     "result_status": "",
+     "sp": "3/1",
+     "pp_places": 2,
+     "runners": 5,
+     "stake": 0.1,
+     "pp_mult": 1.4333,
+     "return": 0.14,
+     "pnl": 0.04,
+     "result_class": "PLACE"
+    }
+   ]
+  },
   {
    "name": "Jamie Snowden",
    "slug": "jamie-snowden",
@@ -65,6 +96,26 @@
      "result_class": "LOSE"
     },
     {
+     "time": "14:22",
+     "course": "Newbury",
+     "horse": "Laurens Bay",
+     "jockey": "Gavin Sheehan",
+     "odds": "7/1",
+     "odds_dec": 8.0,
+     "field_size": 5,
+     "result_pos": 5,
+     "result_txt": "5th",
+     "result_status": "",
+     "sp": "5/2",
+     "pp_places": 2,
+     "runners": 5,
+     "stake": 0.1,
+     "pp_mult": 0.0,
+     "return": 0.0,
+     "pnl": -0.1,
+     "result_class": "LOSE"
+    },
+    {
      "time": "14:57",
      "course": "Newbury",
      "horse": "Smokehouse",
@@ -83,6 +134,26 @@
      "return": 1.04,
      "pnl": 0.94,
      "result_class": "WIN"
+    },
+    {
+     "time": "15:30",
+     "course": "Newbury",
+     "horse": "Red Acres Max",
+     "jockey": "Gavin Sheehan",
+     "odds": "9/2",
+     "odds_dec": 5.5,
+     "field_size": 14,
+     "result_pos": 11,
+     "result_txt": "11th",
+     "result_status": "",
+     "sp": "5/2",
+     "pp_places": 3,
+     "runners": 14,
+     "stake": 0.1,
+     "pp_mult": 0.0,
+     "return": 0.0,
+     "pnl": -0.1,
+     "result_class": "LOSE"
     }
    ]
   },
@@ -111,6 +182,152 @@
      "sp": "7/2",
      "pp_places": 3,
      "runners": 10,
+     "stake": 0.1,
+     "pp_mult": 0.0,
+     "return": 0.0,
+     "pnl": -0.1,
+     "result_class": "LOSE"
+    },
+    {
+     "time": "13:45",
+     "course": "Kelso",
+     "horse": "Gintime",
+     "jockey": "Ella McGarry",
+     "odds": "9/2",
+     "odds_dec": 5.5,
+     "field_size": 7,
+     "result_pos": 1,
+     "result_txt": "1st",
+     "result_status": "",
+     "sp": "15/8",
+     "pp_places": 2,
+     "runners": 7,
+     "stake": 0.1,
+     "pp_mult": 2.3,
+     "return": 0.23,
+     "pnl": 0.13,
+     "result_class": "WIN"
+    },
+    {
+     "time": "14:05",
+     "course": "Doncaster",
+     "horse": "Ruby Island",
+     "jockey": "Danny McMenamin",
+     "odds": "9/2",
+     "odds_dec": 5.5,
+     "field_size": 5,
+     "result_pos": null,
+     "result_txt": "U",
+     "result_status": "U",
+     "sp": "5/2",
+     "pp_places": 2,
+     "runners": 5,
+     "stake": 0.1,
+     "pp_mult": 0.0,
+     "return": 0.0,
+     "pnl": -0.1,
+     "result_class": "LOSE"
+    },
+    {
+     "time": "14:35",
+     "course": "Doncaster",
+     "horse": "High Dancer",
+     "jockey": "Danny McMenamin",
+     "odds": "5/1",
+     "odds_dec": 6.0,
+     "field_size": 7,
+     "result_pos": 3,
+     "result_txt": "3rd",
+     "result_status": "",
+     "sp": "9/2",
+     "pp_places": 2,
+     "runners": 7,
+     "stake": 0.1,
+     "pp_mult": 0.0,
+     "return": 0.0,
+     "pnl": -0.1,
+     "result_class": "LOSE"
+    },
+    {
+     "time": "14:48",
+     "course": "Kelso",
+     "horse": "Thorneylands",
+     "jockey": "Callum Bewley",
+     "odds": "9/1",
+     "odds_dec": 10.0,
+     "field_size": 7,
+     "result_pos": 2,
+     "result_txt": "2nd",
+     "result_status": "",
+     "sp": "11/2",
+     "pp_places": 2,
+     "runners": 7,
+     "stake": 0.1,
+     "pp_mult": 2.0444,
+     "return": 0.2,
+     "pnl": 0.1,
+     "result_class": "PLACE"
+    }
+   ]
+  },
+  {
+   "name": "Robert Cowell",
+   "slug": "robert-cowell",
+   "hot14": {
+    "rank": 5,
+    "wins": 3,
+    "runs": 9,
+    "strike": 0.33,
+    "strike_pct": 33.0
+   },
+   "runners": [
+    {
+     "time": "17:30",
+     "course": "Wolverhampton",
+     "horse": "Atticum",
+     "jockey": "Billy Loughnane",
+     "odds": "17/5",
+     "odds_dec": 4.4,
+     "field_size": 6,
+     "result_pos": 1,
+     "result_txt": "1st",
+     "result_status": "",
+     "sp": "3/1",
+     "pp_places": 2,
+     "runners": 6,
+     "stake": 0.1,
+     "pp_mult": 3.2,
+     "return": 0.32,
+     "pnl": 0.22,
+     "result_class": "WIN"
+    }
+   ]
+  },
+  {
+   "name": "Archie Watson",
+   "slug": "archie-watson",
+   "hot14": {
+    "rank": 3,
+    "wins": 2,
+    "runs": 6,
+    "strike": 0.33,
+    "strike_pct": 33.0
+   },
+   "runners": [
+    {
+     "time": "18:30",
+     "course": "Wolverhampton",
+     "horse": "Ezenli",
+     "jockey": "Luke Morris",
+     "odds": "14/5",
+     "odds_dec": 3.8,
+     "field_size": 5,
+     "result_pos": 3,
+     "result_txt": "3rd",
+     "result_status": "",
+     "sp": "10/3",
+     "pp_places": 2,
+     "runners": 5,
      "stake": 0.1,
      "pp_mult": 0.0,
      "return": 0.0,
@@ -180,6 +397,151 @@
    "result_class": "LOSE"
   },
   {
+   "time": "13:45",
+   "course": "Kelso",
+   "horse": "Gintime",
+   "jockey": "Ella McGarry",
+   "odds": "9/2",
+   "odds_dec": 5.5,
+   "field_size": 7,
+   "trainer": "Nicky Richards",
+   "trainer_slug": "nicky-richards",
+   "hot14": {
+    "rank": 4,
+    "wins": 3,
+    "runs": 9,
+    "strike": 0.33,
+    "strike_pct": 33.0
+   },
+   "result_pos": 1,
+   "result_txt": "1st",
+   "result_status": "",
+   "sp": "15/8",
+   "pp_places": 2,
+   "runners": 7,
+   "stake": 0.1,
+   "pp_mult": 2.3,
+   "return": 0.23,
+   "pnl": 0.13,
+   "result_class": "WIN"
+  },
+  {
+   "time": "14:05",
+   "course": "Doncaster",
+   "horse": "Ruby Island",
+   "jockey": "Danny McMenamin",
+   "odds": "9/2",
+   "odds_dec": 5.5,
+   "field_size": 5,
+   "trainer": "Nicky Richards",
+   "trainer_slug": "nicky-richards",
+   "hot14": {
+    "rank": 4,
+    "wins": 3,
+    "runs": 9,
+    "strike": 0.33,
+    "strike_pct": 33.0
+   },
+   "result_pos": null,
+   "result_txt": "U",
+   "result_status": "U",
+   "sp": "5/2",
+   "pp_places": 2,
+   "runners": 5,
+   "stake": 0.1,
+   "pp_mult": 0.0,
+   "return": 0.0,
+   "pnl": -0.1,
+   "result_class": "LOSE"
+  },
+  {
+   "time": "14:22",
+   "course": "Newbury",
+   "horse": "Laurens Bay",
+   "jockey": "Gavin Sheehan",
+   "odds": "7/1",
+   "odds_dec": 8.0,
+   "field_size": 5,
+   "trainer": "Jamie Snowden",
+   "trainer_slug": "jamie-snowden",
+   "hot14": {
+    "rank": 2,
+    "wins": 8,
+    "runs": 19,
+    "strike": 0.42,
+    "strike_pct": 42.0
+   },
+   "result_pos": 5,
+   "result_txt": "5th",
+   "result_status": "",
+   "sp": "5/2",
+   "pp_places": 2,
+   "runners": 5,
+   "stake": 0.1,
+   "pp_mult": 0.0,
+   "return": 0.0,
+   "pnl": -0.1,
+   "result_class": "LOSE"
+  },
+  {
+   "time": "14:35",
+   "course": "Doncaster",
+   "horse": "High Dancer",
+   "jockey": "Danny McMenamin",
+   "odds": "5/1",
+   "odds_dec": 6.0,
+   "field_size": 7,
+   "trainer": "Nicky Richards",
+   "trainer_slug": "nicky-richards",
+   "hot14": {
+    "rank": 4,
+    "wins": 3,
+    "runs": 9,
+    "strike": 0.33,
+    "strike_pct": 33.0
+   },
+   "result_pos": 3,
+   "result_txt": "3rd",
+   "result_status": "",
+   "sp": "9/2",
+   "pp_places": 2,
+   "runners": 7,
+   "stake": 0.1,
+   "pp_mult": 0.0,
+   "return": 0.0,
+   "pnl": -0.1,
+   "result_class": "LOSE"
+  },
+  {
+   "time": "14:48",
+   "course": "Kelso",
+   "horse": "Thorneylands",
+   "jockey": "Callum Bewley",
+   "odds": "9/1",
+   "odds_dec": 10.0,
+   "field_size": 7,
+   "trainer": "Nicky Richards",
+   "trainer_slug": "nicky-richards",
+   "hot14": {
+    "rank": 4,
+    "wins": 3,
+    "runs": 9,
+    "strike": 0.33,
+    "strike_pct": 33.0
+   },
+   "result_pos": 2,
+   "result_txt": "2nd",
+   "result_status": "",
+   "sp": "11/2",
+   "pp_places": 2,
+   "runners": 7,
+   "stake": 0.1,
+   "pp_mult": 2.0444,
+   "return": 0.2,
+   "pnl": 0.1,
+   "result_class": "PLACE"
+  },
+  {
    "time": "14:57",
    "course": "Newbury",
    "horse": "Smokehouse",
@@ -207,143 +569,6 @@
    "return": 1.04,
    "pnl": 0.94,
    "result_class": "WIN"
-  }
- ],
- "excluded": [
-  {
-   "time": "13:45",
-   "course": "Kelso",
-   "horse": "Gintime",
-   "jockey": "Ella McGarry",
-   "odds": "9/2",
-   "odds_dec": 5.5,
-   "field_size": 7,
-   "trainer": "Nicky Richards",
-   "trainer_slug": "nicky-richards",
-   "hot14": {
-    "rank": 4,
-    "wins": 3,
-    "runs": 9,
-    "strike": 0.33,
-    "strike_pct": 33.0
-   },
-   "exclude_reasons": [
-    "field"
-   ],
-   "result_pos": 1,
-   "result_txt": "1st",
-   "result_status": "",
-   "sp": "15/8",
-   "pp_places": 2,
-   "runners": 7
-  },
-  {
-   "time": "14:05",
-   "course": "Doncaster",
-   "horse": "Ruby Island",
-   "jockey": "Danny McMenamin",
-   "odds": "9/2",
-   "odds_dec": 5.5,
-   "field_size": 5,
-   "trainer": "Nicky Richards",
-   "trainer_slug": "nicky-richards",
-   "hot14": {
-    "rank": 4,
-    "wins": 3,
-    "runs": 9,
-    "strike": 0.33,
-    "strike_pct": 33.0
-   },
-   "exclude_reasons": [
-    "field"
-   ],
-   "result_pos": null,
-   "result_txt": "U",
-   "result_status": "U",
-   "sp": "5/2",
-   "pp_places": 2,
-   "runners": 5
-  },
-  {
-   "time": "14:22",
-   "course": "Newbury",
-   "horse": "Laurens Bay",
-   "jockey": "Gavin Sheehan",
-   "odds": "7/1",
-   "odds_dec": 8.0,
-   "field_size": 5,
-   "trainer": "Jamie Snowden",
-   "trainer_slug": "jamie-snowden",
-   "hot14": {
-    "rank": 2,
-    "wins": 8,
-    "runs": 19,
-    "strike": 0.42,
-    "strike_pct": 42.0
-   },
-   "exclude_reasons": [
-    "field"
-   ],
-   "result_pos": 5,
-   "result_txt": "5th",
-   "result_status": "",
-   "sp": "5/2",
-   "pp_places": 2,
-   "runners": 5
-  },
-  {
-   "time": "14:35",
-   "course": "Doncaster",
-   "horse": "High Dancer",
-   "jockey": "Danny McMenamin",
-   "odds": "5/1",
-   "odds_dec": 6.0,
-   "field_size": 7,
-   "trainer": "Nicky Richards",
-   "trainer_slug": "nicky-richards",
-   "hot14": {
-    "rank": 4,
-    "wins": 3,
-    "runs": 9,
-    "strike": 0.33,
-    "strike_pct": 33.0
-   },
-   "exclude_reasons": [
-    "field"
-   ],
-   "result_pos": 3,
-   "result_txt": "3rd",
-   "result_status": "",
-   "sp": "9/2",
-   "pp_places": 2,
-   "runners": 7
-  },
-  {
-   "time": "14:48",
-   "course": "Kelso",
-   "horse": "Thorneylands",
-   "jockey": "Callum Bewley",
-   "odds": "9/1",
-   "odds_dec": 10.0,
-   "field_size": 7,
-   "trainer": "Nicky Richards",
-   "trainer_slug": "nicky-richards",
-   "hot14": {
-    "rank": 4,
-    "wins": 3,
-    "runs": 9,
-    "strike": 0.33,
-    "strike_pct": 33.0
-   },
-   "exclude_reasons": [
-    "field"
-   ],
-   "result_pos": 2,
-   "result_txt": "2nd",
-   "result_status": "",
-   "sp": "11/2",
-   "pp_places": 2,
-   "runners": 7
   },
   {
    "time": "15:10",
@@ -362,15 +587,17 @@
     "strike": 0.43,
     "strike_pct": 43.0
    },
-   "exclude_reasons": [
-    "field"
-   ],
    "result_pos": 2,
    "result_txt": "2nd",
    "result_status": "",
    "sp": "3/1",
    "pp_places": 2,
-   "runners": 5
+   "runners": 5,
+   "stake": 0.1,
+   "pp_mult": 1.4333,
+   "return": 0.14,
+   "pnl": 0.04,
+   "result_class": "PLACE"
   },
   {
    "time": "15:30",
@@ -389,15 +616,17 @@
     "strike": 0.42,
     "strike_pct": 42.0
    },
-   "exclude_reasons": [
-    "field"
-   ],
    "result_pos": 11,
    "result_txt": "11th",
    "result_status": "",
    "sp": "5/2",
    "pp_places": 3,
-   "runners": 14
+   "runners": 14,
+   "stake": 0.1,
+   "pp_mult": 0.0,
+   "return": 0.0,
+   "pnl": -0.1,
+   "result_class": "LOSE"
   },
   {
    "time": "17:30",
@@ -416,15 +645,17 @@
     "strike": 0.33,
     "strike_pct": 33.0
    },
-   "exclude_reasons": [
-    "field"
-   ],
    "result_pos": 1,
    "result_txt": "1st",
    "result_status": "",
    "sp": "3/1",
    "pp_places": 2,
-   "runners": 6
+   "runners": 6,
+   "stake": 0.1,
+   "pp_mult": 3.2,
+   "return": 0.32,
+   "pnl": 0.22,
+   "result_class": "WIN"
   },
   {
    "time": "18:30",
@@ -443,31 +674,34 @@
     "strike": 0.33,
     "strike_pct": 33.0
    },
-   "exclude_reasons": [
-    "field"
-   ],
    "result_pos": 3,
    "result_txt": "3rd",
    "result_status": "",
    "sp": "10/3",
    "pp_places": 2,
-   "runners": 5
+   "runners": 5,
+   "stake": 0.1,
+   "pp_mult": 0.0,
+   "return": 0.0,
+   "pnl": -0.1,
+   "result_class": "LOSE"
   }
  ],
+ "excluded": [],
  "bank": {
-  "open": 9.8,
-  "now": 10.54,
-  "pl": 0.74,
+  "open": 10.06,
+  "now": 10.79,
+  "pl": 0.73,
   "stake": 0.1,
-  "staked": 0.3,
-  "returned": 1.04,
+  "staked": 1.2,
+  "returned": 1.93,
   "pending": 0,
-  "settled": 3,
-  "wins": 1,
-  "places": 0,
-  "losses": 2,
+  "settled": 12,
+  "wins": 3,
+  "places": 2,
+  "losses": 7,
   "start": "2026-12-28",
   "start_amt": 10.0,
-  "rule": "hot trainer + odds 2/1\u201325/1 + field 8\u201311 \u00b7 1% of opening bank per bet \u00b7 Bet365 Position Payout (single stake) \u00b7 2nd ~40% \u00b7 3rd ~20% \u00b7 4th 15%"
+  "rule": "hot trainer + odds 2/1\u201325/1 \u00b7 1% of opening bank per bet \u00b7 Bet365 Position Payout (single stake) \u00b7 2nd ~40% \u00b7 3rd ~20% \u00b7 4th 15%"
  }
 }

@@ -304,7 +304,7 @@
       : "Using the app bank — enter your own bank to set this day on this device (1% per bet recalculated).")}</div>
   <div class="bank-chips">
     ${chip(`1% = <b>${fsMoney(b.stake ?? b.open / 100)}</b> a bet`)}
-    ${chip(`odds 2.0–32.9 · field 8–11`)}
+    ${chip(`odds 2.0–32.9`)}
     ${chip(`single stake · 2nd ~40% · 3rd ~20%`)}
     ${chip(`staked ${fsMoney(b.staked || 0)}`)}
     ${b.returned != null ? chip(`returned ${fsMoney(b.returned || 0)}`) : ""}
@@ -319,7 +319,7 @@
   function renderPicks(day) {
     const picks = day.picks || [];
     if (!picks.length) {
-      return `<div class="empty"><h2>No qualifying bets today</h2><p>No hot-trainer runner meets the filter: snapshot odds 2.0–32.9 and an 8–11 runner field.</p></div>`;
+      return `<div class="empty"><h2>No qualifying bets today</h2><p>No hot-trainer runner meets the odds filter: snapshot odds 2.0–32.9 (no odds-on, no 33/1+).</p></div>`;
     }
     const items = picks.map((p) => {
       const odds = p.odds ? `<span class="odds" title="Snapshot odds">${esc(p.odds)}</span>` : "";
@@ -366,7 +366,7 @@
   function renderHotTrainers(day) {
     const trainers = (day.trainers || []).filter((t) => t.hot14);
     if (!trainers.length) {
-      return `<div class="empty"><h2>No qualifying trainers</h2><p>No hot trainer has a runner meeting the odds and field filter today.</p></div>`;
+      return `<div class="empty"><h2>No qualifying trainers</h2><p>No hot trainer has a runner meeting the odds filter today.</p></div>`;
     }
     const cards = trainers.map((t) => {
       const h = t.hot14;
@@ -391,12 +391,11 @@
   function renderExcluded(day) {
     const items = day.excluded || [];
     if (!items.length) {
-      return `<div class="empty"><h2>Nothing filtered out</h2><p>Every hot-trainer runner met the snapshot odds and field-size rules.</p></div>`;
+      return `<div class="empty"><h2>Nothing filtered out</h2><p>Every hot-trainer runner met the snapshot odds rule.</p></div>`;
     }
     const rows = items.map((e) => {
       const reasons = (e.exclude_reasons || []).map((r) => {
         if (r === "odds") return `odds ${esc(e.odds || "—")} (need 2.0–32.9)`;
-        if (r === "field") return `field ${e.field_size == null ? "?" : esc(e.field_size)} (need 8–11)`;
         return esc(r);
       }).join(" · ");
       const odds = e.odds ? `<span class="odds" title="Snapshot odds">${esc(e.odds)}</span>` : "";
@@ -415,7 +414,7 @@
   </div>
 </li>`;
     }).join("");
-    return `<div class="rule-strip" style="margin-bottom:10px"><b>Filtered out — not staked.</b> Hot-trainer runners excluded by the odds or field-size rule are shown here so nothing is hidden.</div><ol class="pick-list">${rows}</ol>`;
+    return `<div class="rule-strip" style="margin-bottom:10px"><b>Filtered out — not staked.</b> Hot-trainer runners excluded by the odds rule are shown here so nothing is hidden.</div><ol class="pick-list">${rows}</ol>`;
   }
 
   function renderContent(day) {
@@ -497,7 +496,7 @@
     <span class="chip"><b>${esc(withBets)}</b> trainer${withBets === 1 ? "" : "s"} with a bet</span>
   </div>
   <div class="rule-strip">
-    <b>Only filtered bets shown:</b> snapshot odds 2.0–32.9 (no odds-on, no 33/1+) · field 8–11 runners · hot trainer 33%+ with 2+ wins in 14 days.
+    <b>Only filtered bets shown:</b> snapshot odds 2.0–32.9 (no odds-on, no 33/1+) · hot trainer 33%+ with 2+ wins in 14 days.
     ${totalRunners != null && excluded > 0 ? ` <span>${excluded} of ${totalRunners} hot-trainer runner${totalRunners === 1 ? "" : "s"} filtered out today.</span>` : ""}
   </div>
 </section>

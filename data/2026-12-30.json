@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "generated": "2027-01-02T13:25:01+00:00",
+ "generated": "2027-01-02T13:29:00+00:00",
  "snapshot_fetched_at": "2026-12-30T05:00:01",
  "source": "horseracing.net/stats + /trainers",
  "rules": {
@@ -10,29 +10,60 @@
   "odds_min": 2.0,
   "odds_max": 33.0,
   "odds_source": "horseracing.net snapshot",
-  "field_min": 8,
-  "field_max": 11,
-  "filter": "hot trainer + odds 2/1-25/1 (2.0-32.9) + 8-11 runners",
+  "filter": "hot trainer + odds 2/1-25/1 (2.0-32.9)",
   "stake_pct": 0.01,
   "payout": "Bet365 Position Payout (single stake)"
  },
  "counts": {
   "hot14_33": 8,
-  "hot14_33_with_bets": 4,
-  "trainers": 4,
-  "picks": 4,
+  "hot14_33_with_bets": 7,
+  "trainers": 7,
+  "picks": 11,
   "runners_total": 17,
-  "excluded": 13,
+  "excluded": 6,
   "excluded_odds": 6,
-  "excluded_field": 7,
-  "staked": 0.44,
-  "returned": 1.14,
+  "excluded_field": 0,
+  "staked": 1.21,
+  "returned": 1.54,
   "pending": 0,
   "wins": 2,
-  "places": 0,
-  "losses": 2
+  "places": 3,
+  "losses": 6
  },
  "trainers": [
+  {
+   "name": "Chris Honour",
+   "slug": "chris-honour",
+   "hot14": {
+    "rank": 1,
+    "wins": 3,
+    "runs": 6,
+    "strike": 0.5,
+    "strike_pct": 50.0
+   },
+   "runners": [
+    {
+     "time": "14:35",
+     "course": "Taunton",
+     "horse": "Dalcassian Girl",
+     "jockey": "Jack Stenhouse",
+     "odds": "5/2",
+     "odds_dec": 3.5,
+     "field_size": 14,
+     "result_pos": 3,
+     "result_txt": "3rd",
+     "result_status": "",
+     "sp": "9/4",
+     "pp_places": 3,
+     "runners": 14,
+     "stake": 0.11,
+     "pp_mult": 0.6154,
+     "return": 0.07,
+     "pnl": -0.04,
+     "result_class": "PLACE"
+    }
+   ]
+  },
   {
    "name": "Jamie Snowden",
    "slug": "jamie-snowden",
@@ -44,6 +75,26 @@
     "strike_pct": 39.0
    },
    "runners": [
+    {
+     "time": "13:00",
+     "course": "Taunton",
+     "horse": "Skeeter Rock",
+     "jockey": "Isabelle Ryder",
+     "odds": "4/1",
+     "odds_dec": 5.0,
+     "field_size": 13,
+     "result_pos": 2,
+     "result_txt": "2nd",
+     "result_status": "",
+     "sp": "10/3",
+     "pp_places": 3,
+     "runners": 13,
+     "stake": 0.11,
+     "pp_mult": 1.3487,
+     "return": 0.15,
+     "pnl": 0.04,
+     "result_class": "PLACE"
+    },
     {
      "time": "14:18",
      "course": "Haydock",
@@ -63,6 +114,26 @@
      "return": 0.44,
      "pnl": 0.33,
      "result_class": "WIN"
+    },
+    {
+     "time": "14:53",
+     "course": "Haydock",
+     "horse": "Git Maker",
+     "jockey": "Gavin Sheehan",
+     "odds": "15/1",
+     "odds_dec": 16.0,
+     "field_size": 15,
+     "result_pos": null,
+     "result_txt": "U",
+     "result_status": "U",
+     "sp": "16/1",
+     "pp_places": 3,
+     "runners": 15,
+     "stake": 0.11,
+     "pp_mult": 0.0,
+     "return": 0.0,
+     "pnl": -0.11,
+     "result_class": "LOSE"
     }
    ]
   },
@@ -77,6 +148,26 @@
     "strike_pct": 38.0
    },
    "runners": [
+    {
+     "time": "14:53",
+     "course": "Haydock",
+     "horse": "House Of Habsburg",
+     "jockey": "Jack Tudor",
+     "odds": "11/2",
+     "odds_dec": 6.5,
+     "field_size": 15,
+     "result_pos": 4,
+     "result_txt": "4th",
+     "result_status": "",
+     "sp": "7/1",
+     "pp_places": 3,
+     "runners": 15,
+     "stake": 0.11,
+     "pp_mult": 0.0,
+     "return": 0.0,
+     "pnl": -0.11,
+     "result_class": "LOSE"
+    },
     {
      "time": "15:10",
      "course": "Taunton",
@@ -111,6 +202,26 @@
    },
    "runners": [
     {
+     "time": "16:55",
+     "course": "Newcastle",
+     "horse": "Packetofbiscuits",
+     "jockey": "Tyler Heard",
+     "odds": "20/1",
+     "odds_dec": 21.0,
+     "field_size": 12,
+     "result_pos": 8,
+     "result_txt": "8th",
+     "result_status": "",
+     "sp": "12/1",
+     "pp_places": 3,
+     "runners": 12,
+     "stake": 0.11,
+     "pp_mult": 0.0,
+     "return": 0.0,
+     "pnl": -0.11,
+     "result_class": "LOSE"
+    },
+    {
      "time": "17:25",
      "course": "Newcastle",
      "horse": "Saeculamation",
@@ -129,6 +240,39 @@
      "return": 0.0,
      "pnl": -0.11,
      "result_class": "LOSE"
+    }
+   ]
+  },
+  {
+   "name": "Richard Hobson",
+   "slug": "richard-hobson",
+   "hot14": {
+    "rank": 3,
+    "wins": 3,
+    "runs": 8,
+    "strike": 0.38,
+    "strike_pct": 38.0
+   },
+   "runners": [
+    {
+     "time": "14:53",
+     "course": "Haydock",
+     "horse": "Jupiter Des Bordes",
+     "jockey": "Charlie Price",
+     "odds": "11/2",
+     "odds_dec": 6.5,
+     "field_size": 15,
+     "result_pos": 2,
+     "result_txt": "2nd",
+     "result_status": "",
+     "sp": "9/2",
+     "pp_places": 3,
+     "runners": 15,
+     "stake": 0.11,
+     "pp_mult": 1.6571,
+     "return": 0.18,
+     "pnl": 0.07,
+     "result_class": "PLACE"
     }
    ]
   },
@@ -164,6 +308,39 @@
      "result_class": "WIN"
     }
    ]
+  },
+  {
+   "name": "Archie Watson",
+   "slug": "archie-watson",
+   "hot14": {
+    "rank": 8,
+    "wins": 2,
+    "runs": 6,
+    "strike": 0.33,
+    "strike_pct": 33.0
+   },
+   "runners": [
+    {
+     "time": "16:25",
+     "course": "Newcastle",
+     "horse": "Achromat",
+     "jockey": "Luke Morris",
+     "odds": "4/1",
+     "odds_dec": 5.0,
+     "field_size": 5,
+     "result_pos": 3,
+     "result_txt": "3rd",
+     "result_status": "",
+     "sp": "7/2",
+     "pp_places": 2,
+     "runners": 5,
+     "stake": 0.11,
+     "pp_mult": 0.0,
+     "return": 0.0,
+     "pnl": -0.11,
+     "result_class": "LOSE"
+    }
+   ]
   }
  ],
  "picks": [
@@ -197,6 +374,35 @@
    "result_class": "WIN"
   },
   {
+   "time": "13:00",
+   "course": "Taunton",
+   "horse": "Skeeter Rock",
+   "jockey": "Isabelle Ryder",
+   "odds": "4/1",
+   "odds_dec": 5.0,
+   "field_size": 13,
+   "trainer": "Jamie Snowden",
+   "trainer_slug": "jamie-snowden",
+   "hot14": {
+    "rank": 2,
+    "wins": 9,
+    "runs": 23,
+    "strike": 0.39,
+    "strike_pct": 39.0
+   },
+   "result_pos": 2,
+   "result_txt": "2nd",
+   "result_status": "",
+   "sp": "10/3",
+   "pp_places": 3,
+   "runners": 13,
+   "stake": 0.11,
+   "pp_mult": 1.3487,
+   "return": 0.15,
+   "pnl": 0.04,
+   "result_class": "PLACE"
+  },
+  {
    "time": "14:18",
    "course": "Haydock",
    "horse": "Senator",
@@ -226,6 +432,122 @@
    "result_class": "WIN"
   },
   {
+   "time": "14:35",
+   "course": "Taunton",
+   "horse": "Dalcassian Girl",
+   "jockey": "Jack Stenhouse",
+   "odds": "5/2",
+   "odds_dec": 3.5,
+   "field_size": 14,
+   "trainer": "Chris Honour",
+   "trainer_slug": "chris-honour",
+   "hot14": {
+    "rank": 1,
+    "wins": 3,
+    "runs": 6,
+    "strike": 0.5,
+    "strike_pct": 50.0
+   },
+   "result_pos": 3,
+   "result_txt": "3rd",
+   "result_status": "",
+   "sp": "9/4",
+   "pp_places": 3,
+   "runners": 14,
+   "stake": 0.11,
+   "pp_mult": 0.6154,
+   "return": 0.07,
+   "pnl": -0.04,
+   "result_class": "PLACE"
+  },
+  {
+   "time": "14:53",
+   "course": "Haydock",
+   "horse": "Git Maker",
+   "jockey": "Gavin Sheehan",
+   "odds": "15/1",
+   "odds_dec": 16.0,
+   "field_size": 15,
+   "trainer": "Jamie Snowden",
+   "trainer_slug": "jamie-snowden",
+   "hot14": {
+    "rank": 2,
+    "wins": 9,
+    "runs": 23,
+    "strike": 0.39,
+    "strike_pct": 39.0
+   },
+   "result_pos": null,
+   "result_txt": "U",
+   "result_status": "U",
+   "sp": "16/1",
+   "pp_places": 3,
+   "runners": 15,
+   "stake": 0.11,
+   "pp_mult": 0.0,
+   "return": 0.0,
+   "pnl": -0.11,
+   "result_class": "LOSE"
+  },
+  {
+   "time": "14:53",
+   "course": "Haydock",
+   "horse": "House Of Habsburg",
+   "jockey": "Jack Tudor",
+   "odds": "11/2",
+   "odds_dec": 6.5,
+   "field_size": 15,
+   "trainer": "Christian Williams",
+   "trainer_slug": "christian-williams",
+   "hot14": {
+    "rank": 5,
+    "wins": 3,
+    "runs": 8,
+    "strike": 0.38,
+    "strike_pct": 38.0
+   },
+   "result_pos": 4,
+   "result_txt": "4th",
+   "result_status": "",
+   "sp": "7/1",
+   "pp_places": 3,
+   "runners": 15,
+   "stake": 0.11,
+   "pp_mult": 0.0,
+   "return": 0.0,
+   "pnl": -0.11,
+   "result_class": "LOSE"
+  },
+  {
+   "time": "14:53",
+   "course": "Haydock",
+   "horse": "Jupiter Des Bordes",
+   "jockey": "Charlie Price",
+   "odds": "11/2",
+   "odds_dec": 6.5,
+   "field_size": 15,
+   "trainer": "Richard Hobson",
+   "trainer_slug": "richard-hobson",
+   "hot14": {
+    "rank": 3,
+    "wins": 3,
+    "runs": 8,
+    "strike": 0.38,
+    "strike_pct": 38.0
+   },
+   "result_pos": 2,
+   "result_txt": "2nd",
+   "result_status": "",
+   "sp": "9/2",
+   "pp_places": 3,
+   "runners": 15,
+   "stake": 0.11,
+   "pp_mult": 1.6571,
+   "return": 0.18,
+   "pnl": 0.07,
+   "result_class": "PLACE"
+  },
+  {
    "time": "15:10",
    "course": "Taunton",
    "horse": "Royal Time",
@@ -248,6 +570,64 @@
    "sp": "15/2",
    "pp_places": 3,
    "runners": 10,
+   "stake": 0.11,
+   "pp_mult": 0.0,
+   "return": 0.0,
+   "pnl": -0.11,
+   "result_class": "LOSE"
+  },
+  {
+   "time": "16:25",
+   "course": "Newcastle",
+   "horse": "Achromat",
+   "jockey": "Luke Morris",
+   "odds": "4/1",
+   "odds_dec": 5.0,
+   "field_size": 5,
+   "trainer": "Archie Watson",
+   "trainer_slug": "archie-watson",
+   "hot14": {
+    "rank": 8,
+    "wins": 2,
+    "runs": 6,
+    "strike": 0.33,
+    "strike_pct": 33.0
+   },
+   "result_pos": 3,
+   "result_txt": "3rd",
+   "result_status": "",
+   "sp": "7/2",
+   "pp_places": 2,
+   "runners": 5,
+   "stake": 0.11,
+   "pp_mult": 0.0,
+   "return": 0.0,
+   "pnl": -0.11,
+   "result_class": "LOSE"
+  },
+  {
+   "time": "16:55",
+   "course": "Newcastle",
+   "horse": "Packetofbiscuits",
+   "jockey": "Tyler Heard",
+   "odds": "20/1",
+   "odds_dec": 21.0,
+   "field_size": 12,
+   "trainer": "John Mackie",
+   "trainer_slug": "john-mackie",
+   "hot14": {
+    "rank": 4,
+    "wins": 3,
+    "runs": 8,
+    "strike": 0.38,
+    "strike_pct": 38.0
+   },
+   "result_pos": 8,
+   "result_txt": "8th",
+   "result_status": "",
+   "sp": "12/1",
+   "pp_places": 3,
+   "runners": 12,
    "stake": 0.11,
    "pp_mult": 0.0,
    "return": 0.0,
@@ -303,8 +683,7 @@
     "strike_pct": 38.0
    },
    "exclude_reasons": [
-    "odds",
-    "field"
+    "odds"
    ],
    "result_pos": 12,
    "result_txt": "12th",
@@ -331,8 +710,7 @@
     "strike_pct": 38.0
    },
    "exclude_reasons": [
-    "odds",
-    "field"
+    "odds"
    ],
    "result_pos": 11,
    "result_txt": "11th",
@@ -359,40 +737,12 @@
     "strike_pct": 33.0
    },
    "exclude_reasons": [
-    "odds",
-    "field"
+    "odds"
    ],
    "result_pos": null,
    "result_txt": "NR",
    "result_status": "NR",
    "sp": "14/1",
-   "pp_places": 3,
-   "runners": 13
-  },
-  {
-   "time": "13:00",
-   "course": "Taunton",
-   "horse": "Skeeter Rock",
-   "jockey": "Isabelle Ryder",
-   "odds": "4/1",
-   "odds_dec": 5.0,
-   "field_size": 13,
-   "trainer": "Jamie Snowden",
-   "trainer_slug": "jamie-snowden",
-   "hot14": {
-    "rank": 2,
-    "wins": 9,
-    "runs": 23,
-    "strike": 0.39,
-    "strike_pct": 39.0
-   },
-   "exclude_reasons": [
-    "field"
-   ],
-   "result_pos": 2,
-   "result_txt": "2nd",
-   "result_status": "",
-   "sp": "10/3",
    "pp_places": 3,
    "runners": 13
   },
@@ -414,8 +764,7 @@
     "strike_pct": 38.0
    },
    "exclude_reasons": [
-    "odds",
-    "field"
+    "odds"
    ],
    "result_pos": 3,
    "result_txt": "3rd",
@@ -442,8 +791,7 @@
     "strike_pct": 39.0
    },
    "exclude_reasons": [
-    "odds",
-    "field"
+    "odds"
    ],
    "result_pos": null,
    "result_txt": "U",
@@ -451,87 +799,6 @@
    "sp": "80/1",
    "pp_places": 2,
    "runners": 6
-  },
-  {
-   "time": "14:35",
-   "course": "Taunton",
-   "horse": "Dalcassian Girl",
-   "jockey": "Jack Stenhouse",
-   "odds": "5/2",
-   "odds_dec": 3.5,
-   "field_size": 14,
-   "trainer": "Chris Honour",
-   "trainer_slug": "chris-honour",
-   "hot14": {
-    "rank": 1,
-    "wins": 3,
-    "runs": 6,
-    "strike": 0.5,
-    "strike_pct": 50.0
-   },
-   "exclude_reasons": [
-    "field"
-   ],
-   "result_pos": 3,
-   "result_txt": "3rd",
-   "result_status": "",
-   "sp": "9/4",
-   "pp_places": 3,
-   "runners": 14
-  },
-  {
-   "time": "14:53",
-   "course": "Haydock",
-   "horse": "Git Maker",
-   "jockey": "Gavin Sheehan",
-   "odds": "15/1",
-   "odds_dec": 16.0,
-   "field_size": 15,
-   "trainer": "Jamie Snowden",
-   "trainer_slug": "jamie-snowden",
-   "hot14": {
-    "rank": 2,
-    "wins": 9,
-    "runs": 23,
-    "strike": 0.39,
-    "strike_pct": 39.0
-   },
-   "exclude_reasons": [
-    "field"
-   ],
-   "result_pos": null,
-   "result_txt": "U",
-   "result_status": "U",
-   "sp": "16/1",
-   "pp_places": 3,
-   "runners": 15
-  },
-  {
-   "time": "14:53",
-   "course": "Haydock",
-   "horse": "House Of Habsburg",
-   "jockey": "Jack Tudor",
-   "odds": "11/2",
-   "odds_dec": 6.5,
-   "field_size": 15,
-   "trainer": "Christian Williams",
-   "trainer_slug": "christian-williams",
-   "hot14": {
-    "rank": 5,
-    "wins": 3,
-    "runs": 8,
-    "strike": 0.38,
-    "strike_pct": 38.0
-   },
-   "exclude_reasons": [
-    "field"
-   ],
-   "result_pos": 4,
-   "result_txt": "4th",
-   "result_status": "",
-   "sp": "7/1",
-   "pp_places": 3,
-   "runners": 15
   },
   {
    "time": "14:53",
@@ -551,8 +818,7 @@
     "strike_pct": 38.0
    },
    "exclude_reasons": [
-    "odds",
-    "field"
+    "odds"
    ],
    "result_pos": null,
    "result_txt": "U",
@@ -560,103 +826,22 @@
    "sp": "40/1",
    "pp_places": 3,
    "runners": 15
-  },
-  {
-   "time": "14:53",
-   "course": "Haydock",
-   "horse": "Jupiter Des Bordes",
-   "jockey": "Charlie Price",
-   "odds": "11/2",
-   "odds_dec": 6.5,
-   "field_size": 15,
-   "trainer": "Richard Hobson",
-   "trainer_slug": "richard-hobson",
-   "hot14": {
-    "rank": 3,
-    "wins": 3,
-    "runs": 8,
-    "strike": 0.38,
-    "strike_pct": 38.0
-   },
-   "exclude_reasons": [
-    "field"
-   ],
-   "result_pos": 2,
-   "result_txt": "2nd",
-   "result_status": "",
-   "sp": "9/2",
-   "pp_places": 3,
-   "runners": 15
-  },
-  {
-   "time": "16:25",
-   "course": "Newcastle",
-   "horse": "Achromat",
-   "jockey": "Luke Morris",
-   "odds": "4/1",
-   "odds_dec": 5.0,
-   "field_size": 5,
-   "trainer": "Archie Watson",
-   "trainer_slug": "archie-watson",
-   "hot14": {
-    "rank": 8,
-    "wins": 2,
-    "runs": 6,
-    "strike": 0.33,
-    "strike_pct": 33.0
-   },
-   "exclude_reasons": [
-    "field"
-   ],
-   "result_pos": 3,
-   "result_txt": "3rd",
-   "result_status": "",
-   "sp": "7/2",
-   "pp_places": 2,
-   "runners": 5
-  },
-  {
-   "time": "16:55",
-   "course": "Newcastle",
-   "horse": "Packetofbiscuits",
-   "jockey": "Tyler Heard",
-   "odds": "20/1",
-   "odds_dec": 21.0,
-   "field_size": 12,
-   "trainer": "John Mackie",
-   "trainer_slug": "john-mackie",
-   "hot14": {
-    "rank": 4,
-    "wins": 3,
-    "runs": 8,
-    "strike": 0.38,
-    "strike_pct": 38.0
-   },
-   "exclude_reasons": [
-    "field"
-   ],
-   "result_pos": 8,
-   "result_txt": "8th",
-   "result_status": "",
-   "sp": "12/1",
-   "pp_places": 3,
-   "runners": 12
   }
  ],
  "bank": {
-  "open": 10.54,
-  "now": 11.24,
-  "pl": 0.7,
+  "open": 10.79,
+  "now": 11.12,
+  "pl": 0.33,
   "stake": 0.11,
-  "staked": 0.44,
-  "returned": 1.14,
+  "staked": 1.21,
+  "returned": 1.54,
   "pending": 0,
-  "settled": 4,
+  "settled": 11,
   "wins": 2,
-  "places": 0,
-  "losses": 2,
+  "places": 3,
+  "losses": 6,
   "start": "2026-12-28",
   "start_amt": 10.0,
-  "rule": "hot trainer + odds 2/1\u201325/1 + field 8\u201311 \u00b7 1% of opening bank per bet \u00b7 Bet365 Position Payout (single stake) \u00b7 2nd ~40% \u00b7 3rd ~20% \u00b7 4th 15%"
+  "rule": "hot trainer + odds 2/1\u201325/1 \u00b7 1% of opening bank per bet \u00b7 Bet365 Position Payout (single stake) \u00b7 2nd ~40% \u00b7 3rd ~20% \u00b7 4th 15%"
  }
 }

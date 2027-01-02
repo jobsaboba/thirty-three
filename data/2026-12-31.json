@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "generated": "2027-01-02T13:25:01+00:00",
+ "generated": "2027-01-02T13:29:00+00:00",
  "snapshot_fetched_at": "2026-12-31T05:00:02",
  "source": "horseracing.net/stats + /trainers",
  "rules": {
@@ -10,29 +10,60 @@
   "odds_min": 2.0,
   "odds_max": 33.0,
   "odds_source": "horseracing.net snapshot",
-  "field_min": 8,
-  "field_max": 11,
-  "filter": "hot trainer + odds 2/1-25/1 (2.0-32.9) + 8-11 runners",
+  "filter": "hot trainer + odds 2/1-25/1 (2.0-32.9)",
   "stake_pct": 0.01,
   "payout": "Bet365 Position Payout (single stake)"
  },
  "counts": {
   "hot14_33": 8,
-  "hot14_33_with_bets": 3,
-  "trainers": 3,
-  "picks": 4,
+  "hot14_33_with_bets": 7,
+  "trainers": 7,
+  "picks": 10,
   "runners_total": 13,
-  "excluded": 9,
+  "excluded": 3,
   "excluded_odds": 3,
-  "excluded_field": 6,
-  "staked": 0.44,
+  "excluded_field": 0,
+  "staked": 1.1,
   "returned": 0.16,
   "pending": 0,
   "wins": 1,
   "places": 0,
-  "losses": 3
+  "losses": 9
  },
  "trainers": [
+  {
+   "name": "Simon Crisford",
+   "slug": "simon-crisford",
+   "hot14": {
+    "rank": 2,
+    "wins": 2,
+    "runs": 3,
+    "strike": 0.67,
+    "strike_pct": 67.0
+   },
+   "runners": [
+    {
+     "time": "15:10",
+     "course": "Lingfield",
+     "horse": "Colonnade",
+     "jockey": "Billy Loughnane",
+     "odds": "4/1",
+     "odds_dec": 5.0,
+     "field_size": 7,
+     "result_pos": 4,
+     "result_txt": "4th",
+     "result_status": "",
+     "sp": "11/4",
+     "pp_places": 2,
+     "runners": 7,
+     "stake": 0.11,
+     "pp_mult": 0.0,
+     "return": 0.0,
+     "pnl": -0.11,
+     "result_class": "LOSE"
+    }
+   ]
+  },
   {
    "name": "Ed Dunlop",
    "slug": "ed-dunlop",
@@ -44,6 +75,26 @@
     "strike_pct": 50.0
    },
    "runners": [
+    {
+     "time": "11:10",
+     "course": "Lingfield",
+     "horse": "Chapman's Peak",
+     "jockey": "Kieran Shoemark",
+     "odds": "8/1",
+     "odds_dec": 9.0,
+     "field_size": 12,
+     "result_pos": 4,
+     "result_txt": "4th",
+     "result_status": "",
+     "sp": "8/1",
+     "pp_places": 3,
+     "runners": 12,
+     "stake": 0.11,
+     "pp_mult": 0.0,
+     "return": 0.0,
+     "pnl": -0.11,
+     "result_class": "LOSE"
+    },
     {
      "time": "12:50",
      "course": "Lingfield",
@@ -120,6 +171,125 @@
    ]
   },
   {
+   "name": "Robert Cowell",
+   "slug": "robert-cowell",
+   "hot14": {
+    "rank": 5,
+    "wins": 4,
+    "runs": 9,
+    "strike": 0.44,
+    "strike_pct": 44.0
+   },
+   "runners": [
+    {
+     "time": "12:15",
+     "course": "Lingfield",
+     "horse": "Seven Questions",
+     "jockey": "Billy Loughnane",
+     "odds": "9/4",
+     "odds_dec": 3.25,
+     "field_size": 6,
+     "result_pos": 4,
+     "result_txt": "4th",
+     "result_status": "",
+     "sp": "11/8",
+     "pp_places": 2,
+     "runners": 6,
+     "stake": 0.11,
+     "pp_mult": 0.0,
+     "return": 0.0,
+     "pnl": -0.11,
+     "result_class": "LOSE"
+    }
+   ]
+  },
+  {
+   "name": "Chris Honour",
+   "slug": "chris-honour",
+   "hot14": {
+    "rank": 6,
+    "wins": 3,
+    "runs": 7,
+    "strike": 0.43,
+    "strike_pct": 43.0
+   },
+   "runners": [
+    {
+     "time": "15:00",
+     "course": "Warwick",
+     "horse": "Moorefields",
+     "jockey": "Bryan Carver",
+     "odds": "15/1",
+     "odds_dec": 16.0,
+     "field_size": 12,
+     "result_pos": null,
+     "result_txt": "U",
+     "result_status": "U",
+     "sp": "12/1",
+     "pp_places": 3,
+     "runners": 12,
+     "stake": 0.11,
+     "pp_mult": 0.0,
+     "return": 0.0,
+     "pnl": -0.11,
+     "result_class": "LOSE"
+    }
+   ]
+  },
+  {
+   "name": "Jamie Snowden",
+   "slug": "jamie-snowden",
+   "hot14": {
+    "rank": 7,
+    "wins": 10,
+    "runs": 25,
+    "strike": 0.4,
+    "strike_pct": 40.0
+   },
+   "runners": [
+    {
+     "time": "12:30",
+     "course": "Uttoxeter",
+     "horse": "Treasure Born",
+     "jockey": "Jonathan Burke",
+     "odds": "23/1",
+     "odds_dec": 24.0,
+     "field_size": 6,
+     "result_pos": 4,
+     "result_txt": "4th",
+     "result_status": "",
+     "sp": "50/1",
+     "pp_places": 2,
+     "runners": 6,
+     "stake": 0.11,
+     "pp_mult": 0.0,
+     "return": 0.0,
+     "pnl": -0.11,
+     "result_class": "LOSE"
+    },
+    {
+     "time": "12:40",
+     "course": "Warwick",
+     "horse": "Madeforlovingyou",
+     "jockey": "Gavin Sheehan",
+     "odds": "16/5",
+     "odds_dec": 4.2,
+     "field_size": 18,
+     "result_pos": null,
+     "result_txt": "U",
+     "result_status": "U",
+     "sp": "9/2",
+     "pp_places": 3,
+     "runners": 18,
+     "stake": 0.11,
+     "pp_mult": 0.0,
+     "return": 0.0,
+     "pnl": -0.11,
+     "result_class": "LOSE"
+    }
+   ]
+  },
+  {
    "name": "Roger Teal",
    "slug": "roger-teal",
    "hot14": {
@@ -154,6 +324,122 @@
   }
  ],
  "picks": [
+  {
+   "time": "11:10",
+   "course": "Lingfield",
+   "horse": "Chapman's Peak",
+   "jockey": "Kieran Shoemark",
+   "odds": "8/1",
+   "odds_dec": 9.0,
+   "field_size": 12,
+   "trainer": "Ed Dunlop",
+   "trainer_slug": "ed-dunlop",
+   "hot14": {
+    "rank": 3,
+    "wins": 2,
+    "runs": 4,
+    "strike": 0.5,
+    "strike_pct": 50.0
+   },
+   "result_pos": 4,
+   "result_txt": "4th",
+   "result_status": "",
+   "sp": "8/1",
+   "pp_places": 3,
+   "runners": 12,
+   "stake": 0.11,
+   "pp_mult": 0.0,
+   "return": 0.0,
+   "pnl": -0.11,
+   "result_class": "LOSE"
+  },
+  {
+   "time": "12:15",
+   "course": "Lingfield",
+   "horse": "Seven Questions",
+   "jockey": "Billy Loughnane",
+   "odds": "9/4",
+   "odds_dec": 3.25,
+   "field_size": 6,
+   "trainer": "Robert Cowell",
+   "trainer_slug": "robert-cowell",
+   "hot14": {
+    "rank": 5,
+    "wins": 4,
+    "runs": 9,
+    "strike": 0.44,
+    "strike_pct": 44.0
+   },
+   "result_pos": 4,
+   "result_txt": "4th",
+   "result_status": "",
+   "sp": "11/8",
+   "pp_places": 2,
+   "runners": 6,
+   "stake": 0.11,
+   "pp_mult": 0.0,
+   "return": 0.0,
+   "pnl": -0.11,
+   "result_class": "LOSE"
+  },
+  {
+   "time": "12:30",
+   "course": "Uttoxeter",
+   "horse": "Treasure Born",
+   "jockey": "Jonathan Burke",
+   "odds": "23/1",
+   "odds_dec": 24.0,
+   "field_size": 6,
+   "trainer": "Jamie Snowden",
+   "trainer_slug": "jamie-snowden",
+   "hot14": {
+    "rank": 7,
+    "wins": 10,
+    "runs": 25,
+    "strike": 0.4,
+    "strike_pct": 40.0
+   },
+   "result_pos": 4,
+   "result_txt": "4th",
+   "result_status": "",
+   "sp": "50/1",
+   "pp_places": 2,
+   "runners": 6,
+   "stake": 0.11,
+   "pp_mult": 0.0,
+   "return": 0.0,
+   "pnl": -0.11,
+   "result_class": "LOSE"
+  },
+  {
+   "time": "12:40",
+   "course": "Warwick",
+   "horse": "Madeforlovingyou",
+   "jockey": "Gavin Sheehan",
+   "odds": "16/5",
+   "odds_dec": 4.2,
+   "field_size": 18,
+   "trainer": "Jamie Snowden",
+   "trainer_slug": "jamie-snowden",
+   "hot14": {
+    "rank": 7,
+    "wins": 10,
+    "runs": 25,
+    "strike": 0.4,
+    "strike_pct": 40.0
+   },
+   "result_pos": null,
+   "result_txt": "U",
+   "result_status": "U",
+   "sp": "9/2",
+   "pp_places": 3,
+   "runners": 18,
+   "stake": 0.11,
+   "pp_mult": 0.0,
+   "return": 0.0,
+   "pnl": -0.11,
+   "result_class": "LOSE"
+  },
   {
    "time": "12:50",
    "course": "Lingfield",
@@ -269,36 +555,67 @@
    "return": 0.16,
    "pnl": 0.05,
    "result_class": "WIN"
-  }
- ],
- "excluded": [
+  },
   {
-   "time": "11:10",
-   "course": "Lingfield",
-   "horse": "Chapman's Peak",
-   "jockey": "Kieran Shoemark",
-   "odds": "8/1",
-   "odds_dec": 9.0,
+   "time": "15:00",
+   "course": "Warwick",
+   "horse": "Moorefields",
+   "jockey": "Bryan Carver",
+   "odds": "15/1",
+   "odds_dec": 16.0,
    "field_size": 12,
-   "trainer": "Ed Dunlop",
-   "trainer_slug": "ed-dunlop",
+   "trainer": "Chris Honour",
+   "trainer_slug": "chris-honour",
    "hot14": {
-    "rank": 3,
-    "wins": 2,
-    "runs": 4,
-    "strike": 0.5,
-    "strike_pct": 50.0
+    "rank": 6,
+    "wins": 3,
+    "runs": 7,
+    "strike": 0.43,
+    "strike_pct": 43.0
    },
-   "exclude_reasons": [
-    "field"
-   ],
+   "result_pos": null,
+   "result_txt": "U",
+   "result_status": "U",
+   "sp": "12/1",
+   "pp_places": 3,
+   "runners": 12,
+   "stake": 0.11,
+   "pp_mult": 0.0,
+   "return": 0.0,
+   "pnl": -0.11,
+   "result_class": "LOSE"
+  },
+  {
+   "time": "15:10",
+   "course": "Lingfield",
+   "horse": "Colonnade",
+   "jockey": "Billy Loughnane",
+   "odds": "4/1",
+   "odds_dec": 5.0,
+   "field_size": 7,
+   "trainer": "Simon Crisford",
+   "trainer_slug": "simon-crisford",
+   "hot14": {
+    "rank": 2,
+    "wins": 2,
+    "runs": 3,
+    "strike": 0.67,
+    "strike_pct": 67.0
+   },
    "result_pos": 4,
    "result_txt": "4th",
    "result_status": "",
-   "sp": "8/1",
-   "pp_places": 3,
-   "runners": 12
-  },
+   "sp": "11/4",
+   "pp_places": 2,
+   "runners": 7,
+   "stake": 0.11,
+   "pp_mult": 0.0,
+   "return": 0.0,
+   "pnl": -0.11,
+   "result_class": "LOSE"
+  }
+ ],
+ "excluded": [
   {
    "time": "11:40",
    "course": "Lingfield",
@@ -327,60 +644,6 @@
    "runners": 8
   },
   {
-   "time": "12:15",
-   "course": "Lingfield",
-   "horse": "Seven Questions",
-   "jockey": "Billy Loughnane",
-   "odds": "9/4",
-   "odds_dec": 3.25,
-   "field_size": 6,
-   "trainer": "Robert Cowell",
-   "trainer_slug": "robert-cowell",
-   "hot14": {
-    "rank": 5,
-    "wins": 4,
-    "runs": 9,
-    "strike": 0.44,
-    "strike_pct": 44.0
-   },
-   "exclude_reasons": [
-    "field"
-   ],
-   "result_pos": 4,
-   "result_txt": "4th",
-   "result_status": "",
-   "sp": "11/8",
-   "pp_places": 2,
-   "runners": 6
-  },
-  {
-   "time": "12:30",
-   "course": "Uttoxeter",
-   "horse": "Treasure Born",
-   "jockey": "Jonathan Burke",
-   "odds": "23/1",
-   "odds_dec": 24.0,
-   "field_size": 6,
-   "trainer": "Jamie Snowden",
-   "trainer_slug": "jamie-snowden",
-   "hot14": {
-    "rank": 7,
-    "wins": 10,
-    "runs": 25,
-    "strike": 0.4,
-    "strike_pct": 40.0
-   },
-   "exclude_reasons": [
-    "field"
-   ],
-   "result_pos": 4,
-   "result_txt": "4th",
-   "result_status": "",
-   "sp": "50/1",
-   "pp_places": 2,
-   "runners": 6
-  },
-  {
    "time": "12:40",
    "course": "Warwick",
    "horse": "Hotter Than Dubai",
@@ -398,40 +661,12 @@
     "strike_pct": 43.0
    },
    "exclude_reasons": [
-    "odds",
-    "field"
+    "odds"
    ],
    "result_pos": null,
    "result_txt": "U",
    "result_status": "U",
    "sp": "40/1",
-   "pp_places": 3,
-   "runners": 18
-  },
-  {
-   "time": "12:40",
-   "course": "Warwick",
-   "horse": "Madeforlovingyou",
-   "jockey": "Gavin Sheehan",
-   "odds": "16/5",
-   "odds_dec": 4.2,
-   "field_size": 18,
-   "trainer": "Jamie Snowden",
-   "trainer_slug": "jamie-snowden",
-   "hot14": {
-    "rank": 7,
-    "wins": 10,
-    "runs": 25,
-    "strike": 0.4,
-    "strike_pct": 40.0
-   },
-   "exclude_reasons": [
-    "field"
-   ],
-   "result_pos": null,
-   "result_txt": "U",
-   "result_status": "U",
-   "sp": "9/2",
    "pp_places": 3,
    "runners": 18
   },
@@ -453,8 +688,7 @@
     "strike_pct": 100.0
    },
    "exclude_reasons": [
-    "odds",
-    "field"
+    "odds"
    ],
    "result_pos": null,
    "result_txt": "NR",
@@ -462,76 +696,22 @@
    "sp": "14/1",
    "pp_places": 3,
    "runners": 12
-  },
-  {
-   "time": "15:00",
-   "course": "Warwick",
-   "horse": "Moorefields",
-   "jockey": "Bryan Carver",
-   "odds": "15/1",
-   "odds_dec": 16.0,
-   "field_size": 12,
-   "trainer": "Chris Honour",
-   "trainer_slug": "chris-honour",
-   "hot14": {
-    "rank": 6,
-    "wins": 3,
-    "runs": 7,
-    "strike": 0.43,
-    "strike_pct": 43.0
-   },
-   "exclude_reasons": [
-    "field"
-   ],
-   "result_pos": null,
-   "result_txt": "U",
-   "result_status": "U",
-   "sp": "12/1",
-   "pp_places": 3,
-   "runners": 12
-  },
-  {
-   "time": "15:10",
-   "course": "Lingfield",
-   "horse": "Colonnade",
-   "jockey": "Billy Loughnane",
-   "odds": "4/1",
-   "odds_dec": 5.0,
-   "field_size": 7,
-   "trainer": "Simon Crisford",
-   "trainer_slug": "simon-crisford",
-   "hot14": {
-    "rank": 2,
-    "wins": 2,
-    "runs": 3,
-    "strike": 0.67,
-    "strike_pct": 67.0
-   },
-   "exclude_reasons": [
-    "field"
-   ],
-   "result_pos": 4,
-   "result_txt": "4th",
-   "result_status": "",
-   "sp": "11/4",
-   "pp_places": 2,
-   "runners": 7
   }
  ],
  "bank": {
-  "open": 11.24,
-  "now": 10.96,
-  "pl": -0.28,
+  "open": 11.12,
+  "now": 10.18,
+  "pl": -0.94,
   "stake": 0.11,
-  "staked": 0.44,
+  "staked": 1.1,
   "returned": 0.16,
   "pending": 0,
-  "settled": 4,
+  "settled": 10,
   "wins": 1,
   "places": 0,
-  "losses": 3,
+  "losses": 9,
   "start": "2026-12-28",
   "start_amt": 10.0,
-  "rule": "hot trainer + odds 2/1\u201325/1 + field 8\u201311 \u00b7 1% of opening bank per bet \u00b7 Bet365 Position Payout (single stake) \u00b7 2nd ~40% \u00b7 3rd ~20% \u00b7 4th 15%"
+  "rule": "hot trainer + odds 2/1\u201325/1 \u00b7 1% of opening bank per bet \u00b7 Bet365 Position Payout (single stake) \u00b7 2nd ~40% \u00b7 3rd ~20% \u00b7 4th 15%"
  }
 }

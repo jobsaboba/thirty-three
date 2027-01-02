@@ -9,8 +9,8 @@ A runner is shown and staked only when all three apply:
 1. **Hot trainer:** 33%+ strike rate and at least 2 wins in the last 14 days.
 2. **Odds:** snapshot odds from **2.0 to 32.9** (no odds-on / under Evs, and no
    33/1 or bigger).
-3. **Field size:** **8–11 runners** (active runners from the racecard, after
-   non-runners).
+
+Field-size filter removed (January 2027) — all declared field sizes are now included.
 
 This is the rule that tested positively over 2017–2026 in the 10-year
 reconstruction (`../racing-scripts/T33_BACKTEST.md`): +9.9% PP ROI over 14,018
