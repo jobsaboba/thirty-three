@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "generated": "2027-01-02T14:00:04+00:00",
+ "generated": "2027-01-02T14:40:05+00:00",
  "snapshot_fetched_at": "2027-01-02T05:00:03",
  "source": "horseracing.net/stats + /trainers",
  "rules": {
@@ -25,11 +25,11 @@
   "excluded_field": 0,
   "added_from_racecard": 0,
   "staked": 1.4,
-  "returned": 0.76,
-  "pending": 9,
+  "returned": 0.85,
+  "pending": 7,
   "wins": 1,
-  "places": 0,
-  "losses": 4
+  "places": 1,
+  "losses": 5
  },
  "trainers": [
   {
@@ -150,17 +150,17 @@
      "odds": "7/1",
      "odds_dec": 8.0,
      "field_size": 9,
-     "result_pos": null,
-     "result_txt": "",
+     "result_pos": 3,
+     "result_txt": "3rd",
      "result_status": "",
-     "sp": "",
-     "pp_places": null,
-     "runners": null,
+     "sp": "9/2",
+     "pp_places": 3,
+     "runners": 9,
      "stake": 0.1,
-     "pp_mult": null,
-     "return": null,
-     "pnl": null,
-     "result_class": ""
+     "pp_mult": 0.8857,
+     "return": 0.09,
+     "pnl": -0.01,
+     "result_class": "PLACE"
     },
     {
      "time": "18:30",
@@ -203,17 +203,17 @@
      "odds": "5/2",
      "odds_dec": 3.5,
      "field_size": 11,
-     "result_pos": null,
-     "result_txt": "",
+     "result_pos": 8,
+     "result_txt": "8th",
      "result_status": "",
-     "sp": "",
-     "pp_places": null,
-     "runners": null,
+     "sp": "5/2",
+     "pp_places": 3,
+     "runners": 10,
      "stake": 0.1,
-     "pp_mult": null,
-     "return": null,
-     "pnl": null,
-     "result_class": ""
+     "pp_mult": 0.0,
+     "return": 0.0,
+     "pnl": -0.1,
+     "result_class": "LOSE"
     }
    ]
   },
@@ -567,17 +567,17 @@
     "strike": 0.4,
     "strike_pct": 40.0
    },
-   "result_pos": null,
-   "result_txt": "",
+   "result_pos": 3,
+   "result_txt": "3rd",
    "result_status": "",
-   "sp": "",
-   "pp_places": null,
-   "runners": null,
+   "sp": "9/2",
+   "pp_places": 3,
+   "runners": 9,
    "stake": 0.1,
-   "pp_mult": null,
-   "return": null,
-   "pnl": null,
-   "result_class": ""
+   "pp_mult": 0.8857,
+   "return": 0.09,
+   "pnl": -0.01,
+   "result_class": "PLACE"
   },
   {
    "time": "14:27",
@@ -596,17 +596,17 @@
     "strike": 0.4,
     "strike_pct": 40.0
    },
-   "result_pos": null,
-   "result_txt": "",
+   "result_pos": 8,
+   "result_txt": "8th",
    "result_status": "",
-   "sp": "",
-   "pp_places": null,
-   "runners": null,
+   "sp": "5/2",
+   "pp_places": 3,
+   "runners": 10,
    "stake": 0.1,
-   "pp_mult": null,
-   "return": null,
-   "pnl": null,
-   "result_class": ""
+   "pp_mult": 0.0,
+   "return": 0.0,
+   "pnl": -0.1,
+   "result_class": "LOSE"
   },
   {
    "time": "14:45",
@@ -833,12 +833,12 @@
    "exclude_reasons": [
     "odds"
    ],
-   "result_pos": null,
-   "result_txt": "",
+   "result_pos": 4,
+   "result_txt": "4th",
    "result_status": "",
-   "sp": "",
-   "pp_places": null,
-   "runners": null
+   "sp": "28/1",
+   "pp_places": 3,
+   "runners": 9
   },
   {
    "time": "15:05",
@@ -901,16 +901,16 @@
  },
  "bank": {
   "open": 9.85,
-  "now": 10.11,
-  "pl": 0.26,
+  "now": 10.0,
+  "pl": 0.15,
   "stake": 0.1,
   "staked": 1.4,
-  "returned": 0.76,
-  "pending": 9,
-  "settled": 5,
+  "returned": 0.85,
+  "pending": 7,
+  "settled": 7,
   "wins": 1,
-  "places": 0,
-  "losses": 4,
+  "places": 1,
+  "losses": 5,
   "start": "2026-12-28",
   "start_amt": 10.0,
   "rule": "hot trainer + odds 2/1\u201325/1 \u00b7 1% of opening bank per bet \u00b7 Bet365 Position Payout (single stake) \u00b7 2nd ~40% \u00b7 3rd ~20% \u00b7 4th 15%"
